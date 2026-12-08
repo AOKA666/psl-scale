@@ -200,7 +200,7 @@ export function Points({ items, ordered, className }: { items: readonly Point[];
           <li key={item.key ?? index}>
             <div className="ss-point">
               {item.title ? <strong className="ss-point-title">{item.title}</strong> : null}
-              {item.text ? <span>{item.text}</span> : null}
+              {item.text ? <div>{item.text}</div> : null}
             </div>
           </li>
         ))}

@@ -12,13 +12,80 @@
 // that does import it ships only these strings, never lib/site-config.json.
 // A new language is then a data change: add its entry below and its pages
 // under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
 
-/** Every string the site's code uses, in the primary language. */
+/** Every string the site's own code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  // The rating tool: arrival state
+  toolName: "PSL rating",
+  dropLabel: "Add a front-facing photo",
+  dropHint: "JPG or PNG, straight-on angle, even light. It never leaves your device.",
+  dropChoose: "Choose a photo",
+  dropDragover: "Drop the photo here",
+  privacyLine: "Runs in your browser — no upload, no account, nothing stored.",
+  primaryNotReady: "Add a photo to rate",
+  primaryReady: "Rate my face",
+  primaryWorking: "Measuring…",
+  changePhoto: "Change photo",
+  removePhoto: "Remove photo",
+  photoAlt: "The photo you chose, shown only in this tab",
+
+  // Progress stages
+  stageLoadModel: "Loading the face model",
+  stageDetect: "Finding facial landmarks",
+  stageMeasure: "Measuring proportions",
+  stageScore: "Mapping to the 0–8 ladder",
+  progressLabel: "Rating progress",
+
+  // Result
+  resultTitle: "Your PSL rating",
+  scoreOf8: "/ 8",
+  tierLabel: "Tier",
+  percentileLabel: "Estimated percentile",
+  ladderLabel: "The 0–8 PSL ladder, with your score marked",
+  featuresTitle: "Feature breakdown",
+  featureHow: "How this was measured",
+  scoreNote: "Scores use half-point steps. The same face under a different photo can land half a point away.",
+  rateAgain: "Rate another photo",
+  exampleTitle: "Example result",
+  exampleNote: "Produced by this tool from a real run — what you get looks like this.",
+  exampleShow: "See an example result",
+  exampleHide: "Hide the example",
+
+  // Errors
+  errorNoFace: "No front-facing face found in this photo.",
+  errorNoFaceFix: "Try a photo where the face fills most of the frame and looks straight at the camera.",
+  errorTooLarge: "This file is over {limit}. Pick a smaller one.",
+  errorNotImage: "That file is not an image. Choose a JPG or PNG photo.",
+  errorModel: "The face model could not load.",
+  errorModelFix: "Check your connection and try again — the model loads once, then everything runs on your device.",
+  errorUnknown: "Something went wrong while measuring.",
+  errorUnknownFix: "Try another photo, or the same photo again.",
+  retry: "Try again",
+
+  // Result wording and per-feature notes
+  percentileTop: "top {value}%",
+  percentileAbove: "above {value}% of the population",
+  featureSymmetry: "Symmetry",
+  featureThirds: "Facial thirds",
+  featureJaw: "Jawline",
+  featureCanthal: "Canthal tilt",
+  featureHarmony: "Overall harmony",
+  noteSymmetry: "The two halves deviate {value}% from the midline at this photo's angle.",
+  noteThirds: "The three vertical bands run {value}% off equal thirds.",
+  noteJaw: "Bigonial width is {value}% of bizygomatic width; the community ideal sits near 75%.",
+  noteCanthal: "Your eye line tilts {value}° toward the outer corner; a slight positive tilt is considered good.",
+  noteHarmony: "A weighted blend of the four measurements above, mapped onto the 0–8 ladder.",
+  howMeasured: "The page finds 468 facial landmarks on your device, measures the proportions above as fractions of your face's own width and height, and maps each onto the 0–8 ladder. The mapping follows the community's conventions, not a clinical standard.",
+
+  // Page chrome (home)
+  faqTitle: "Questions about the PSL scale",
+  closingTitle: "Rate a face now",
+  closingLine: "The photo never leaves your device, and the score lands in seconds.",
+  rateAgainLabel: "Rate my face now",
+
+  // Aria
+  dropZoneLabel: "Photo picker: choose or drop a front-facing photo",
+  removePhotoLabel: "Remove the chosen photo",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;

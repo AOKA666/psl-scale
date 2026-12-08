@@ -1,0 +1,118 @@
+import { Cards, Container, Points, Section } from "@/components/Layout";
+import { renderCopy } from "@/lib/render-copy";
+import type { PageContent, PageSection } from "@/lib/content";
+
+// The renderer every page's approved sections share: it maps
+// content.<key>.sections in their stored order and renders each part the
+// system's way (prose at 80ch, items as Points, steps as an ordered list,
+// tables as real tables). Pages compose their hero and closing themselves;
+// this is the middle of every page.
+
+function Table({ table }: { table: NonNullable<PageSection["table"]> }) {
+  return (
+    <figure className="copy-table">
+      <table>
+        {table.caption ? <caption>{table.caption}</caption> : null}
+        <thead>
+          <tr>
+            {table.columns.map((c, i) => (
+              <th key={i} scope="col">
+                {c}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row, i) => (
+            <tr key={i}>
+              {row.cells.map((cell, j) => (
+                <td key={j}>{renderCopy(cell)}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </figure>
+  );
+}
+
+export function SectionBody({ section }: { section: PageSection }) {
+  return (
+    <div className="ss-flow">
+      {section.body ? renderCopy(section.body) : null}
+      {section.steps ? (
+        <ol className="ss-points copy-steps">
+          {section.steps.map((step, i) => (
+            <li key={i}>
+              <div>
+                <p className="ss-point-title">{step.title}</p>
+                {step.body ? <div>{renderCopy(step.body)}</div> : null}
+              </div>
+            </li>
+          ))}
+        </ol>
+      ) : null}
+      {section.items ? (
+        <Points
+          items={section.items.map((item, i) => ({
+            key: String(i),
+            title: item.title,
+            text: renderCopy(item.body),
+          }))}
+        />
+      ) : null}
+      {section.table ? <Table table={section.table} /> : null}
+      {section.image ? (
+        <figure className="copy-figure">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={section.image.src} alt={section.image.alt} loading="lazy" />
+          {section.image.caption ? <figcaption>{section.image.caption}</figcaption> : null}
+        </figure>
+      ) : null}
+    </div>
+  );
+}
+
+/** Every section of a page, in its stored order, inside the page container. */
+export function PageSections({ sections }: { sections: PageContent["sections"] }) {
+  return (
+    <>
+      {sections.map((section) => (
+        <Section key={section.id} id={section.id} title={section.title} lead={undefined}>
+          <SectionBody section={section} />
+        </Section>
+      ))}
+    </>
+  );
+}
+
+/** The page's question-and-answer block, when the copy carries one. */
+export function PageFaq({ faq, id = "faq", title = "Questions people ask" }: { faq: PageContent["faq"]; id?: string; title?: string }) {
+  if (!faq?.length) return null;
+  return (
+    <Section id={id} title={title}>
+      <div className="ss-flow">
+        <dl className="faq-list">
+          {faq.map((entry, i) => (
+            <div key={i} className="faq-item">
+              <dt>{entry.question}</dt>
+              <dd>{renderCopy(entry.answer)}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </Section>
+  );
+}
+
+/** Kept for pages that need a standalone band; most pages use Section directly. */
+export function Band({ children }: { children: React.ReactNode }) {
+  return (
+    <div className="ss-section ss-band">
+      <Container>{children}</Container>
+    </div>
+  );
+}
+
+// Re-export so pages import their whole section kit from one place.
+export { Cards, Section };

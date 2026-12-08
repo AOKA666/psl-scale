@@ -110,8 +110,59 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// Contact: POST /api/_site/contact stores a visitor's message in D1 and
+// answers JSON. Rate-limited per visitor by counting this visitor's recent
+// messages, so one address cannot flood the owner's inbox. A GET here falls
+// through to the assets layer and serves the built 404 page — a backend
+// address a visitor opens shows a page, never raw JSON or an error.
+export async function handleContact(request, env) {
+  if (request.method !== "POST") return null;
+  const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return Response.json({ ok: false, error: "Send the message as JSON." }, { status: 400 });
+  }
+  const email = typeof body.email === "string" ? body.email.trim() : "";
+  const message = typeof body.message === "string" ? body.message.trim() : "";
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return Response.json({ ok: false, error: "Add a valid email address so a reply can reach you." }, { status: 400 });
+  }
+  if (message.length < 2) {
+    return Response.json({ ok: false, error: "Write the message first." }, { status: 400 });
+  }
+  if (message.length > 10000 || email.length > 320) {
+    return Response.json({ ok: false, error: "That message is too long. Shorten it and send again." }, { status: 400 });
+  }
+  try {
+    const recent = await env.DB.prepare(
+      "SELECT COUNT(*) AS n FROM contact_messages WHERE ip_hash = ? AND created_at > ?"
+    )
+      .bind(ip, Date.now() - 10 * 60 * 1000)
+      .first();
+    if ((recent?.n ?? 0) >= 3) {
+      return Response.json({ ok: false, error: "too_many" }, { status: 429 });
+    }
+    await env.DB.prepare(
+      "INSERT INTO contact_messages (email, message, ip_hash, created_at) VALUES (?, ?, ?, ?)"
+    )
+      .bind(email.slice(0, 320), message.slice(0, 10000), ip, Date.now())
+      .run();
+    return Response.json({ ok: true });
+  } catch (error) {
+    console.error(`contact-store-failed: ${error?.message ?? error}`);
+    return Response.json({ ok: false, error: "The message could not be stored. Please try again." }, { status: 500 });
+  }
+}
+
 export default {
   async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.pathname === "/api/_site/contact") {
+      const contact = await handleContact(request, env);
+      if (contact) return contact;
+    }
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const response = await env.ASSETS.fetch(request);
