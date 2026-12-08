@@ -1,0 +1,23 @@
+# Site memory
+
+<!-- site-memory/1 -->
+
+What this site's agents (the engineer, its repairs, the designer and the maker) decided and learned, so a mistake fixed once stays fixed.
+Every build, repair and design run reads it first. It is your file: edit, add or delete any line, and add sections of your own.
+One line per entry: `- date · what — why: reason (from where)`.
+An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
+
+## Owner decisions
+_(none yet)_
+
+## Never do
+_(none yet)_
+
+## Product decisions
+- 2026-12-08 · The home tool is one card in four moments (arrival / ready / working / error / result); the result REPLACES the input area inside that card on desktop and phone, it never stacks below it. — why: The first render measured the result's first control at 1393px of 900 (desktop) and 1778px of 844 (phone) when it sat under the inputs, which failed tool-states:fold-result and tool-states:phone-result; collapsing the drop zone to one 56px status row and letti (from run_f36ad0e6-7c3-design)
+
+## Open issues
+_(none yet)_
+
+## Lessons
+- 2026-12-08 · This workspace has no image-drawing key: every picture comes from a free photo library, so /images/selfie-moment.png is an open-collection chain ending in an original SVG drawn in the design that ships on the same path. — why: The asset brief states image drawing is unavailable and only Pexels answers; planning ai-image-generated entries as the primary channel would leave empty frames. (from run_f36ad0e6-7c3-design)

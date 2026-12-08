@@ -1,0 +1,16 @@
+{
+  "name": "Psl Scale",
+  "short_name": "Psl Scale",
+  "description": "Get your PSL scale rating from a front-facing photo: a 0–8 score in half-point steps, a tier name, an estimated percentile and a per-feature breakdown. Photos never leave your device.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e8ebe4",
+  "theme_color": "#e8ebe4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
