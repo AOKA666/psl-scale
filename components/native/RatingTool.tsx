@@ -287,19 +287,22 @@ export default function RatingTool({ t }: { t: UiStrings }) {
       />
 
       {moment !== "result" && (
-        <button
-          type="button"
-          className="btn-primary"
-          data-tool-primary
-          aria-disabled={moment === "arrival" || waiting}
-          aria-busy={waiting}
-          onClick={() => {
-            if (moment === "arrival") fileInputRef.current?.click();
-            else if (moment === "ready") measure();
-          }}
-        >
-          {primaryLabel}
-        </button>
+        <div className="capability-actions">
+          <button
+            type="button"
+            className="btn-primary primary"
+            data-tool-primary
+            data-jtbd-action="rate-photo"
+            aria-disabled={moment === "arrival" || waiting}
+            aria-busy={waiting}
+            onClick={() => {
+              if (moment === "arrival") fileInputRef.current?.click();
+              else if (moment === "ready") measure();
+            }}
+          >
+            {primaryLabel}
+          </button>
+        </div>
       )}
 
       {moment === "error" && (
