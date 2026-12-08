@@ -130,11 +130,33 @@
   }
 ],
   "nav": [
-  {
-    "label": "PSL Scale",
-    "href": "/"
-  }
-],
+    {
+      "label": "How it works",
+      "href": "/#how-it-works"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "footerGroups": [
+    {
+      "title": "Tool",
+      "links": [
+        { "label": "Rate a face", "href": "/#rate" },
+        { "label": "How the score works", "href": "/#how-it-works" }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        { "label": "Contact", "href": "/contact/" },
+        { "label": "Privacy policy", "href": "/privacy/" },
+        { "label": "Terms of use", "href": "/terms/" }
+      ]
+    }
+  ],
+  "footerNote": "Psl Scale runs entirely in your browser — photos are never uploaded. Questions and corrections are welcome on the contact page.",
   "navGroups": [],
   "navMore": [],
   "design": {

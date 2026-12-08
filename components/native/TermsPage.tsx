@@ -6,10 +6,10 @@ import type { NativeRouteProps } from "./registry";
 
 // The terms of use: the same calm reading column as the privacy policy, with
 // the cross-link to it at the top where a reader decides which one applies.
-export default function TermsPage({ content }: NativeRouteProps) {
+export default function TermsPage({ content, config }: NativeRouteProps) {
   return (
     <>
-      <SiteHeader active="/terms/" />
+      <SiteHeader config={config} />
       <main id="main">
         <Container className="ss-hero">
           <h1>{content.h1}</h1>
@@ -24,7 +24,7 @@ export default function TermsPage({ content }: NativeRouteProps) {
           <PageSections sections={content.sections} />
         </Container>
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }

@@ -6,10 +6,10 @@ import type { NativeRouteProps } from "./registry";
 
 // The privacy policy: read top to bottom or scanned for one clause, so it is
 // one calm reading column with the one-line answer up front.
-export default function PrivacyPage({ content }: NativeRouteProps) {
+export default function PrivacyPage({ content, config }: NativeRouteProps) {
   return (
     <>
-      <SiteHeader active="/privacy/" />
+      <SiteHeader config={config} />
       <main id="main">
         <Container className="ss-hero">
           <h1>{content.h1}</h1>
@@ -24,7 +24,7 @@ export default function PrivacyPage({ content }: NativeRouteProps) {
           <PageSections sections={content.sections} />
         </Container>
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }

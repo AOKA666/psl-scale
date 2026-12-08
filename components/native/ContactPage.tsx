@@ -8,10 +8,10 @@ import type { NativeRouteProps } from "./registry";
 // The contact page: a person lands here with something to say, so the form
 // sits where the eye lands, directly under one line of what to send. The
 // sections answer what to include, what to expect, and what cannot be helped.
-export default function ContactPage({ content }: NativeRouteProps) {
+export default function ContactPage({ content, config }: NativeRouteProps) {
   return (
     <>
-      <SiteHeader active="/contact/" />
+      <SiteHeader config={config} />
       <main id="main">
         <Container className="ss-hero">
           <h1>{content.h1}</h1>
@@ -36,7 +36,7 @@ export default function ContactPage({ content }: NativeRouteProps) {
           </a>
         </Container>
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }

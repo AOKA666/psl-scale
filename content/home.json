@@ -19,11 +19,11 @@
     {
       "id": "tool",
       "title": "Rate your face",
-      "body": "Add one front-facing photo, well lit and without glasses or heavy shadow. The measurement runs on your device and your photo is never uploaded.",
+      "body": "Add one front-facing photo, well lit and without glasses or heavy shadow, then press **Measure this face**. Your browser works through four named stages — loading the model, finding the face, measuring, scoring — with a progress bar, and the result replaces the photo area inside the same card. If the photo cannot be measured, the tool keeps it and offers a retry. The measurement runs on your device and your photo is never uploaded.",
       "items": [
         {
           "title": "What you get",
-          "body": "A 0–8 PSL score in half-point steps, your tier name, an estimated percentile, and a short plain-language note on each measured feature."
+          "body": "A 0–8 PSL score in half-point steps, your tier name, an estimated percentile, and a short plain-language note on each measured feature: symmetry, facial thirds, jaw shape, canthal tilt and eye spacing."
         },
         {
           "title": "What it needs from you",
@@ -231,7 +231,7 @@
     },
     {
       "question": "Why did I get a different score on a second photo?",
-      "answer": "The tool measures proportions from pixels, so angle, lighting and lens distance change them. Rate yourself from a straight-on, well-lit, neutral photo, and repeat results will land much closer together. A single number is an estimate, not a fixed identity."
+      "answer": "The tool measures proportions from pixels, so angle, lighting and lens distance change them. Rate yourself from a straight-on, well-lit, neutral photo, and repeat results will land much closer together. If a photo cannot be measured at all, the tool keeps it on screen so you can retry or swap in a better one."
     }
   ],
   "schema": {

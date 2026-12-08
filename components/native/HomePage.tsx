@@ -12,7 +12,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
   const t = uiStringsFor(config.language);
   return (
     <>
-      <SiteHeader active="/" />
+      <SiteHeader config={config} />
       <main id="main">
         <Container className="ss-hero">
           <h1>{content.h1}</h1>
@@ -37,7 +37,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           }
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={config} />
     </>
   );
 }
