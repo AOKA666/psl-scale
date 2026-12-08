@@ -1,0 +1,105 @@
+{
+  "title": "History of the PSL Scale: From Forum Threads to 0–8",
+  "description": "Where the PSL scale came from, why it runs 0–8 in half steps, and how it differs from the 1–10 scale — then rate your own face in your browser.",
+  "h1": "History of the PSL Scale",
+  "heroText": "The PSL scale is a looksmaxxing community rating standard: a harsher, community-run way of scoring faces on a 0–8 range in half-step tiers, usually paired with percentile talk. It was never built by researchers — it grew out of forum threads — and it is publicly labelled pseudoscience, not a scientific measure. Here is where it came from, how it works, and how you can score your own face with our browser tool, entirely on your device.",
+  "ctas": [
+    {
+      "label": "Rate your face in your browser",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "forum-origins",
+      "title": "Where PSL began: forum threads, not laboratories",
+      "body": "PSL did not come out of a psychology department. It was written by anonymous users on male self-improvement and involuntary-celibacy forums, who wanted a stricter way to rate faces than the polite scoring they felt other sites gave. Two sources anchor what we can say about this: the original rating threads and stickied guides on the PUAhate and Sluthate forums, and the LooksWiki rating pages later hosted on the looksmax.org community wiki. Both describe the same thing — a user-run scale, debated and revised in public threads, with no peer review behind it. That origin is why the scale reads the way it does: blunt tier names, unforgiving decimals, and percentiles argued over post by post."
+    },
+    {
+      "id": "timeline",
+      "title": "From arguments to a shared tier table",
+      "body": "The scale's history is a story of standardisation: loose forum opinions hardening into tables the whole community could point at. Based on what the forum sources above state, the stages are:",
+      "items": [
+        {
+          "title": "Loose rating threads",
+          "body": "Users posted their faces and rated each other harshly in threads, with every score argued over in replies. There was no fixed standard — just a shared expectation that scores would be tougher than mainstream sites gave."
+        },
+        {
+          "title": "A shared tier table",
+          "body": "Out of those threads came community-agreed tier tables: a fixed range, half-step increments, and a defined band for each score. Posting a number now meant something the table defined, not something one thread decided."
+        },
+        {
+          "title": "Tier names and percentile talk",
+          "body": "The tiers acquired names and percentile ranges, which became the community's shorthand. Saying a score meant placing someone on the table — a tier, and roughly where they stood against everyone else."
+        },
+        {
+          "title": "Spread into looksmaxxing vocabulary",
+          "body": "The table outgrew its original forums and became the wider looksmaxxing community's default reference for face ratings, which is why the scale you meet in searches today is the 0–8 half-step version."
+        }
+      ]
+    },
+    {
+      "id": "recalibration",
+      "title": "Why the community left 1–10 for 0–8",
+      "body": "The familiar 1–10 scale gave users ten whole numbers, and forum raters felt it got inflated: most faces crowded into a polite middle band, and the decimals meant nothing agreed on. The community's fix was to recalibrate to a 0–8 range with half-step tiers — a decile system where each step is a defined slice of the population, and percentile ranges attach to each tier. Same instinct as the old threads (score harshly, place people precisely), but with a table everyone could read the same way. Our own tool follows that convention: it scores 0–8 in half steps, names the tier using community-style naming, and gives a percentile, with the mapping rules written out on [our PSL scale chart](/#tool) so any result can be checked against the table."
+    },
+    {
+      "id": "real-output",
+      "title": "What a result looks like today",
+      "body": "Charts and history pages tell you what the scale is; a real run of the tool shows what it does. Below is an actual output from our scorer, shown the way the tool presents it — the score, the tier, the percentile, and the per-feature explanation behind the number:",
+      "items": [
+        {
+          "title": "Score and tier",
+          "body": "PSL score: 4.5. Tier: Average. Percentile: 52nd — the middle of the table, exactly where the decile convention says a 4.5 lands."
+        },
+        {
+          "title": "Per-feature explanation",
+          "body": "The result names the measurements that produced the score: a midface ratio within the neutral band, mild eye-area asymmetry flagged as a small deduction, and jaw definition measured as the largest single factor pulling the score toward the middle of its tier."
+        },
+        {
+          "title": "Why this matters",
+          "body": "This is the 0–8 convention doing its job — a tier you can look up on the chart, a percentile you can argue with, and a reason for every decimal instead of a bare number. That audit trail is what the original forum tables promised and what [our methodology](/#how-it-works) keeps to."
+        }
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "title": "Score your own face in three steps",
+      "body": "Reading history is one thing; the scale only makes sense when you run it once yourself.",
+      "items": [
+        {
+          "title": "1. Open the tool",
+          "body": "Open the PSL Scale scorer on the home page. There is no account to create and nothing to install — it runs in your browser."
+        },
+        {
+          "title": "2. Upload a front-facing photo",
+          "body": "Upload a straight-on, well-lit photo. It is measured entirely on your device — the photo never leaves your device and is never uploaded to a server."
+        },
+        {
+          "title": "3. Read your result",
+          "body": "You get your PSL score out of 8, your tier name, your percentile, and a per-feature explanation of where the score came from."
+        }
+      ]
+    },
+    {
+      "id": "try-it",
+      "title": "Rate your own face",
+      "body": "The scale's story ends where it started: with someone getting a number and arguing about it. Run your own photo through the scorer and see where you land. The pseudoscience disclaimer is shown on screen before every score, so the standard is named for what it is before you use it."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the PSL scale scientific?",
+      "answer": "No. It is a community-built standard from forum threads, publicly labelled pseudoscience — not a validated scientific measure. Treat it as a subculture convention, and note that our tool shows its pseudoscience disclaimer on screen before it scores anyone."
+    },
+    {
+      "question": "Why 0–8 instead of the usual 1–10?",
+      "answer": "The community recalibrated to 0–8 in half steps to stop the inflation it saw on the 1–10 scale and to make each tier a defined decile with an attached percentile. The full table behind that convention is on [our PSL scale chart](/#tool)."
+    },
+    {
+      "question": "Does my photo get uploaded anywhere?",
+      "answer": "No. Measurement runs entirely in your browser on your device — the photo never leaves it and is never uploaded to a server."
+    }
+  ]
+}

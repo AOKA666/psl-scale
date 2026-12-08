@@ -127,12 +127,27 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/history-of-psl/",
+      "contentKey": "history-of-psl",
+      "role": "guide",
+      "title": "History of the PSL Scale: From Forum Threads to 0–8",
+      "description": "Where the PSL scale came from, why it runs 0–8 in half steps, and how it differs from the 1–10 scale — then rate your own face in your browser.",
+      "index": true,
+      "navLabel": "PSL history",
+      "lastModified": "2026-12-08",
+      "canonical": "/history-of-psl/"
     }
   ],
   "nav": [
     {
       "label": "How it works",
       "href": "/#how-it-works"
+    },
+    {
+      "label": "PSL history",
+      "href": "/history-of-psl/"
     },
     {
       "label": "Contact",
@@ -156,6 +171,10 @@
     {
       "title": "Site",
       "links": [
+        {
+          "label": "PSL history",
+          "href": "/history-of-psl/"
+        },
         {
           "label": "Contact",
           "href": "/contact/"

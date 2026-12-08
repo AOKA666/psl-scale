@@ -5,7 +5,7 @@
   "title": "Psl Scale — Rate Your Face 0–8 in Your Browser",
   "description": "Free PSL scale test: one front-facing photo, measured in your browser. Get a 0–8 score, tier name, percentile and a per-feature breakdown. Your photo never leaves your device.",
   "h1": "PSL Scale: Rate Your Face 0–8",
-  "heroText": "The PSL scale rates a face from 0 to 8 in half-point steps. Upload one front-facing photo and this tool measures your features right here in your browser — nothing is uploaded to a server — and returns your score, a tier name, an estimated percentile and a short explanation for each feature. It takes about 30 seconds and needs no sign-up.",
+  "heroText": "Upload one straight-on photo and this tool measures it right in your browser — your PSL score from 0 to 8, a tier name and an estimated percentile, in about 30 seconds.",
   "ctas": [
     {
       "label": "Rate my face now",
@@ -226,7 +226,7 @@
     },
     {
       "question": "How does the PSL scale compare to the 1–10 scale?",
-      "answer": "Communities rated faces on a 1–10 scale first, then on the decile scale, before settling on PSL, which the community reference describes as measuring attractiveness on a more normal distribution: a 0–8 ladder in half-point steps instead of one number per decile. PSL 4 is the population midpoint on the 0–8 PSL ladder; on the older 1–10 decile ladder the midpoint is decile 5, not 4. Higher scores climb the same ladder in finer steps."
+      "answer": "Communities rated faces on a 1–10 scale first, then on the decile scale, before settling on PSL, which the community reference describes as measuring attractiveness on a more normal distribution: a 0–8 ladder in half-point steps instead of one number per decile. PSL 4 is the population midpoint on the 0–8 PSL ladder; on the older 1–10 decile ladder the midpoint is decile 5, not 4. Higher scores climb the same ladder in finer steps. Where that switch came from — the forums that ran each scale and why the top of the range was recalibrated — is the story our [history of the PSL scale](/history-of-psl/) page tells."
     },
     {
       "question": "What PSL score is a gigachad?",
