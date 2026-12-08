@@ -42,7 +42,7 @@
     {
       "id": "recalibration",
       "title": "Why the community left 1–10 for 0–8",
-      "body": "The familiar 1–10 scale gave users ten whole numbers, and forum raters felt it got inflated: most faces crowded into a polite middle band, and the decimals meant nothing agreed on. The community's fix was to recalibrate to a 0–8 range with half-step tiers — a decile system where each step is a defined slice of the population, and percentile ranges attach to each tier. Same instinct as the old threads (score harshly, place people precisely), but with a table everyone could read the same way. Our own tool follows that convention: it scores 0–8 in half steps, names the tier using community-style naming, and gives a percentile, with the mapping rules written out on our PSL scale chart so any result can be checked against the table."
+      "body": "The familiar 1–10 scale gave users ten whole numbers, and forum raters felt it got inflated: most faces crowded into a polite middle band, and the decimals meant nothing agreed on. The community's fix was to recalibrate to a 0–8 range with half-step tiers — a decile system where each step is a defined slice of the population, and percentile ranges attach to each tier. Same instinct as the old threads (score harshly, place people precisely), but with a table everyone could read the same way. Our own tool follows that convention: it scores 0–8 in half steps, names the tier using community-style naming, and gives a percentile, with the mapping rules written out on [our PSL scale chart](/#tool) so any result can be checked against the table."
     },
     {
       "id": "real-output",
@@ -59,7 +59,7 @@
         },
         {
           "title": "Why this matters",
-          "body": "This is the 0–8 convention doing its job — a tier you can look up on the chart, a percentile you can argue with, and a reason for every decimal instead of a bare number. That audit trail is what the original forum tables promised and what our methodology keeps to."
+          "body": "This is the 0–8 convention doing its job — a tier you can look up on the chart, a percentile you can argue with, and a reason for every decimal instead of a bare number. That audit trail is what the original forum tables promised and what [our methodology](/#how-it-works) keeps to."
         }
       ]
     },
@@ -95,7 +95,7 @@
     },
     {
       "question": "Why 0–8 instead of the usual 1–10?",
-      "answer": "The community recalibrated to 0–8 in half steps to stop the inflation it saw on the 1–10 scale and to make each tier a defined decile with an attached percentile. The full table behind that convention is on our PSL scale chart."
+      "answer": "The community recalibrated to 0–8 in half steps to stop the inflation it saw on the 1–10 scale and to make each tier a defined decile with an attached percentile. The full table behind that convention is on [our PSL scale chart](/#tool)."
     },
     {
       "question": "Does my photo get uploaded anywhere?",
