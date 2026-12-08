@@ -1005,5 +1005,8 @@
     "https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap"
   ],
   "ogImage": "/images/selfie-moment.png",
-  "brandLogo": "/brand/logo.svg"
+  "brandLogo": "/brand/logo.svg",
+  "analyticsTags": {
+    "ga4": "G-NJEGEZZPQL"
+  }
 }
