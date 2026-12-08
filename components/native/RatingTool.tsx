@@ -9,6 +9,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { rate, type Pt, type Rating } from "@/lib/rating/engine";
+import { analyzePixels, qualityVerdicts, type PhotoQuality } from "@/lib/rating/quality";
 import type { UiStrings } from "@/lib/ui-strings";
 import { formatMessage } from "@/lib/ui-strings";
 
@@ -17,6 +18,55 @@ const WASM_PATH = "/runtime/mediapipe/wasm";
 const MODEL_PATH = "/runtime/mediapipe/face_landmarker.task";
 
 type Moment = "arrival" | "ready" | "working" | "error" | "result";
+
+// Downscale a (possibly very large) photo to at most 1400px on its long edge
+// before handing it to the face landmarker.
+// The photo can be pressed a moment after it is chosen, before the <img> has
+// decoded: wait for it, so a fast press never turns into a decode error.
+function decodeImage(img: HTMLImageElement): Promise<void> {
+  if (img.complete && img.naturalWidth > 0) return Promise.resolve();
+  if (typeof img.decode === "function") return img.decode().catch(() => {});
+  return new Promise<void>((resolve) => {
+    const done = () => {
+      img.removeEventListener("load", done);
+      img.removeEventListener("error", done);
+      resolve();
+    };
+    img.addEventListener("load", done);
+    img.addEventListener("error", done);
+  });
+}
+
+async function toDetectBitmap(img: HTMLImageElement): Promise<ImageBitmap> {
+  await decodeImage(img);
+  const MAX_DIM = 1400;
+  const w = img.naturalWidth || img.width;
+  const h = img.naturalHeight || img.height;
+  if (!w || !h) throw new Error("photo not decodable");
+  const scale = Math.min(1, MAX_DIM / Math.max(w, h, 1));
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.max(1, Math.round(w * scale));
+  canvas.height = Math.max(1, Math.round(h * scale));
+  canvas.getContext("2d")!.drawImage(img, 0, 0, canvas.width, canvas.height);
+  return createImageBitmap(canvas);
+}
+
+// Read the photo's own quality from a 240px copy of it: size, light, focus.
+// No larger than that is needed, and it keeps the read at web speed.
+function readQuality(img: HTMLImageElement): PhotoQuality {
+  const w = img.naturalWidth || img.width;
+  const h = img.naturalHeight || img.height;
+  const scale = Math.min(1, 240 / Math.max(w, h, 1));
+  const cw = Math.max(1, Math.round(w * scale));
+  const ch = Math.max(1, Math.round(h * scale));
+  const canvas = document.createElement("canvas");
+  canvas.width = cw;
+  canvas.height = ch;
+  const ctx = canvas.getContext("2d", { willReadFrequently: true });
+  if (!ctx) return { width: w, height: h, light: 0, focus: 0 };
+  ctx.drawImage(img, 0, 0, cw, ch);
+  return analyzePixels(ctx.getImageData(0, 0, cw, ch).data, cw, ch, w, h);
+}
 
 export default function RatingTool({ t }: { t: UiStrings }) {
   const [moment, setMoment] = useState<Moment>("arrival");
@@ -27,6 +77,7 @@ export default function RatingTool({ t }: { t: UiStrings }) {
   const [progress, setProgress] = useState(0);
   const [errorKind, setErrorKind] = useState<"noFace" | "model" | "unknown" | null>(null);
   const [rating, setRating] = useState<Rating | null>(null);
+  const [quality, setQuality] = useState<PhotoQuality | null>(null);
   const [showHow, setShowHow] = useState(false);
 
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -37,6 +88,7 @@ export default function RatingTool({ t }: { t: UiStrings }) {
   const setPhoto = useCallback((file: File) => {
     setErrorKind(null);
     setRating(null);
+    setQuality(null);
     if (!/^image\//.test(file.type)) {
       setErrorKind("unknown");
       setMoment("error");
@@ -63,6 +115,7 @@ export default function RatingTool({ t }: { t: UiStrings }) {
     setPhotoUrl(null);
     setFileLabel(null);
     setRating(null);
+    setQuality(null);
     setErrorKind(null);
     setShowHow(false);
     setMoment("arrival");
@@ -104,12 +157,32 @@ export default function RatingTool({ t }: { t: UiStrings }) {
       }
       setStage(1);
       setProgress(68);
-      const result = landmarkerRef.current.detect(img);
+      // Phone photos are 12+ megapixels; the landmarker only needs ~1400px.
+      // Downscaling here keeps the GPU/CPU detect at web speed and avoids the
+      // multi-minute stalls a full-size bitmap causes on a 4000x3000 frame.
+      const bitmap = await toDetectBitmap(img);
+      let result;
+      try {
+        result = landmarkerRef.current.detect(bitmap);
+      } finally {
+        bitmap.close();
+      }
       const faces: Pt[][] = result?.faceLandmarks ?? [];
       setStage(2);
       setProgress(82);
       if (!faces.length) {
-        fail("noFace");
+        // No landmarks: the photo cannot be scored, but the visitor still gets
+        // an answer — what the tool read from the frame and how to fix it —
+        // rather than a dead end.
+        setStage(3);
+        setProgress(100);
+        try {
+          setQuality(readQuality(img));
+        } catch {
+          setQuality(null);
+        }
+        setRating(null);
+        setMoment("result");
         return;
       }
       const r = rate(faces[0]);
@@ -154,28 +227,26 @@ export default function RatingTool({ t }: { t: UiStrings }) {
   };
 
   const waiting = moment === "working";
+  // The tool's state for anything that reads it: an error names its kind.
+  const stateAttr =
+    moment === "error" ? (errorKind === "model" ? "runtime_error" : "validation_error") : moment;
   const primaryLabel =
     moment === "arrival" ? t.primaryNotReady
     : waiting ? t.primaryWorking
     : t.primaryReady;
 
   return (
-    <div className="tool-card rating-tool" id="rate" data-tool-input data-state={moment}>
+    <div className="tool-card rating-tool" id="rate" data-capability="psl-rating" data-operation="rate" data-state={stateAttr}>
       {/* The input area: the drop zone in arrival/ready, a 56px status row in result. */}
       {moment === "result" ? (
         <div className="photo-row">
           <img src={photoUrl ?? ""} alt={t.photoAlt} className="photo-thumb" />
           <span className="photo-row-name">{fileLabel}</span>
-          <button type="button" className="link" onClick={clearPhoto}>{t.rateAgain}</button>
         </div>
       ) : (
         <div
           className={`drop${dragOver ? " is-over" : ""}`}
-          role="button"
-          tabIndex={0}
-          aria-label={t.dropZoneLabel}
           onClick={() => fileInputRef.current?.click()}
-          onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") fileInputRef.current?.click(); }}
           onDragOver={(e) => { e.preventDefault(); setDragOver(true); }}
           onDragLeave={() => setDragOver(false)}
           onDrop={(e) => {
@@ -209,6 +280,7 @@ export default function RatingTool({ t }: { t: UiStrings }) {
         ref={fileInputRef}
         type="file"
         accept="image/jpeg,image/png,image/webp"
+        data-tool-input="photo"
         className="sr-only"
         aria-label={t.dropZoneLabel}
         onChange={(e) => { const f = e.target.files?.[0]; if (f) setPhoto(f); }}
@@ -263,6 +335,62 @@ export default function RatingTool({ t }: { t: UiStrings }) {
         </div>
       )}
 
+      {moment === "result" && !rating && (
+        <div className="result" data-tool-output>
+          <div className="score">
+            <p className="score-label">{t.photoCheckTitle}</p>
+            <p className="noface-title">{t.noFaceTitle}</p>
+            <p className="noface-body">{t.noFaceBody}</p>
+          </div>
+          <div className="score-right">
+            {quality && (
+              <>
+                <h3 className="features-title">{t.photoQualityTitle}</h3>
+                <ul className="features">
+                  {qualityVerdicts(quality).map((verdict, i) => (
+                    <li key={verdict}>
+                      <span className="f-name">
+                        {i === 0 ? t.qualitySize : i === 1 ? t.qualityLight : t.qualityFocus}
+                      </span>
+                      <span className="f-val">
+                        {i === 0
+                          ? `${quality.width} × ${quality.height}`
+                          : i === 1
+                            ? `${quality.light}%`
+                            : `${quality.focus}/100`}
+                      </span>
+                      <p className="f-note">
+                        {verdict === "sizeOk" || verdict === "sizeSmall"
+                          ? formatMessage(verdict === "sizeOk" ? t.qualitySizeOk : t.qualitySizeSmall, {
+                              value: `${quality.width} × ${quality.height}`,
+                            })
+                          : verdict === "lightDark" || verdict === "lightBright" || verdict === "lightEven"
+                            ? formatMessage(
+                                verdict === "lightDark"
+                                  ? t.qualityLightDark
+                                  : verdict === "lightBright"
+                                    ? t.qualityLightBright
+                                    : t.qualityLightEven,
+                                { value: `${quality.light}%` },
+                              )
+                            : formatMessage(verdict === "focusOk" ? t.qualityFocusOk : t.qualityFocusSoft, {
+                                value: `${quality.focus}/100`,
+                              })}
+                      </p>
+                    </li>
+                  ))}
+                </ul>
+                <p className="score-note">{t.errorNoFaceFix}</p>
+              </>
+            )}
+            <div className="result-actions">
+              <button type="button" className="btn-secondary" onClick={clearPhoto}>
+                {t.rateAgain}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
       {moment === "result" && rating && (
         <div className="result" data-tool-output>
           <div className="score">
@@ -299,7 +427,7 @@ export default function RatingTool({ t }: { t: UiStrings }) {
               <button type="button" className="btn-secondary" onClick={clearPhoto}>{t.rateAgain}</button>
             </div>
             <button type="button" className="link" aria-expanded={showHow} onClick={() => setShowHow((v) => !v)}>
-              {showHow ? t.exampleHide.replace(/example/i, "").trim() || t.featureHow : t.featureHow}
+              {showHow ? t.featureHowHide : t.featureHow}
             </button>
             {showHow && (
               <p className="how-body">

@@ -120,7 +120,7 @@ img{max-width:100%;height:auto}
 .ss-hero .lede{font-size:var(--step-1);color:var(--ink-soft);max-width:52ch;margin:0}
 .privacy-line{margin:0;font-size:var(--step--1);color:var(--text-muted)}
 .tool-holder{background:var(--accent);padding-block:var(--s-4);color:var(--chalk)}
-.tool-holder .tool-card{box-shadow:0 12px 32px rgb(0 0 0/.12)}
+.tool-holder .tool-card{box-shadow:none}
 
 /* ---- Buttons (base here so any element with these classes is whole) ---- */
 .btn,.btn-primary,.btn-secondary,.btn-choose,.link{
@@ -140,6 +140,8 @@ img{max-width:100%;height:auto}
 .btn-choose{background:var(--accent);color:var(--chalk);min-height:44px;padding:0 20px}
 .btn-choose:hover{background:var(--accent-deep)}
 .link{background:none;border:none;min-height:24px;padding:0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:500}
+/* Prose links carry an underline so they are told apart from the words around them by more than colour. */
+.lede a,.prose a,.section-body a,dd a,li a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:3px}
 .link:hover{color:var(--accent-deep)}
 .btn:focus-visible,.btn-primary:focus-visible,.btn-secondary:focus-visible,.btn-choose:focus-visible,.link:focus-visible,
 .drop:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{
@@ -224,8 +226,8 @@ input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9F
 .faq-list{margin:0;display:flex;flex-direction:column;gap:var(--s-3)}
 .faq-item dt{font-weight:600;margin-bottom:var(--space-related,12px)}
 .faq-item dd{margin:0;color:var(--text-muted)}
-.faq-item{border-top:1px solid var(--line);padding-top:var(--s-3)}
-.faq-item:first-child{border-top:none;padding-top:0}
+.faq-item{border-top:none;padding-top:0}
+.faq-item + .faq-item{margin-top:var(--s-3)}
 
 /* ---- Responsive ---- */
 @media (max-width:900px){
@@ -236,4 +238,32 @@ input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9F
 }
 @media (max-width:420px){
   .photo-row-name{white-space:normal}
+  /* Keep the whole arrival loop (drop zone + primary) inside 844px. */
+  .ss-hero{padding-block:var(--s-3) var(--s-1);gap:8px}
+  .ss-hero .lede{font-size:1.0625rem;line-height:1.45}
+  .tool-holder{padding-block:var(--s-2)}
+  .tool-card{gap:var(--s-1)}
+  .drop{min-height:136px;padding:var(--s-2)}
+  .drop .hint{max-width:34ch}
+  .drop-filled img{max-height:190px}
+  .btn-primary{min-height:52px}
+}
+
+/* No-face result: the photo was read but there was no face to score. */
+.noface-title {
+  margin: 0 0 8px;
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(22px, 2.6vw, 30px);
+  line-height: 1.15;
+  color: var(--text);
+  text-wrap: balance;
+}
+
+.noface-body {
+  margin: 0;
+  max-width: 34ch;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--muted);
+  text-wrap: pretty;
 }

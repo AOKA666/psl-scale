@@ -1,5 +1,5 @@
 import { Closing, Container } from "@/components/Layout";
-import { PageFaq, PageSections } from "@/components/site/CopyBlocks";
+import { PageBody } from "@/components/site/CopyBlocks";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { renderCopy } from "@/lib/render-copy";
@@ -24,8 +24,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
             <RatingTool t={t} />
           </Container>
         </div>
-        <PageSections sections={content.sections} />
-        <PageFaq faq={content.faq} title={t.faqTitle} />
+        <PageBody sections={content.sections} faq={content.faq} />
         <Closing
           id="rate-again"
           title={t.closingTitle}

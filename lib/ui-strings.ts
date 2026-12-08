@@ -44,12 +44,30 @@ const primary = {
   ladderLabel: "The 0–8 PSL ladder, with your score marked",
   featuresTitle: "Feature breakdown",
   featureHow: "How this was measured",
+  featureHowHide: "Hide how this was measured",
   scoreNote: "Scores use half-point steps. The same face under a different photo can land half a point away.",
   rateAgain: "Rate another photo",
   exampleTitle: "Example result",
   exampleNote: "Produced by this tool from a real run — what you get looks like this.",
   exampleShow: "See an example result",
   exampleHide: "Hide the example",
+
+  // No-face result: the photo answered, but there was no face to score
+  photoCheckTitle: "Photo check",
+  noFaceTitle: "No face found in this photo",
+  noFaceBody:
+    "Nothing in this frame could be measured as a face, so this photo has no score. Here is what the tool did read from the file, and what to change for the next one.",
+  photoQualityTitle: "What the tool read from the file",
+  qualitySize: "Resolution",
+  qualitySizeOk: "{value} px — plenty for a face",
+  qualitySizeSmall: "{value} px — small; a larger photo measures more reliably",
+  qualityLight: "Light",
+  qualityLightDark: "{value} average brightness — the face is in shadow",
+  qualityLightEven: "{value} average brightness — evenly lit",
+  qualityLightBright: "{value} average brightness — overexposed",
+  qualityFocus: "Focus",
+  qualityFocusOk: "{value} detail — sharp enough to measure",
+  qualityFocusSoft: "{value} detail — soft; hold still and let the camera focus",
 
   // Errors
   errorNoFace: "No front-facing face found in this photo.",

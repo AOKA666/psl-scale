@@ -86,6 +86,52 @@ export function PageSections({ sections }: { sections: PageContent["sections"] }
   );
 }
 
+/** The page's question-and-answer list, when the copy carries one. */
+export function FaqList({ faq }: { faq: NonNullable<PageContent["faq"]> }) {
+  return (
+    <dl className="faq-list">
+      {faq.map((entry, i) => (
+        <div key={i} className="faq-item">
+          <dt>{entry.question}</dt>
+          <dd>{renderCopy(entry.answer)}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+/**
+ * Every section of a page in its stored order, with the copy's FAQ list
+ * rendered inside the section the copy reserves for it, so the questions are
+ * answered once and the section order stays the owner's.
+ */
+export function PageBody({
+  sections,
+  faq,
+}: {
+  sections: PageContent["sections"];
+  faq?: PageContent["faq"];
+}) {
+  return (
+    <>
+      {sections.map((section) =>
+        section.id === "faq" && faq && faq.length > 0 ? (
+          <Section key={section.id} id={section.id} title={section.title}>
+            <div className="ss-flow">
+              {section.body ? renderCopy(section.body) : null}
+              <FaqList faq={faq} />
+            </div>
+          </Section>
+        ) : (
+          <Section key={section.id} id={section.id} title={section.title}>
+            <SectionBody section={section} />
+          </Section>
+        ),
+      )}
+    </>
+  );
+}
+
 /** The page's question-and-answer block, when the copy carries one. */
 export function PageFaq({ faq, id = "faq", title = "Questions people ask" }: { faq: PageContent["faq"]; id?: string; title?: string }) {
   if (!faq?.length) return null;
