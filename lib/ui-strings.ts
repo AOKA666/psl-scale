@@ -20,6 +20,7 @@ const primary = {
   dropLabel: "Add a front-facing photo",
   dropHint: "JPG or PNG, straight-on angle, even light. It never leaves your device.",
   dropChoose: "Choose a photo",
+  dropTitle: "Drop a front-facing photo here",
   dropDragover: "Drop the photo here",
   privacyLine: "Runs in your browser — no upload, no account, nothing stored.",
   primaryNotReady: "Add a photo to rate",

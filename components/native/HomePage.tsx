@@ -17,7 +17,6 @@ export default function HomePage({ content, config }: NativeRouteProps) {
         <Container className="ss-hero">
           <h1>{content.h1}</h1>
           <div className="lede">{renderCopy(content.heroText)}</div>
-          <p className="privacy-line">{t.privacyLine}</p>
         </Container>
         <div id="rate-holder" className="tool-holder">
           <Container>

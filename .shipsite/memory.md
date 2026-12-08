@@ -20,4 +20,5 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-08 · The build check's frozen-copy gate compares each content section against the last QA-judged commit's word count, not (only) copy-freeze.md; a repair must keep every section at or above that per-section count, so never tr — why: This repair's analytics work tripped frozen_copy_cut on content/home.json ("Rate your face" went from 137 to 90 words): the freeze's approved tool section measures ~104 words but the gate's baseline (last judged commit 450868e) had ~137–150, so restoring the f (from run_5484f12b-587)
 - 2026-12-08 · This workspace has no image-drawing key: every picture comes from a free photo library, so /images/selfie-moment.png is an open-collection chain ending in an original SVG drawn in the design that ships on the same path. — why: The asset brief states image drawing is unavailable and only Pexels answers; planning ai-image-generated entries as the primary channel would leave empty frames. (from run_f36ad0e6-7c3-design)
