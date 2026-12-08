@@ -1,0 +1,64 @@
+{
+  "title": "Contact Psl Scale — Send a Question or Correction",
+  "description": "Write to the owner of Psl Scale. Questions about a psl rating, a wrong-looking score, a bug or a feature idea — say what you got and what you expected.",
+  "h1": "Contact Psl Scale",
+  "heroText": "Psl Scale is an independent site run by its owner. Every message is read by a person, not a queue. Use the form on this page to report a problem, question or idea.",
+  "ctas": [
+    {
+      "label": "Go back to the rating tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to include",
+      "body": "The form is the only way to reach this site — there is no email address or phone line. Write in English if you can; short and specific gets a faster answer.",
+      "items": [
+        {
+          "title": "A score that looks wrong",
+          "body": "Say the features the score hinged on — jawline, canthal tilt, the tier or percentile you got — and the result you expected. A screenshot of the result helps."
+        },
+        {
+          "title": "A bug or a page problem",
+          "body": "Name the browser you used and what you did right before it broke. The rating runs entirely in your browser, so your device details matter."
+        },
+        {
+          "title": "A feature idea",
+          "body": "Say what you wanted the result to tell you that it did not. If your idea relates to looksmaxxing or facial harmony analysis, say which part."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "Messages are read in the order they arrive, usually within a few days. Not every message gets an individual reply — a fix or a change on the site is the usual response to a good report."
+    },
+    {
+      "id": "what-not",
+      "title": "What this site cannot help with",
+      "body": "A few kinds of messages have no useful answer here, so it is said once:",
+      "items": [
+        {
+          "title": "Medical or cosmetic advice",
+          "body": "Psl Scale is an entertainment tool. A psl rating is not a diagnosis, and the owner cannot advise on surgery, treatment or any health question — ask a qualified professional."
+        },
+        {
+          "title": "Second opinions on your photo",
+          "body": "The tool measures the photo it is given. A message asking a person to rate your face instead of the tool will not change the score."
+        },
+        {
+          "title": "Requests to delete stored photos",
+          "body": "Nothing is uploaded. Your photo is measured on your own device and never sent anywhere, so there is no stored photo to delete."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Psl Scale",
+    "url": "https://site.example/contact/"
+  }
+}

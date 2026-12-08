@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-08T05:50:21.073Z",
+  "assets": {
+    "/images/browser-device.jpg": {
+      "path": "/images/browser-device.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#878687",
+        "#8c8d92",
+        "#949596",
+        "#797b81",
+        "#8d9297"
+      ],
+      "contentDescription": "一张木桌上放着一台屏幕空白的打开的笔记本电脑，旁边有绿色玻璃罐、黑色笔记本、手机和耳机，背景为灰色墙壁。",
+      "subjectTags": [
+        "laptop",
+        "desk",
+        "workspace",
+        "wood",
+        "minimal",
+        "tech"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T05:50:21.073Z",
+      "sourceEtag": "5a269c67fab7e3388d80f853b703a81c"
+    },
+    "/images/mirror-photo.jpg": {
+      "path": "/images/mirror-photo.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#baa48c",
+        "#977c59",
+        "#d6bc99",
+        "#c9b799",
+        "#9a7629"
+      ],
+      "contentDescription": "一位戴眼镜、粉红色长发的女士穿白色浴袍站在浴室里，把一部手机贴在耳边，旁边墙上有吹风机，瓷砖为黄色。",
+      "subjectTags": [
+        "woman",
+        "bathroom",
+        "smartphone",
+        "robe",
+        "tiles",
+        "portrait"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T05:50:21.073Z",
+      "sourceEtag": "0049aa03b75c9f66146e6554c71a3c52"
+    },
+    "/images/selfie-moment.png": {
+      "path": "/images/selfie-moment.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#abbac8",
+        "#b6bac4",
+        "#c1ccd5",
+        "#887a76",
+        "#493636"
+      ],
+      "contentDescription": "一只手在胸前横握一部智能手机，屏幕显示清晰的城市天际线照片，背景为虚化的城市景观和天空。",
+      "subjectTags": [
+        "hand",
+        "smartphone",
+        "city",
+        "skyline",
+        "photography",
+        "bokeh"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "hero-subject"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T05:50:21.073Z",
+      "sourceEtag": "60a9d838a842bcb816748ed0c50360fe"
+    },
+    "/images/window-light.jpg": {
+      "path": "/images/window-light.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#010603",
+        "#04110d",
+        "#0a1613",
+        "#262c29",
+        "#313d3b"
+      ],
+      "contentDescription": "一名男子面部的特写，只有一侧被斜射的光束照亮，另一半脸隐没在黑暗阴影中，背景为深色。",
+      "subjectTags": [
+        "portrait",
+        "face",
+        "light",
+        "shadow",
+        "closeup",
+        "dark"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T05:50:21.073Z",
+      "sourceEtag": "699f4dc8134431f49be83a4ccfd8ff0b"
+    },
+    "/images/writing-message.jpg": {
+      "path": "/images/writing-message.jpg",
+      "width": 1880,
+      "height": 1255,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#a9a9a9",
+        "#555555",
+        "#b4b4b4",
+        "#e6e6e6",
+        "#c7c7c7"
+      ],
+      "contentDescription": "黑白照片：一双手戴着手链和手表，在笔记本电脑键盘上打字，背景是模糊的窗户与城市轮廓。",
+      "subjectTags": [
+        "hands",
+        "laptop",
+        "typing",
+        "desk",
+        "black-and-white",
+        "office"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-08T05:50:21.073Z",
+      "sourceEtag": "8043b9f1665c19776e0696f9a9013409"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-08T05:50:21.073Z"
+  }
+}

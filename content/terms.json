@@ -1,0 +1,56 @@
+{
+  "title": "Psl Scale Terms of Use — Educational Rating Tool",
+  "description": "Terms for using Psl Scale: the tool is for entertainment, ratings are estimates, no medical or cosmetic advice, and the site is not affiliated with any PSL community.",
+  "h1": "Terms of Use",
+  "heroText": "These terms govern your use of Psl Scale. By using the site you accept them.",
+  "ctas": [
+    {
+      "label": "Read the Privacy Policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-tool-is",
+      "title": "What the tool is",
+      "body": "Psl Scale measures facial features from one photo and returns a rating on a 0–8 psl scale in half-point steps, a tier name, an estimated percentile and a per-feature explanation covering points such as jawline, canthal tilt and facial harmony. The rating is an automated estimate produced by geometry, not a verdict on your worth or your actual attractiveness."
+    },
+    {
+      "id": "entertainment",
+      "title": "Not advice, not a diagnosis",
+      "body": "You use the tool for interest and entertainment. The output is not medical, psychological, cosmetic or professional advice of any kind, and it does not diagnose anything. Decisions about your appearance, health or treatment belong to you and a qualified professional, not to a number on a screen."
+    },
+    {
+      "id": "estimates",
+      "title": "Ratings are estimates",
+      "body": "Photo quality, lighting, angle and expression all move the result. Percentile figures are estimates against a model of the general population, not measured statistics about you. Two photos of the same face can produce different scores; that is a property of the method, not an error to dispute."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Rate only faces you have permission to photograph and rate. Harassing anyone over a rating, uploading images of people who did not consent, or using the tool to demean others is a misuse of the site and grounds for withdrawing access."
+    },
+    {
+      "id": "independence",
+      "title": "Independent site",
+      "body": "Psl Scale is an independent site run by its owner. It is not affiliated with, endorsed by or connected to any PSL forum, community or rating site, and any reference to the looksmaxxing communities where the psl rating scale originated is historical context only. Third-party names belong to their owners."
+    },
+    {
+      "id": "liability",
+      "title": "No warranty, limited liability",
+      "body": "The site is provided as is, with no warranty of accuracy or fitness for any purpose. To the fullest extent the law allows, the owner is not liable for any harm arising from use of the tool or reliance on its output. If a part of this is unenforceable where you live, the rest still stands."
+    },
+    {
+      "id": "contact-term",
+      "title": "Questions about these terms",
+      "body": "Write through the form on the contact page. Reports of misuse and corrections to this page are read like any other message."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Psl Scale Terms of Use",
+    "url": "https://site.example/terms/"
+  }
+}
