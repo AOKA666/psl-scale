@@ -2,7 +2,7 @@
   "title": "Psl Scale — Rate Your Face 0–8 in Your Browser",
   "description": "Free PSL scale test: one front-facing photo, measured in your browser. Get a 0–8 score, tier name, percentile and a per-feature breakdown. Your photo never leaves your device.",
   "h1": "PSL Scale: Rate Your Face 0–8",
-  "heroText": "The PSL scale rates a face from 0 to 8 in half-point steps. Upload one front-facing photo and this tool measures your features right here in your browser — nothing is uploaded to a server — and returns your score, a tier name, an estimated percentile and a short explanation for each feature. It takes about 30 seconds and needs no sign-up.",
+  "heroText": "One front-facing photo is all it takes: your PSL score out of 8, a tier name, an estimated percentile and a per-feature breakdown — in about 30 seconds, no sign-up.",
   "ctas": [
     {
       "label": "Rate my face now",
@@ -19,7 +19,7 @@
     {
       "id": "tool",
       "title": "Rate your face",
-      "body": "Add one front-facing photo — drop it on the panel or press **Choose a photo** — then press **Rate my face**. The card works through four named stages on a progress bar: loading the face model, finding facial landmarks, measuring proportions, and mapping to the 0–8 ladder. When the score lands, the result replaces the photo area inside the same card: your score out of 8, your tier name, an estimated percentile, the ladder with your score marked, and a breakdown you can expand feature by feature. If the photo cannot be measured, the tool keeps it on screen and offers a retry. Everything runs on your device and your photo is never uploaded.",
+      "body": "Add one front-facing photo — drop it on the panel or press **Choose a photo** — then press **Rate my face**. The result replaces the photo inside the same card: your score out of 8, tier name, estimated percentile and a breakdown you can expand feature by feature. If a photo cannot be measured, the tool keeps it on screen and offers a retry.",
       "items": [
         {
           "title": "What you get",
@@ -38,29 +38,11 @@
     {
       "id": "how-it-works",
       "title": "How the PSL score works",
-      "body": "The PSL scale is a community rating system that scores facial attractiveness from 0 to 8, where 4 is the population median and 8 is practical perfection. [Incel Wiki's PSL rating reference](https://incels.wiki/w/PSL_rating) defines the full ladder. This tool measures the features that feed it — here is what a score means.",
+      "body": "The PSL scale is a community rating system that scores facial attractiveness from 0 to 8, where 4 is the population median and 8 is practical perfection. [Incel Wiki's PSL rating reference](https://incels.wiki/w/PSL_rating) defines the full ladder. Your browser locates 468 facial landmarks on your photo, measures proportions such as facial thirds, jawline shape and canthal tilt, and maps them onto that ladder in half-point steps — here is what a score means.",
       "items": [
         {
           "title": "Why scores are judged by harmony, not one feature",
           "body": "The community weighs overall facial harmony and facial asymmetry together: balance between the face's thirds and symmetry between its two sides move a score more than any single feature."
-        }
-      ],
-      "steps": [
-        {
-          "title": "You add a photo",
-          "body": "One front-facing photo. Straight-on angle, neutral expression, even lighting gives the most repeatable result."
-        },
-        {
-          "title": "Your browser measures features",
-          "body": "The page locates 468 facial landmarks on your device and measures proportions such as facial thirds, jawline shape and canthal tilt — the vertical balance of your face in three equal bands, the definition of your jaw, and the angle of your eye line."
-        },
-        {
-          "title": "Measurements map to a score",
-          "body": "Your proportions are mapped onto the 0–8 PSL ladder in half-point steps, so a result can sit between tiers."
-        },
-        {
-          "title": "You get score, tier and percentile",
-          "body": "Alongside the score you see an estimated percentile — roughly where the result falls in the population — and a per-feature breakdown you can act on or simply understand."
         }
       ],
       "table": {
@@ -204,22 +186,21 @@
     {
       "id": "limitations",
       "title": "What this score is — and is not",
-      "body": "Treat the result as a community-standard estimate, not a scientific or medical assessment. PSL comes from internet forums, and its tiers are community conventions, not clinical categories. A photo can also move your score: harsh lighting, a tilted head or a wide lens changes measured proportions, so the same face under a better photo can land half a point higher. The tool does not promise accuracy, and it gives no advice on changing how you look. Questions or a result that looks off? [Write to us](/contact/). For how your photo is handled, see the [privacy policy](/privacy/); for the terms around using the tool, see the [terms of use](/terms/)."
+      "body": "Treat the result as a community-standard estimate, not a scientific or medical assessment: its tiers are community conventions, not clinical categories. Photo conditions — angle, lighting, lens — can move a score by half a point, and the tool gives no advice on changing how you look. Questions or a result that looks off? [Write to us](/contact/). See the [privacy policy](/privacy/) and [terms of use](/terms/) for how your photo is handled and the rules around using the tool."
     },
     {
       "id": "faq",
-      "title": "PSL scale FAQ",
-      "body": "Short answers to the questions people bring to the PSL scale."
+      "title": "PSL scale FAQ"
     }
   ],
   "faq": [
     {
       "question": "What is the PSL scale?",
-      "answer": "A 0–8 rating scale for facial attractiveness that came out of the Puahate, Sluthate and Lookism forums, whose initials give it its name. 4 is an average face, 8 is near-perfect, and results use half-point steps. It remains the standard vocabulary in looksmaxxing communities, and this tool maps your measured features onto that same ladder."
+      "answer": "A 0–8 rating scale for facial attractiveness that came out of the Puahate, Sluthate and Lookism forums, whose initials give it its name. 4 is an average face, 8 is near-perfect, and results use half-point steps."
     },
     {
       "question": "How does the PSL scale compare to the 1–10 scale?",
-      "answer": "Communities rated faces on a 1–10 scale first, then on the decile scale, before settling on PSL, which the community reference describes as measuring attractiveness on a more normal distribution: a 0–8 ladder in half-point steps instead of one number per decile. PSL 4 is the population midpoint on the 0–8 PSL ladder; on the older 1–10 decile ladder the midpoint is decile 5, not 4. Higher scores climb the same ladder in finer steps."
+      "answer": "Communities rated faces on a 1–10 decile scale first, then settled on PSL, which the community reference describes as measuring attractiveness on a more normal distribution: a 0–8 ladder instead of one number per decile. PSL 4 is the population midpoint; on the older 1–10 ladder the midpoint is decile 5, not 4."
     },
     {
       "question": "What PSL score is a gigachad?",
@@ -227,11 +208,11 @@
     },
     {
       "question": "Does my photo get uploaded or saved?",
-      "answer": "No. The measurement runs in your browser on your own device, no account is needed, and nothing is stored. Close the page and the photo is gone."
+      "answer": "No — the measurement runs on your own device and nothing is stored. Close the page and the photo is gone."
     },
     {
       "question": "Why did I get a different score on a second photo?",
-      "answer": "The tool measures proportions from pixels, so angle, lighting and lens distance change them. Rate yourself from a straight-on, well-lit, neutral photo, and repeat results will land much closer together. If a photo cannot be measured at all, the tool keeps it on screen so you can retry or swap in a better one."
+      "answer": "The tool measures proportions from pixels, so angle, lighting and lens distance change them. A straight-on, well-lit, neutral photo gives repeatable results, and a photo that cannot be measured at all stays on screen so you can retry."
     }
   ],
   "schema": {

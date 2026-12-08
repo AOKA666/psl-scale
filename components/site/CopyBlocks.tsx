@@ -32,6 +32,20 @@ function Table({ table }: { table: NonNullable<PageSection["table"]> }) {
           ))}
         </tbody>
       </table>
+      {table.lastCheckedAt ? (
+        <figcaption className="copy-table-note">
+          Tier definitions last checked{" "}
+          {new Date(table.lastCheckedAt).toLocaleDateString("en-GB", {
+            day: "numeric",
+            month: "long",
+            year: "numeric",
+          })}
+          , source:{" "}
+          <a href={table.rows[0]?.sourceUrl ?? "https://incels.wiki/w/PSL_rating"}>
+            incels.wiki
+          </a>
+        </figcaption>
+      ) : null}
     </figure>
   );
 }
