@@ -22,10 +22,11 @@ export default function HistoryOfPslPage({ content, config }: NativeRouteProps) 
             </p>
           ) : null}
         </Container>
-        <Container className="policy-page">
+        {/* Every section carries the page container itself; a Container here would put a second gutter on them. */}
+        <div className="policy-page">
           <PageSections sections={content.sections} />
           <PageFaq faq={content.faq} />
-        </Container>
+        </div>
         {cta ? (
           <Closing
             id="try-the-tool"
