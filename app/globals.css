@@ -223,7 +223,9 @@ input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9F
 .copy-table table{width:100%;border-collapse:collapse;font-size:var(--step--1)}
 .copy-table caption{text-align:left;padding-block:var(--space-related,12px);color:var(--text-muted)}
 .copy-table th,.copy-table td{border:1px solid var(--line);padding:10px 14px;text-align:left;vertical-align:top}
-.copy-table th{background:var(--surface-alt);font-weight:600}
+/* Column heads stay on one line: at phone width a wrapped head ("PSL score"
+   on two lines in a 72px column) reads as a broken column. */
+.copy-table th{background:var(--surface-alt);font-weight:600;white-space:nowrap}
 .copy-table-note{margin-top:var(--s-1);font-size:var(--step--1);color:var(--text-muted)}
 .copy-table-note a{color:inherit}
 .copy-figure{margin:0}

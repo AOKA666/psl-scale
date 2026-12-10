@@ -20,9 +20,10 @@ export default function PrivacyPage({ content, config }: NativeRouteProps) {
             </p>
           ) : null}
         </Container>
-        <Container className="policy-page">
+        {/* Every section carries the page container itself; a Container here would put a second gutter on them. */}
+        <div className="policy-page">
           <PageSections sections={content.sections} />
-        </Container>
+        </div>
       </main>
       <SiteFooter config={config} />
     </>
