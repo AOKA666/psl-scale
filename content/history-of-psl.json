@@ -42,7 +42,7 @@
     {
       "id": "recalibration",
       "title": "Why the community left 1–10 for 0–8",
-      "body": "The familiar 1–10 scale gave users ten whole numbers, and forum raters felt it got inflated: most faces crowded into a polite middle band, and the decimals meant nothing agreed on. The community's fix was to recalibrate to a 0–8 range with half-step tiers — a decile system where each step is a defined slice of the population, and percentile ranges attach to each tier. Same instinct as the old threads (score harshly, place people precisely), but with a table everyone could read the same way. Our own tool follows that convention: it scores 0–8 in half steps, names the tier using community-style naming, and gives a percentile, with the mapping rules written out on [our PSL scale chart](/#tool) so any result can be checked against the table."
+      "body": "The familiar 1–10 scale gave users ten whole numbers, and forum raters felt it got inflated: most faces crowded into a polite middle band, and the decimals meant nothing agreed on. The community's fix was to recalibrate to a 0–8 range with half-step tiers — a decile system where each step is a defined slice of the population, and percentile ranges attach to each tier. Same instinct as the old threads (score harshly, place people precisely), but with a table everyone could read the same way. Our own tool follows that convention: it scores 0–8 in half steps, names the tier using community-style naming, and gives a percentile, with the mapping rules written out on [our PSL scale chart](/#tool) so any result can be checked against the table. What each step of that 0-8 range means today is read out on [the PSL scale explained](/psl-scale-explained/) page."
     },
     {
       "id": "real-output",

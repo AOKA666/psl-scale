@@ -149,6 +149,17 @@
       "navLabel": "PSL scale test",
       "lastModified": "2026-12-10",
       "canonical": "/psl-scale-test/"
+    },
+    {
+      "path": "/psl-scale-explained/",
+      "contentKey": "psl-scale-explained",
+      "role": "guide",
+      "title": "PSL Rating Scale Explained: 0–8 in Looksmaxxing",
+      "description": "What the PSL rating scale means, how the 0–8 tiers read, and which facial proportions the score reflects — then score one photo in your browser, no upload.",
+      "index": true,
+      "navLabel": "PSL scale explained",
+      "lastModified": "2026-12-11",
+      "canonical": "/psl-scale-explained/"
     }
   ],
   "nav": [
@@ -157,18 +168,22 @@
       "href": "/#how-it-works"
     },
     {
-    "label": "PSL history",
-    "href": "/history-of-psl/"
-  },
-  {
-    "label": "PSL scale test",
-    "href": "/psl-scale-test/"
-  },
-  {
-    "label": "Contact",
-    "href": "/contact/"
-  }
- ],
+      "label": "PSL history",
+      "href": "/history-of-psl/"
+    },
+    {
+      "label": "PSL scale explained",
+      "href": "/psl-scale-explained/"
+    },
+    {
+      "label": "PSL scale test",
+      "href": "/psl-scale-test/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
   "footerGroups": [
     {
       "title": "The tool",
@@ -189,6 +204,10 @@
         {
           "label": "PSL history",
           "href": "/history-of-psl/"
+        },
+        {
+          "label": "PSL scale explained",
+          "href": "/psl-scale-explained/"
         },
         {
           "label": "PSL scale test",

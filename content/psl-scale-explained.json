@@ -1,0 +1,107 @@
+{
+  "title": "PSL Rating Scale Explained: 0–8 in Looksmaxxing",
+  "description": "What the PSL rating scale means, how the 0–8 tiers read, and which facial proportions the score reflects — then score one photo in your browser, no upload.",
+  "h1": "The PSL Rating Scale Explained: How to Read 0–8",
+  "heroText": "The PSL rating scale is the looksmaxxing community's 0–8 face rating, scored in half-point steps: 4 is the midpoint of an ordinary face, and 8 is the practical ceiling. It is a subculture shorthand, not a scientific measurement. This page reads the bands, names what the score is built from, and shows how to run one photo through the browser scorer without it leaving your device.",
+  "ctas": [
+    {
+      "label": "Score one photo in your browser",
+      "href": "/psl-scale-test/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-scale-is",
+      "title": "What the PSL scale is",
+      "body": "The PSL scale is a community face-rating convention: a score from 0 to 8, awarded in half-point steps, with a band and a percentile attached. The letters are an acronym from the forums where the convention took shape — Puahate, Sluthate and Lookism. The full origin story belongs on [History of the PSL scale](/history-of-psl/); what matters for reading a score is the range itself: 0–8, half steps, community-run."
+    },
+    {
+      "id": "reading-the-bands",
+      "title": "Reading the bands: 4 is the middle, 8 is the ceiling",
+      "body": "The scale's anchor is 4: the midpoint, an ordinary face. Not a bad face — the middle of the range. At the other end, 8 is the practical ceiling rather than an absolute top: the community's table runs to 8, and the top band is where the scale stops, not where human appearance stops. Between neighbouring bands the difference is one of degree. A half step marks a small but visible shift in the face's overall read — it does not turn one face into a different kind of face. Half steps exist for that reason: whole numbers were too coarse for faces that sit close together, so the scale gives the community a finer shorthand without pretending the difference is dramatic."
+    },
+    {
+      "id": "how-scores-are-used",
+      "title": "How the community actually uses scores",
+      "body": "In practice, a PSL score is shorthand. It gets used in discussion and comparison the way any subculture uses a shared number: to place a face on a table quickly, to argue about a ranking, to say 'about a 4.5' instead of writing a paragraph. That is all it is. It is a subculture convention with a pseudoscience caveat attached — publicly labelled pseudoscience, not a validated scientific measure — and it is not a measurement of a person's worth. Treat the number as a community reference point, not a verdict."
+    },
+    {
+      "id": "what-the-score-is-built-from",
+      "title": "What the score is built from",
+      "body": "The scorer does not produce a number from nothing. It reports the measurements behind the score in the same terms the browser tool uses, so the numbers on a result page have a referent:",
+      "items": [
+        {
+          "title": "Facial thirds and proportions",
+          "body": "How the forehead, midface and lower face divide vertically, and how the midface ratio reads. The tool reports these as measured proportions."
+        },
+        {
+          "title": "Symmetry",
+          "body": "Left–right agreement in the landmark positions. The tool flags deviations as small deductions rather than pass/fail judgments."
+        },
+        {
+          "title": "Overall harmony",
+          "body": "How the measured proportions combine into the face's overall read — the summary line the tool shows alongside the individual features."
+        },
+        {
+          "title": "Canthal tilt",
+          "body": "The angle between the eye corners. The tool reports the tilt as a measured angle."
+        },
+        {
+          "title": "Jawline",
+          "body": "Jaw definition and contour read from the landmarks; the tool names it as one of the factors behind the score."
+        },
+        {
+          "title": "On a result page",
+          "body": "A score of 4.5 in the Average band is explained by the features above: a midface ratio inside the neutral band, a small asymmetry deduction, and jaw definition named as the largest single factor. The number has a referent; the result page is an audit trail, not a bare score."
+        }
+      ]
+    },
+    {
+      "id": "misreadings",
+      "title": "Common misreadings to clear up",
+      "body": "A few assumptions travel with the scale and are worth separating from what it actually says.",
+      "items": [
+        {
+          "title": "A score is not an aesthetic verdict",
+          "body": "It is a convention's shorthand, not a judgment on whether a face is good or bad. The scale reads proportions; it does not settle beauty."
+        },
+        {
+          "title": "Average is not bad",
+          "body": "A 4 is the midpoint of an ordinary face. Most faces sit around the middle by definition; average is the middle of the range, not a failing grade."
+        },
+        {
+          "title": "Camera angle and lens distort a reading",
+          "body": "A tilted phone, a close lens or bad light can move a measurement. The scorer reads the photo it is given, so a distorted photo gives a distorted reading."
+        },
+        {
+          "title": "Two people can sit half a point apart and look nothing alike",
+          "body": "A half step is a small difference in the measured features, not a claim that two faces are interchangeable. Faces can land near each other on the table and still read completely differently."
+        }
+      ]
+    },
+    {
+      "id": "run-the-self-check",
+      "title": "Run the self-check in one step",
+      "body": "The self-check takes one front-facing photo. Open the scorer on [the PSL scale test](/psl-scale-test/), choose a straight-on, well-lit photo, and read the result on your own device: nothing is uploaded, no account is needed, and the measurement runs in the browser. You get the score, the band, and the per-feature explanation behind it."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does PSL stand for?",
+      "answer": "The letters are usually expanded as Puahate, Sluthate and Lookism — the forums where the convention took shape. The full story is on [History of the PSL scale](/history-of-psl/)."
+    },
+    {
+      "question": "Is 5 a good score?",
+      "answer": "On a 0–8 scale with 4 as the midpoint, 5 sits a half step above ordinary. It is an above-middle score, not a top-tier one. Whether that counts as 'good' depends on what you are comparing — and the scale is a community convention, not a verdict."
+    },
+    {
+      "question": "How does the 0–8 scale differ from a 1–10 scale?",
+      "answer": "The 0–8 scale uses half steps and a defined midpoint at 4; the 1–10 scale uses whole numbers and was felt to inflate scores by crowding faces into a polite middle. The community moved to 0–8 to make each step a narrower slice and to attach percentiles to the bands."
+    },
+    {
+      "question": "Does the photo leave my device?",
+      "answer": "No. The scorer reads the photo in your browser; it is never uploaded to a server and never stored there. No account is needed."
+    }
+  ]
+}

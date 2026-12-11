@@ -114,15 +114,18 @@ const VISITOR_PIPELINE_TOKEN = /\b(?:(?:bounded\s+)?validation[- ]preview|valida
 const VISITOR_PIPELINE_SENTENCE = /\b(?:validation[- ]preview|bounded(?: validation)? preview|validation plan|checkout is disabled during validation|disabled during validation|checkout disabled|during validation|concurrency_slot(?:_opened)?|concurrency slot|closed-slot|before the slot opens|after the slot opens)\b/i;
 
 function destutterHeading(value: string): string {
+  // A stutter is the same phrase twice in a row ("the the", "PSL scale PSL
+  // scale"). A phrase repeated later in the heading is the sentence's own
+  // grammar ("4 is the middle, 8 is the ceiling"), so only adjacent repeats
+  // are collapsed: approved copy renders as written.
   const words = value.trim().split(/\s+/);
   if (words.length < 4) return value.trim();
   for (let n = Math.min(4, Math.floor(words.length / 2)); n >= 2; n -= 1) {
-    for (let i = 0; i + n < words.length; i += 1) {
+    for (let i = 0; i + 2 * n <= words.length; i += 1) {
       const phrase = words.slice(i, i + n).map((word) => word.toLowerCase()).join(" ");
-      for (let j = i + n; j + n <= words.length; j += 1) {
-        if (words.slice(j, j + n).map((word) => word.toLowerCase()).join(" ") === phrase) {
-          return [...words.slice(0, j), ...words.slice(j + n)].join(" ");
-        }
+      const next = words.slice(i + n, i + 2 * n).map((word) => word.toLowerCase()).join(" ");
+      if (phrase === next) {
+        return [...words.slice(0, i + n), ...words.slice(i + 2 * n)].join(" ");
       }
     }
   }
