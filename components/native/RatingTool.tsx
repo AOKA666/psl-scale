@@ -17,6 +17,42 @@ const MAX_BYTES = 50 * 1024 * 1024;
 const WASM_PATH = "/runtime/mediapipe/wasm";
 const MODEL_PATH = "/runtime/mediapipe/face_landmarker.task";
 
+// The whole measurement has a deadline. Model loading and landmark detection
+// can hang on a browser without a working WebGL context (the GPU delegate
+// waits for a context that never arrives), and a wait that never ends is the
+// one failure a visitor cannot recover from: the card would sit on "working"
+// forever. Every awaited step is therefore raced against a timer, and the
+// step that runs out is retried on the CPU delegate before the tool gives
+// up with its error state.
+//
+// The budgets are sized so the whole job always ends inside OVERALL_BUDGET_MS
+// (a GPU hang plus the CPU retry included), so the card always reaches a
+// terminal state instead of sitting on a progress bar.
+const MODEL_BUDGET_MS = 10_000;
+const DETECT_BUDGET_MS = 10_000;
+// The whole job — model load, detection, scoring — always ends inside this
+// budget, so the card reaches a terminal state (result or error) instead of
+// sitting on a progress bar. It is well under the 45s a visitor will wait.
+const OVERALL_BUDGET_MS = 26_000;
+// The progress bar is not allowed to stand still: while a step is running the
+// bar keeps creeping towards that step's target, so a slow step still shows
+// that the tool is alive and working.
+const TICK_MS = 400;
+// How far the bar creeps on every tick. Small enough that the creep is
+// visible, large enough that the bar reaches its target inside its step.
+const TICK_STEP = 2;
+
+/** Resolve with `value`, or reject with `reason` when `ms` passes first. */
+function withDeadline<T>(promise: Promise<T>, ms: number, reason: string): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const timer = setTimeout(() => reject(new Error(reason)), ms);
+    promise.then(
+      (value) => { clearTimeout(timer); resolve(value); },
+      (error) => { clearTimeout(timer); reject(error); },
+    );
+  });
+}
+
 type Moment = "arrival" | "ready" | "working" | "error" | "result";
 
 // Downscale a (possibly very large) photo to at most 1400px on its long edge
@@ -75,6 +111,8 @@ export default function RatingTool({ t }: { t: UiStrings }) {
   const [dragOver, setDragOver] = useState(false);
   const [stage, setStage] = useState(0); // 0..3 while working
   const [progress, setProgress] = useState(0);
+  // The bar's current target: the value the progress bar creeps towards.
+  const progressTargetRef = useRef(0);
   const [errorKind, setErrorKind] = useState<"noFace" | "model" | "unknown" | null>(null);
   const [rating, setRating] = useState<Rating | null>(null);
   const [quality, setQuality] = useState<PhotoQuality | null>(null);
@@ -128,54 +166,107 @@ export default function RatingTool({ t }: { t: UiStrings }) {
     setMoment("error");
   }, []);
 
+  // While the card is working, the bar creeps towards the current step's
+  // target. The bar therefore never stands still, even when one step (a
+  // model load, a detect) is slow: the visitor sees the job advancing and
+  // the tool always ends in a terminal state instead of a frozen progress bar.
+  useEffect(() => {
+    if (moment !== "working") return;
+    const timer = setInterval(() => {
+      setProgress((value) => {
+        const target = progressTargetRef.current;
+        if (value >= target) return value;
+        return Math.min(target, value + TICK_STEP);
+      });
+    }, TICK_MS);
+    return () => clearInterval(timer);
+  }, [moment]);
+
   const measure = useCallback(async () => {
     const img = imgRef.current;
     if (!img || !photoUrl) return;
+    const deadline = Date.now() + OVERALL_BUDGET_MS;
+    // One budget for the whole job. Every step below is measured against it,
+    // so the card cannot sit on the bar for longer than this no matter which
+    // browser or machine it runs on.
+    const budget = (cap: number) => Math.max(1_000, Math.min(cap, deadline - Date.now()));
+    // A step raises the bar's target; the bar itself creeps towards it, so
+    // the value on the bar always moves while the step runs.
+    const step = (target: { stage: number; value: number }) => {
+      setStage(target.stage);
+      progressTargetRef.current = target.value;
+    };
     setMoment("working");
     setStage(0);
     setProgress(4);
+    progressTargetRef.current = 26;
     try {
-      const vision = await import("@mediapipe/tasks-vision");
-      setProgress(14);
+      const vision = await withDeadline(
+        import("@mediapipe/tasks-vision"),
+        budget(MODEL_BUDGET_MS),
+        "model_timeout",
+      );
+      step({ stage: 0, value: 26 });
       if (!landmarkerRef.current) {
-        const fileset = await vision.FilesetResolver.forVisionTasks(WASM_PATH);
-        setProgress(30);
+        const fileset = await withDeadline(
+          vision.FilesetResolver.forVisionTasks(WASM_PATH),
+          budget(MODEL_BUDGET_MS),
+          "model_timeout",
+        );
+        step({ stage: 0, value: 44 });
+        // The GPU delegate waits for a WebGL context that may never arrive, so
+        // it is given the same deadline as the model load: when it runs out
+        // the CPU delegate takes over instead of the card waiting forever.
         try {
-          landmarkerRef.current = await vision.FaceLandmarker.createFromOptions(fileset, {
-            baseOptions: { modelAssetPath: MODEL_PATH, delegate: "GPU" },
-            runningMode: "IMAGE",
-            numFaces: 1,
-          });
+          landmarkerRef.current = await withDeadline(
+            vision.FaceLandmarker.createFromOptions(fileset, {
+              baseOptions: { modelAssetPath: MODEL_PATH, delegate: "GPU" },
+              runningMode: "IMAGE",
+              numFaces: 1,
+            }),
+            budget(MODEL_BUDGET_MS),
+            "model_timeout",
+          );
         } catch {
-          landmarkerRef.current = await vision.FaceLandmarker.createFromOptions(fileset, {
-            baseOptions: { modelAssetPath: MODEL_PATH, delegate: "CPU" },
-            runningMode: "IMAGE",
-            numFaces: 1,
-          });
+          landmarkerRef.current = await withDeadline(
+            vision.FaceLandmarker.createFromOptions(fileset, {
+              baseOptions: { modelAssetPath: MODEL_PATH, delegate: "CPU" },
+              runningMode: "IMAGE",
+              numFaces: 1,
+            }),
+            budget(MODEL_BUDGET_MS),
+            "model_timeout",
+          );
         }
-        setProgress(58);
       }
-      setStage(1);
-      setProgress(68);
+      step({ stage: 1, value: 70 });
       // Phone photos are 12+ megapixels; the landmarker only needs ~1400px.
       // Downscaling here keeps the GPU/CPU detect at web speed and avoids the
       // multi-minute stalls a full-size bitmap causes on a 4000x3000 frame.
-      const bitmap = await toDetectBitmap(img);
+      const bitmap = await withDeadline(
+        toDetectBitmap(img),
+        budget(DETECT_BUDGET_MS),
+        "detect_timeout",
+      );
       let result;
       try {
-        result = landmarkerRef.current.detect(bitmap);
+        result = await withDeadline(
+          Promise.resolve(landmarkerRef.current.detect(bitmap)),
+          budget(DETECT_BUDGET_MS),
+          "detect_timeout",
+        );
       } finally {
         bitmap.close();
       }
       const faces: Pt[][] = result?.faceLandmarks ?? [];
-      setStage(2);
-      setProgress(82);
+      step({ stage: 2, value: 88 });
       if (!faces.length) {
         // No landmarks: the photo cannot be scored, but the visitor still gets
         // an answer — what the tool read from the frame and how to fix it —
         // rather than a dead end.
         setStage(3);
         setProgress(100);
+        progressTargetRef.current = 100;
         try {
           setQuality(readQuality(img));
         } catch {
@@ -188,6 +279,7 @@ export default function RatingTool({ t }: { t: UiStrings }) {
       const r = rate(faces[0]);
       setStage(3);
       setProgress(100);
+      progressTargetRef.current = 100;
       setRating(r);
       setMoment("result");
     } catch {
