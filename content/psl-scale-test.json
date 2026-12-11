@@ -79,7 +79,7 @@
     {
       "id": "score-bands",
       "title": "What each band on the ladder means",
-      "body": "The community splits 0–8 into bands. Read a score by its band first and its decimal second, because a half point inside a band is close to noise in a single photo.",
+      "body": "The community splits 0–8 into bands. Read a score by its band first and its decimal second, because a half point inside a band is close to noise in a single photo. Reading the range band by band, midpoint to ceiling, is what [the PSL scale explained](/psl-scale-explained/) page sets out.",
       "table": {
         "caption": "PSL score bands on the 0–8 ladder",
         "columns": ["Band", "Where it sits", "How the community reads it"],

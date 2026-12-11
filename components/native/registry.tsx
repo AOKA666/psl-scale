@@ -10,6 +10,7 @@ import PrivacyPage from "./PrivacyPage";
 import TermsPage from "./TermsPage";
 import HistoryOfPslPage from "./HistoryOfPslPage";
 import PslScaleTestPage from "./PslScaleTestPage";
+import PslScaleExplainedPage from "./PslScaleExplainedPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -28,5 +29,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/terms/": TermsPage,
   "/history-of-psl/": HistoryOfPslPage,
   "/psl-scale-test/": PslScaleTestPage,
+  "/psl-scale-explained/": PslScaleExplainedPage,
 };
 
