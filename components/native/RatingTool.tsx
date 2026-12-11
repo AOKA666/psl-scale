@@ -12,6 +12,15 @@ import { rate, type Pt, type Rating } from "@/lib/rating/engine";
 import { analyzePixels, qualityVerdicts, type PhotoQuality } from "@/lib/rating/quality";
 import type { UiStrings } from "@/lib/ui-strings";
 import { formatMessage } from "@/lib/ui-strings";
+import {
+  durationBucket,
+  loadBucket,
+  reportExport,
+  reportModelReady,
+  reportTaskComplete,
+  reportTaskError,
+  reportTaskStart,
+} from "@/lib/site-analytics";
 
 const MAX_BYTES = 50 * 1024 * 1024;
 const WASM_PATH = "/runtime/mediapipe/wasm";
@@ -185,6 +194,11 @@ export default function RatingTool({ t }: { t: UiStrings }) {
   const measure = useCallback(async () => {
     const img = imgRef.current;
     if (!img || !photoUrl) return;
+    const startedAt = Date.now();
+    // The run starts here, at the moment the visitor presses the button.
+    // The input source says how the photo arrived: the visitor's own upload
+    // or one of the site's example photos.
+    reportTaskStart({ input_source: inputSourceRef.current });
     const deadline = Date.now() + OVERALL_BUDGET_MS;
     // One budget for the whole job. Every step below is measured against it,
     // so the card cannot sit on the bar for longer than this no matter which

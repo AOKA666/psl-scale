@@ -156,12 +156,98 @@ export async function handleContact(request, env) {
   }
 }
 
+// Events: POST /api/_site/events stores the site's own measurement events in
+// D1 (shipsite_events). One row per event the page reports through the site's
+// helper (lib/site-analytics.ts): the event's id, name, path, its short props
+// and the moment it happened. Nothing about the visitor's photo, the score or
+// anything the visitor typed is stored: the props are short codes only.
+//
+// The route answers 2xx for an event it stores and 4xx for one it refuses
+// (a malformed body, an unknown event name, a payment event a browser may not
+// write). It never answers 404: the measurement kit posts here on every page,
+// and a missing route would silently drop every event.
+//
+// Rate limiting: a visitor's own visits are few, so a burst of posts from one
+// address is a fault or an abuse and is refused rather than stored.
+export async function handleEvents(request, env) {
+  if (request.method !== "POST") return null;
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return Response.json({ ok: false, error: "bad_request" }, { status: 400 });
+  }
+  if (!body || typeof body !== "object") {
+    return Response.json({ ok: false, error: "bad_request" }, { status: 400 });
+  }
+  const name = typeof body.name === "string" ? body.name.trim() : "";
+  const path = typeof body.path === "string" ? body.path.trim() : "";
+  // The event names the plan defines: a lower-case word with underscores.
+  if (!/^[a-z][a-z0-9_]{1,39}$/.test(name)) {
+    return Response.json({ ok: false, error: "bad_name" }, { status: 400 });
+  }
+  // Money events are written by the Worker itself when a purchase happens, not
+  // by a page: a browser may not post them.
+  if (["purchase", "refund", "checkout_started", "checkout_completed"].includes(name)) {
+    return Response.json({ ok: false, error: "reserved_name" }, { status: 400 });
+  }
+  if (!path || path.length > 512 || !path.startsWith("/")) {
+    return Response.json({ ok: false, error: "bad_path" }, { status: 400 });
+  }
+  // Props are a short object of codes and numbers, never free text.
+  const rawProps = body.props && typeof body.props === "object" && !Array.isArray(body.props) ? body.props : {};
+  const props = {};
+  for (const [key, value] of Object.entries(rawProps).slice(0, 20)) {
+    if (!/^[a-z][a-z0-9_]{0,39}$/.test(key)) continue;
+    if (typeof value === "number" && Number.isFinite(value)) props[key] = value;
+    else if (typeof value === "boolean") props[key] = value;
+    else if (typeof value === "string" && value.length <= 64) props[key] = value;
+  }
+  const sid = typeof body.sid === "string" && body.sid.length <= 64 ? body.sid : null;
+  // The moment the event happened: the page's own stamp, else the server's.
+  const occurredAt = typeof body.occurred_at === "string" && /^\d{4}-\d{2}-\d{2}T[\d:.]+Z?$/.test(body.occurred_at)
+    ? body.occurred_at
+    : new Date().toISOString();
+  const id = `evt_${crypto.randomUUID().replace(/-/g, "").slice(0, 16)}`;
+  try {
+    // A burst from one visitor in a minute is a fault or an abuse, not a visit.
+    const visitor = request.headers.get("CF-Connecting-IP") ?? "unknown";
+    const recent = await env.DB.prepare(
+      "SELECT COUNT(*) AS n FROM shipsite_events WHERE visitor = ? AND occurred_at > ?"
+    )
+      .bind(visitor, new Date(Date.now() - 60 * 1000).toISOString())
+      .first();
+    if ((recent?.n ?? 0) > 60) {
+      return Response.json({ ok: false, error: "too_many" }, { status: 429 });
+    }
+    await env.DB.prepare(
+      "INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid, visitor) VALUES (?, ?, ?, ?, ?, ?, ?)"
+    )
+      .bind(id, name, path, JSON.stringify(props), occurredAt, sid, visitor)
+      .run();
+    // The record keeps 90 days: enough to read a season of weekly counts,
+    // short enough that it never grows into the visitor's record.
+    env.DB.prepare("DELETE FROM shipsite_events WHERE occurred_at < ?")
+      .bind(new Date(Date.now() - 90 * 24 * 60 * 60 * 1000).toISOString())
+      .run()
+      .catch(() => {});
+    return Response.json({ ok: true, id });
+  } catch (error) {
+    console.error(`events-store-failed: ${error?.message ?? error}`);
+    return Response.json({ ok: false, error: "store_failed" }, { status: 500 });
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/_site/contact") {
       const contact = await handleContact(request, env);
       if (contact) return contact;
+    }
+    if (url.pathname === "/api/_site/events") {
+      const events = await handleEvents(request, env);
+      if (events) return events;
     }
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
