@@ -132,7 +132,9 @@ img{max-width:100%;height:auto}
 .btn-primary{width:100%;max-width:480px;min-height:56px;margin-inline:auto;background:var(--accent);color:var(--chalk)}
 .btn-primary:hover{background:var(--accent-deep)}
 .btn-primary:active{background:var(--accent-pressed)}
-.btn-primary[aria-disabled="true"]{background:var(--notready);color:#F3F6F0;cursor:not-allowed}
+/* A disabled primary button still has to be readable: a pale fill with pale
+   text was only 1.6:1. It keeps the muted surface but takes the dark ink. */
+.btn-primary[aria-disabled="true"]{background:var(--notready);color:var(--text);cursor:not-allowed}
 .btn-primary[aria-busy="true"]{background:var(--accent-deep)}
 .btn-secondary{background:transparent;color:var(--accent);border-color:var(--secondary)}
 .btn-secondary:hover{background:#E9EFE8;border-color:var(--accent)}
