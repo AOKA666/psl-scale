@@ -156,9 +156,90 @@ export async function handleContact(request, env) {
   }
 }
 
+// Events: POST /api/_site/events records one measured event in D1 (table
+// shipsite_events). The measurement kit posts every page view and every key
+// action here; the answer is JSON and never a 404, so a visitor's visit is
+// recorded even when the site's own pages carry no analytics id.
+//
+// The body is {name, path, props, sid}. The name must match the contract's
+// ^[a-z][a-z0-9_]{1,39}$; the commerce names are Worker-only (they are
+// written with evs_ ids when a payment settles) and are refused with 400, so
+// nothing a browser sends can forge them. The id is the Worker's own
+// "evt_" + 16 hex characters, and occurred_at is the Worker's clock, never
+// the browser's.
+const EVENT_NAME = /^[a-z][a-z0-9_]{1,39}$/;
+const COMMERCE_EVENT_NAMES = new Set(["purchase", "refund", "checkout_started", "checkout_completed"]);
+const EVENT_RATE_LIMIT = 120; // one visitor's events per minute
+const EVENT_RETENTION_DAYS = 90;
+
+function eventId() {
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  return "evt_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function eventVisitor(request) {
+  return request.headers.get("x-shipsite-qa-visit") || request.headers.get("CF-Connecting-IP") || "unknown";
+}
+
+export async function handleEvents(request, env) {
+  if (request.method !== "POST") return null;
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return Response.json({ ok: false, error: "Send the event as JSON." }, { status: 400 });
+  }
+  const name = typeof body?.name === "string" ? body.name.trim() : "";
+  if (COMMERCE_EVENT_NAMES.has(name)) {
+    return Response.json({ ok: false, error: "That event is recorded by the site itself." }, { status: 400 });
+  }
+  if (!EVENT_NAME.test(name)) {
+    return Response.json({ ok: false, error: "Unknown event name." }, { status: 400 });
+  }
+  const path = typeof body?.path === "string" ? body.path.slice(0, 300) : "";
+  const sid = typeof body?.sid === "string" ? body.sid.slice(0, 80) : "";
+  let props = {};
+  if (body?.props && typeof body.props === "object" && !Array.isArray(body.props)) {
+    try {
+      props = JSON.parse(JSON.stringify(body.props));
+    } catch {
+      props = {};
+    }
+  }
+  const visitor = eventVisitor(request);
+  const now = new Date().toISOString();
+  try {
+    const recent = await env.DB.prepare(
+      "SELECT COUNT(*) AS n FROM shipsite_events WHERE visitor = ? AND occurred_at > ?"
+    )
+      .bind(visitor, new Date(Date.now() - 60 * 1000).toISOString())
+      .first();
+    if ((recent?.n ?? 0) >= EVENT_RATE_LIMIT) {
+      return Response.json({ ok: false, error: "too_many" }, { status: 429 });
+    }
+    await env.DB.prepare(
+      "INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid, visitor) VALUES (?, ?, ?, ?, ?, ?, ?)"
+    )
+      .bind(eventId(), name, path, JSON.stringify(props), now, sid, visitor)
+      .run();
+    // The record keeps 90 days of activity and no more.
+    const cutoff = new Date(Date.now() - EVENT_RETENTION_DAYS * 24 * 60 * 60 * 1000).toISOString();
+    await env.DB.prepare("DELETE FROM shipsite_events WHERE occurred_at < ?").bind(cutoff).run();
+    return Response.json({ ok: true });
+  } catch (error) {
+    console.error(`event-store-failed: ${error?.message ?? error}`);
+    return Response.json({ ok: false, error: "The event could not be stored." }, { status: 500 });
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/api/_site/events") {
+      const events = await handleEvents(request, env);
+      if (events) return events;
+    }
     if (url.pathname === "/api/_site/contact") {
       const contact = await handleContact(request, env);
       if (contact) return contact;
