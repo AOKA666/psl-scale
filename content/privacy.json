@@ -1,8 +1,8 @@
 {
-  "title": "Psl Scale Privacy Policy — Your Photo Never Leaves Your Device",
-  "description": "Psl Scale runs in your browser. Your photo is measured on your own device, nothing is uploaded, no account is needed and nothing is stored.",
+  "title": "Psl Scale Privacy Policy — Photos Stay on Your Device",
+  "description": "Psl Scale runs in your browser. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it.",
   "h1": "Privacy Policy",
-  "heroText": "This policy describes what Psl Scale does with your photo and your data. The short version: your photo never leaves your device.",
+  "heroText": "This policy describes what Psl Scale does with your photo and your data. The short version: the photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it.",
   "ctas": [
     {
       "label": "Read the Terms of Use",
@@ -14,7 +14,7 @@
     {
       "id": "photo-processing",
       "title": "Your photo stays on your device",
-      "body": "When you rate a face, the picture is processed entirely in your browser. The measurements behind the score — jawline width, canthal tilt, the proportions that feed facial harmony and the final psl rating — are computed on your device by code the page loaded. Nothing is uploaded to a server, and no photo or measurement is stored or shared. Closing the tab erases everything."
+      "body": "When you rate a face, the picture is processed entirely in your browser. The measurements behind the score — jawline width, canthal tilt, the proportions that feed facial harmony and the final psl rating — are computed on your device by code the page loaded. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
     },
     {
       "id": "your-files",

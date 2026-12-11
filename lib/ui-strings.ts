@@ -18,11 +18,11 @@ const primary = {
   // The rating tool: arrival state
   toolName: "PSL rating",
   dropLabel: "Add a front-facing photo",
-  dropHint: "JPG or PNG, straight-on angle, even light. It never leaves your device.",
+  dropHint: "JPG or PNG, straight-on angle, even light.",
   dropChoose: "Choose a photo",
   dropTitle: "Drop a front-facing photo here",
   dropDragover: "Drop the photo here",
-  privacyLine: "Runs in your browser — no upload, no account, nothing stored.",
+  privacyLine: "The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it.",
   primaryNotReady: "Add a photo to rate",
   primaryReady: "Rate my face",
   primaryWorking: "Measuring…",
@@ -99,7 +99,7 @@ const primary = {
   // Page chrome (home)
   faqTitle: "Questions about the PSL scale",
   closingTitle: "Rate a face now",
-  closingLine: "The photo never leaves your device, and the score lands in seconds.",
+  closingLine: "The score lands in seconds, with a tier name and a percentile.",
   rateAgainLabel: "Rate my face now",
 
   // Aria

@@ -3,9 +3,9 @@
   "index": true,
   "primary_keyword": "psl scale",
   "title": "Psl Scale — Rate Your Face 0–8 in Your Browser",
-  "description": "Free PSL scale test: one front-facing photo, measured in your browser. Get a 0–8 score, tier name, percentile and a per-feature breakdown. Your photo never leaves your device.",
+  "description": "Free PSL scale test: one front-facing photo, measured in your browser. Get a 0–8 score, tier name, percentile and a per-feature breakdown. The image is never uploaded, nothing is stored, and closing the tab erases it.",
   "h1": "PSL Scale: Rate Your Face 0–8",
-  "heroText": "Upload one straight-on photo and this tool measures it right in your browser — your PSL score from 0 to 8, a tier name and an estimated percentile, in about 30 seconds.",
+  "heroText": "Upload one straight-on photo. Your browser measures it and returns a 0–8 PSL score, tier name and percentile.",
   "ctas": [
     {
       "label": "Rate my face now",
@@ -24,7 +24,7 @@
     {
       "id": "tool",
       "title": "Rate your face",
-      "body": "Add one front-facing photo, well lit and without glasses or heavy shadow. The measurement runs on your device and your photo is never uploaded. Drop the photo on the panel or press **Choose a photo**, then press **Rate my face**: the result replaces the photo inside the same card, with your score out of 8, tier name, estimated percentile and a breakdown you can expand feature by feature. If a photo cannot be measured, the tool keeps it on screen and offers a retry.",
+      "body": "Add one front-facing photo, well lit and without glasses or heavy shadow. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it. Drop the photo on the panel or press **Choose a photo**, then press **Rate my face**: the result replaces the photo inside the same card, with your score out of 8, tier name, estimated percentile and a breakdown you can expand feature by feature. If a photo cannot be measured, the tool keeps it on screen and offers a retry.",
       "items": [
         {
           "title": "What you get",
@@ -36,7 +36,7 @@
         },
         {
           "title": "Where it runs",
-          "body": "Entirely in your browser on your own device. No account, no upload, no photo storage."
+          "body": "The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
         }
       ],
       "faq": [],
@@ -234,7 +234,7 @@
     },
     {
       "question": "Does my photo get uploaded or saved?",
-      "answer": "No. The measurement runs in your browser on your own device, no account is needed, and nothing is stored. Close the page and the photo is gone."
+      "answer": "No. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it. No account is needed."
     },
     {
       "question": "Why did I get a different score on a second photo?",

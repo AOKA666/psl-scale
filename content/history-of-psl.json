@@ -74,7 +74,7 @@
         },
         {
           "title": "2. Upload a front-facing photo",
-          "body": "Upload a straight-on, well-lit photo. It is measured entirely on your device — the photo never leaves your device and is never uploaded to a server."
+          "body": "Upload a straight-on, well-lit photo. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
         },
         {
           "title": "3. Read your result",
@@ -99,7 +99,7 @@
     },
     {
       "question": "Does my photo get uploaded anywhere?",
-      "answer": "No. Measurement runs entirely in your browser on your device — the photo never leaves it and is never uploaded to a server."
+      "answer": "No. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
     }
   ]
 }
