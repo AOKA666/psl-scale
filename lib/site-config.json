@@ -1025,8 +1025,10 @@
   ],
   "ogImage": "/images/selfie-moment.png",
   "brandLogo": "/brand/logo.svg",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-NJEGEZZPQL",
+    "cloudflare": "0ced5d9b9a3245fa9b0eddf5003e9ba7",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "psl-scale.online"
