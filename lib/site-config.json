@@ -138,6 +138,17 @@
       "navLabel": "PSL history",
       "lastModified": "2026-12-08",
       "canonical": "/history-of-psl/"
+    },
+    {
+      "path": "/psl-scale-test/",
+      "contentKey": "psl-scale-test",
+      "role": "guide",
+      "title": "PSL Scale Test: How to Take It and Read Your Score",
+      "description": "Take a PSL scale test the repeatable way: the photo that gives a stable number, what each band on the 0–8 ladder means, and the setup mistakes that skew it.",
+      "index": true,
+      "navLabel": "PSL scale test",
+      "lastModified": "2026-12-10",
+      "canonical": "/psl-scale-test/"
     }
   ],
   "nav": [
@@ -146,14 +157,18 @@
       "href": "/#how-it-works"
     },
     {
-      "label": "PSL history",
-      "href": "/history-of-psl/"
-    },
-    {
-      "label": "Contact",
-      "href": "/contact/"
-    }
-  ],
+    "label": "PSL history",
+    "href": "/history-of-psl/"
+  },
+  {
+    "label": "PSL scale test",
+    "href": "/psl-scale-test/"
+  },
+  {
+    "label": "Contact",
+    "href": "/contact/"
+  }
+ ],
   "footerGroups": [
     {
       "title": "The tool",
@@ -174,6 +189,10 @@
         {
           "label": "PSL history",
           "href": "/history-of-psl/"
+        },
+        {
+          "label": "PSL scale test",
+          "href": "/psl-scale-test/"
         },
         {
           "label": "Contact",

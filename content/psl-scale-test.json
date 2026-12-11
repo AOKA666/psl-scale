@@ -1,0 +1,168 @@
+{
+  "title": "PSL Scale Test: How to Take It and Read Your Score",
+  "description": "Take a PSL scale test the repeatable way: the photo that gives a stable number, what each band on the 0–8 ladder means, and the setup mistakes that skew it.",
+  "h1": "PSL Scale Test",
+  "heroText": "A PSL scale test turns one straight-on photo into a number on the community's 0–8 ladder, in half-point steps, with the midpoint at 4. This guide is about taking the test so the number means something: the photo it needs, what the bands stand for, and what a second run can change. The test itself runs in this browser — your photo is measured on your device and never uploaded.",
+  "ctas": [
+    {
+      "label": "Take the PSL scale test",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-test-measures",
+      "title": "What a PSL scale test measures",
+      "body": "The PSL scale is a community rating standard, not a clinical measurement. A test on it returns a score between 0 and 8 in half-point steps, where 4 is the population midpoint and most faces land within a band of it. The community writes the result as a tier plus a decimal — a \"4.5\" — and often adds a percentile to say where that sits among everyone else. Our tool reads the geometry of the face in your photo: proportions, symmetry, and how the features sit relative to each other, then places the result on that same 0–8 ladder.",
+      "items": [
+        {
+          "title": "The number, in half steps",
+          "body": "0 to 8 with half points, so 4 and 4.5 sit next to each other rather than a whole tier apart."
+        },
+        {
+          "title": "The band it falls in",
+          "body": "Community labels group the ladder into tiers; the band tells you what the raw number means in the scale's own language."
+        },
+        {
+          "title": "The photo behind it",
+          "body": "Light, angle and expression move one run further than most faces move between two photos taken properly."
+        }
+      ]
+    },
+    {
+      "id": "photo-the-test-needs",
+      "title": "The photo a PSL scale test needs",
+      "body": "Every PSL score is a score of the photograph as much as of the face, so four conditions are worth more than any single result.",
+      "items": [
+        {
+          "title": "Straight-on, not angled",
+          "body": "Camera at eye level, face square to the lens. A tilted head changes the jaw and eye proportions the score is built from."
+        },
+        {
+          "title": "Neutral expression",
+          "body": "A relaxed face with the mouth closed. A smile lifts the cheeks and reads differently from the resting face the community rates."
+        },
+        {
+          "title": "Even light from the front",
+          "body": "A window or soft lamp in front of you, with no hard shadow down one side. Side light widens one half of the face."
+        },
+        {
+          "title": "Nothing between lens and face",
+          "body": "No filter, no glasses, hair off the forehead and out of the jawline: each one hides part of what the test is reading."
+        }
+      ]
+    },
+    {
+      "id": "run-the-test",
+      "title": "How to run the test",
+      "body": "The whole run is one photo and one result — no account, no upload, no waiting on a queue.",
+      "steps": [
+        {
+          "title": "Take or pick the photo",
+          "body": "A straight-on JPG or PNG, ideally from the last few months. A photo taken for this beats one cropped out of a group shot."
+        },
+        {
+          "title": "Add it to the tool",
+          "body": "Drop the file on the rating card on the home page or choose it from your device; the image is read in the browser tab."
+        },
+        {
+          "title": "Read the score, then the band",
+          "body": "The result gives the number on the 0–8 ladder. Check which band it lands in before you read anything into the decimal."
+        },
+        {
+          "title": "Run it on a second photo",
+          "body": "Repeat with another photo of the same face in the same conditions. Two close scores are the honest answer; a wide gap means the setup changed."
+        }
+      ]
+    },
+    {
+      "id": "score-bands",
+      "title": "What each band on the ladder means",
+      "body": "The community splits 0–8 into bands. Read a score by its band first and its decimal second, because a half point inside a band is close to noise in a single photo.",
+      "table": {
+        "caption": "PSL score bands on the 0–8 ladder",
+        "columns": ["Band", "Where it sits", "How the community reads it"],
+        "rows": [
+          {
+            "cells": [
+              "0–2",
+              "Bottom of the ladder",
+              "The community's lowest tiers. A straight-on photo of a typical face rarely lands here, so treat the band as a sign to re-check the photo."
+            ]
+          },
+          {
+            "cells": [
+              "2.5–3.5",
+              "Below the midpoint",
+              "Below the anchored midpoint and the band forum threads argue about most; a half point here sits inside the noise of one photograph."
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "The midpoint",
+              "The ladder's own reference point: the population sits here on the 0–8 scale, before any half-point shading above or below."
+            ]
+          },
+          {
+            "cells": [
+              "4.5–5.5",
+              "Above the midpoint",
+              "Where half-point steps start to matter, and where photo quality moves a single run the most."
+            ]
+          },
+          {
+            "cells": [
+              "6–8",
+              "Top of the ladder",
+              "The tier the community treats as model-level: rare by definition, and the band where angle and lens matter most."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-moves-a-score",
+      "title": "What moves a score, and what does not",
+      "body": "A score moves for two reasons — something about the face, or something about the photograph — and one run cannot tell the two apart on its own. That is why the photo conditions matter more than any single number.",
+      "items": [
+        {
+          "title": "Symmetry and proportion",
+          "body": "How evenly features sit either side of the centre line, and how the thirds of the face divide: the geometry a photo can actually show."
+        },
+        {
+          "title": "Skin and grooming",
+          "body": "Blemishes, facial hair and styling change how a face photographs, though none of them is a fixed feature of the face."
+        },
+        {
+          "title": "Not in the score",
+          "body": "Height, build, voice, style and personality: the PSL ladder is about the face in the photo and nothing else."
+        }
+      ]
+    },
+    {
+      "id": "limits-of-the-test",
+      "title": "What a PSL scale test cannot tell you",
+      "body": "The scale is a community standard with no research behind it, and the community itself labels it pseudoscience. A score is an estimate for interest — never a medical, psychological or cosmetic assessment, and never a judgment of a person's worth. Treat a result as a way to compare photos of the same face over time, and read our [history of the PSL scale](/history-of-psl/) page if you want to know where the ladder came from before you trust a number on it."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is a PSL scale test free?",
+      "answer": "Yes. The test on this site runs in your browser, needs no account and costs nothing. Your photo is processed on your device and never uploaded."
+    },
+    {
+      "question": "How accurate is a PSL scale test?",
+      "answer": "It is as accurate as the photo. The scale itself is a community standard with no validation behind it, so the useful reading is repeatability: the same face in the same conditions should land on a score that stays close."
+    },
+    {
+      "question": "Why does my score change between photos?",
+      "answer": "Angle, light and expression move a run by more than a half point. Take the photo straight-on in even light with a neutral face, then compare two runs instead of trusting one."
+    },
+    {
+      "question": "Does the test upload my face anywhere?",
+      "answer": "No. The photo is read and measured inside the browser tab, and no image or result is sent to a server or stored in a cloud bucket."
+    }
+  ]
+}
