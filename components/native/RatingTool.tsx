@@ -386,7 +386,7 @@ export default function RatingTool({ t }: { t: UiStrings }) {
             className="btn-primary primary"
             data-tool-primary
             data-jtbd-action="rate-photo"
-            aria-disabled={moment === "arrival" || waiting}
+            aria-disabled={waiting}
             aria-busy={waiting}
             onClick={() => {
               if (moment === "arrival") fileInputRef.current?.click();
