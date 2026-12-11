@@ -2,7 +2,7 @@
   "title": "PSL Scale Test: How to Take It and Read Your Score",
   "description": "Take a PSL scale test the repeatable way: the photo that gives a stable number, what each band on the 0–8 ladder means, and the setup mistakes that skew it.",
   "h1": "PSL Scale Test",
-  "heroText": "A PSL scale test turns one straight-on photo into a number on the community's 0–8 ladder, in half-point steps, with the midpoint at 4. This guide is about taking the test so the number means something: the photo it needs, what the bands stand for, and what a second run can change. The test itself runs in this browser — your photo is measured on your device and never uploaded.",
+  "heroText": "A PSL scale test turns one straight-on photo into a number on the community's 0–8 ladder, in half-point steps, with the midpoint at 4. This guide is about taking the test so the number means something: the photo it needs, what the bands stand for, and what a second run can change. The test itself runs in this browser. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it.",
   "ctas": [
     {
       "label": "Take the PSL scale test",
@@ -82,7 +82,11 @@
       "body": "The community splits 0–8 into bands. Read a score by its band first and its decimal second, because a half point inside a band is close to noise in a single photo. Reading the range band by band, midpoint to ceiling, is what [the PSL scale explained](/psl-scale-explained/) page sets out.",
       "table": {
         "caption": "PSL score bands on the 0–8 ladder",
-        "columns": ["Band", "Where it sits", "How the community reads it"],
+        "columns": [
+          "Band",
+          "Where it sits",
+          "How the community reads it"
+        ],
         "rows": [
           {
             "cells": [
@@ -150,7 +154,7 @@
   "faq": [
     {
       "question": "Is a PSL scale test free?",
-      "answer": "Yes. The test on this site runs in your browser, needs no account and costs nothing. Your photo is processed on your device and never uploaded."
+      "answer": "Yes. The test on this site runs in your browser, needs no account and costs nothing. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
     },
     {
       "question": "How accurate is a PSL scale test?",
@@ -162,7 +166,7 @@
     },
     {
       "question": "Does the test upload my face anywhere?",
-      "answer": "No. The photo is read and measured inside the browser tab, and no image or result is sent to a server or stored in a cloud bucket."
+      "answer": "No. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
     }
   ]
 }

@@ -50,7 +50,7 @@
         },
         {
           "title": "Requests to delete stored photos",
-          "body": "Nothing is uploaded. Your photo is measured on your own device and never sent anywhere, so there is no stored photo to delete."
+          "body": "There is no stored photo to delete. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
         }
       ]
     }
