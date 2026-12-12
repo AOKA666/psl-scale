@@ -48,6 +48,12 @@ const primary = {
   featureHowHide: "Hide how this was measured",
   scoreNote: "Scores use half-point steps. The same face under a different photo can land half a point away.",
   rateAgain: "Rate another photo",
+
+  // Export: the result card can be copied as a share link
+  copyLink: "Copy share link",
+  copyLinkDone: "Share link copied",
+  copyLinkFailed: "The link could not be copied — copy it from the address bar",
+  shareLinkLabel: "Share link to this rating",
   exampleTitle: "Example result",
   exampleNote: "Produced by this tool from a real run — what you get looks like this.",
   exampleShow: "See an example result",

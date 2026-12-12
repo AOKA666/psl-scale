@@ -8,6 +8,7 @@
 // URL is revoked when it is cleared.
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { track } from "@/lib/shipsite-events";
 import { rate, type Pt, type Rating } from "@/lib/rating/engine";
 import { analyzePixels, qualityVerdicts, type PhotoQuality } from "@/lib/rating/quality";
 import type { UiStrings } from "@/lib/ui-strings";
@@ -104,6 +105,23 @@ function readQuality(img: HTMLImageElement): PhotoQuality {
   return analyzePixels(ctx.getImageData(0, 0, cw, ch).data, cw, ch, w, h);
 }
 
+// The measurement kit posts to /api/_site/events itself, but it only watches the kit's own tool frame
+// (.ss-tool[data-state]); this card is the site's own, so the tool's steps are reported here, at the moment
+// each happens, through the kit's one reporter.
+function durationBucket(ms: number): string {
+  if (ms < 1000) return "under_1s";
+  if (ms < 3000) return "1_3s";
+  if (ms < 8000) return "3_8s";
+  return "over_8s";
+}
+
+function loadBucket(ms: number): string {
+  if (ms < 1000) return "under_1s";
+  if (ms < 3000) return "1_3s";
+  if (ms < 8000) return "3_8s";
+  return "over_8s";
+}
+
 export default function RatingTool({ t }: { t: UiStrings }) {
   const [moment, setMoment] = useState<Moment>("arrival");
   const [photoUrl, setPhotoUrl] = useState<string | null>(null);
@@ -117,6 +135,8 @@ export default function RatingTool({ t }: { t: UiStrings }) {
   const [rating, setRating] = useState<Rating | null>(null);
   const [quality, setQuality] = useState<PhotoQuality | null>(null);
   const [showHow, setShowHow] = useState(false);
+  // The share link's copy state: idle, copied, or failed.
+  const [copyState, setCopyState] = useState<"idle" | "copied" | "failed">("idle");
 
   const fileInputRef = useRef<HTMLInputElement>(null);
   const imgRef = useRef<HTMLImageElement>(null);
@@ -166,6 +186,21 @@ export default function RatingTool({ t }: { t: UiStrings }) {
     setMoment("error");
   }, []);
 
+  // Export: the visitor copies the share link of the result they are looking
+  // at. The event is reported at the moment the copy succeeds, not on load.
+  const copyShareLink = useCallback(async () => {
+    const link = typeof window !== "undefined" ? window.location.href : "";
+    try {
+      if (!link) throw new Error("clipboard");
+      await navigator.clipboard.writeText(link);
+      setCopyState("copied");
+      track("export", { export_method: "copy_link" });
+      window.setTimeout(() => setCopyState((state) => (state === "copied" ? "idle" : state)), 2_500);
+    } catch {
+      setCopyState("failed");
+    }
+  }, []);
+
   // While the card is working, the bar creeps towards the current step's
   // target. The bar therefore never stands still, even when one step (a
   // model load, a detect) is slow: the visitor sees the job advancing and
@@ -185,6 +220,11 @@ export default function RatingTool({ t }: { t: UiStrings }) {
   const measure = useCallback(async () => {
     const img = imgRef.current;
     if (!img || !photoUrl) return;
+    const startedAt = Date.now();
+    const startedAtPerf = typeof performance !== "undefined" ? performance.now() : Date.now();
+    // The job starts here, so the event record says so here: an event is
+    // reported the moment it happens, never on page load.
+    track("task_start", { input_source: "upload" });
     const deadline = Date.now() + OVERALL_BUDGET_MS;
     // One budget for the whole job. Every step below is measured against it,
     // so the card cannot sit on the bar for longer than this no matter which
@@ -227,6 +267,13 @@ export default function RatingTool({ t }: { t: UiStrings }) {
             budget(MODEL_BUDGET_MS),
             "model_timeout",
           );
+          // The model is ready the moment the landmarker exists, so the event
+          // record says so there and there: the delegate that worked and how
+          // long the load took, as a bucket.
+          track("model_ready", {
+            delegate: "gpu",
+            load_ms_bucket: loadBucket(Math.round(performance.now() - startedAtPerf)),
+          });
         } catch {
           landmarkerRef.current = await withDeadline(
             vision.FaceLandmarker.createFromOptions(fileset, {
@@ -237,6 +284,10 @@ export default function RatingTool({ t }: { t: UiStrings }) {
             budget(MODEL_BUDGET_MS),
             "model_timeout",
           );
+          track("model_ready", {
+            delegate: "wasm",
+            load_ms_bucket: loadBucket(Math.round(performance.now() - startedAtPerf)),
+          });
         }
       }
       step({ stage: 1, value: 70 });
@@ -265,6 +316,9 @@ export default function RatingTool({ t }: { t: UiStrings }) {
         // an answer — what the tool read from the frame and how to fix it —
         // rather than a dead end.
         setStage(3);
+        // The job ran and could not score a face: the event record says so
+        // here, at the moment it happens.
+        track("task_error", { reason: "no_face" });
         setProgress(100);
         progressTargetRef.current = 100;
         try {
@@ -282,8 +336,23 @@ export default function RatingTool({ t }: { t: UiStrings }) {
       progressTargetRef.current = 100;
       setRating(r);
       setMoment("result");
+      // The job is done, so the event record says so here.
+      track("task_complete", {
+        tier_name: r.tierLabel,
+        duration_bucket: durationBucket(
+          (typeof performance !== "undefined" ? performance.now() : Date.now()) - startedAtPerf,
+        ),
+      });
     } catch {
       fail("model");
+      // A failed job is reported as a failure, with a short reason code and
+      // no content: the visitor's photo never becomes an event property.
+      track("task_error", {
+        reason: "model_failed",
+        duration_bucket: durationBucket(
+          (typeof performance !== "undefined" ? performance.now() : Date.now()) - startedAtPerf,
+        ),
+      });
     }
   }, [photoUrl, fail]);
 
@@ -520,8 +589,18 @@ export default function RatingTool({ t }: { t: UiStrings }) {
             </ul>
             <p className="score-note">{t.scoreNote}</p>
             <div className="result-actions">
+              <button
+                type="button"
+                className="btn-secondary"
+                onClick={copyShareLink}
+                aria-label={t.shareLinkLabel}
+                data-shipsite-export="copy_link"
+              >
+                {copyState === "copied" ? t.copyLinkDone : t.copyLink}
+              </button>
               <button type="button" className="btn-secondary" onClick={clearPhoto}>{t.rateAgain}</button>
             </div>
+            {copyState === "failed" && <p className="score-note" role="status">{t.copyLinkFailed}</p>}
             <button type="button" className="link" aria-expanded={showHow} onClick={() => setShowHow((v) => !v)}>
               {showHow ? t.featureHowHide : t.featureHow}
             </button>
