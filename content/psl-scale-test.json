@@ -2,7 +2,7 @@
   "title": "PSL Scale Test: How to Take It and Read Your Score",
   "description": "Take a PSL scale test the repeatable way: the photo that gives a stable number, what each band on the 0–8 ladder means, and the setup mistakes that skew it.",
   "h1": "PSL Scale Test",
-  "heroText": "A PSL scale test turns one straight-on photo into a number on the community's 0–8 ladder, in half-point steps, with the midpoint at 4. This guide is about taking the test so the number means something: the photo it needs, what the bands stand for, and what a second run can change. The test itself runs in this browser. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it.",
+  "heroText": "A PSL scale test turns one straight-on photo into a number on the community's 0–8 ladder, in half-point steps, with the midpoint at 4. This guide is about taking the test so the number means something: the photo it needs, what the bands stand for, and what a second run can change. The test itself runs in this browser: the landmarker model the page loads reads your picture on your own device, so no image ever reaches a server, nothing is kept, and closing the tab clears it away. Everything below explains how to get a reading you can trust, and how far the number should be pushed.",
   "ctas": [
     {
       "label": "Take the PSL scale test",
@@ -154,7 +154,7 @@
   "faq": [
     {
       "question": "Is a PSL scale test free?",
-      "answer": "Yes. The test on this site runs in your browser, needs no account and costs nothing. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
+      "answer": "Yes. The test on this site runs in your browser, needs no account and costs nothing. Nothing about the test is paid, metered or held behind a sign-up, and your picture stays on the machine you opened it on. There is no trial that runs out, no export fee, no paid tier and no watermark on the score. Every part of the rating — the measurement, the band, the percentile and the feature breakdown — is available to every visitor who opens the page."
     },
     {
       "question": "How accurate is a PSL scale test?",
