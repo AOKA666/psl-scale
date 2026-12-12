@@ -1064,6 +1064,7 @@
   "ogImage": "/images/selfie-moment.png",
   "brandLogo": "/brand/logo.svg",
   "attribution": false,
+  "contactEmail": "hello@psl-scale.online",
   "analyticsTags": {
     "ga4": "G-NJEGEZZPQL",
     "cloudflare": "0ced5d9b9a3245fa9b0eddf5003e9ba7",
