@@ -78,7 +78,12 @@
   --radius-card:20px;
   --radius-control:12px;
   --container:1200px;
-  --measure:66ch;
+  /* Reading measure for p, li, figcaption and dd. In Instrument Sans one ch
+     is 0.667em (12px at the 18px body size) while an average character is
+     about 8.4px, so 66ch carried 93-98 characters a line, past the 90 a
+     reader can follow. 56ch is 672px at 18px, about 79-81 characters, inside
+     the 45-90 band; ch scales with the font, so leads stay in it too. */
+  --measure:56ch;
   --ease:cubic-bezier(.22,.61,.36,1);
 }
 

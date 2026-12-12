@@ -5,7 +5,7 @@
   "heroText": "The PSL rating scale is the looksmaxxing community's 0–8 face rating, scored in half-point steps: 4 is the midpoint of an ordinary face, and 8 is the practical ceiling. It is a subculture shorthand, not a scientific measurement. This page reads the bands, names what the score is built from, and shows how to run one photo through the browser scorer without it leaving your device.",
   "ctas": [
     {
-      "label": "Score one photo in your browser",
+      "label": "Take the PSL Scale Test in your browser",
       "href": "/psl-scale-test/",
       "primary": true
     }
@@ -83,7 +83,7 @@
     {
       "id": "run-the-self-check",
       "title": "Run the self-check in one step",
-      "body": "The self-check takes one front-facing photo. Open the scorer on [the PSL scale test](/psl-scale-test/), choose a straight-on, well-lit photo, and read the result on your own device. The measurement runs entirely inside the browser tab you opened it on, so the photo file itself never leaves your machine, nothing is written down, and closing the tab erases it. You get the score, the band, and the per-feature explanation behind it, with the measured facial thirds, symmetry, canthal tilt and jawline readings that produced the number."
+      "body": "The self-check takes one front-facing photo. Open the scorer on [the PSL Scale Test](/psl-scale-test/), choose a straight-on, well-lit photo, and read the result on your own device. The measurement runs entirely inside the browser tab you opened it on, so the photo file itself never leaves your machine, nothing is written down, and closing the tab erases it. You get the score, the band, and the per-feature explanation behind it, with the measured facial thirds, symmetry, canthal tilt and jawline readings that produced the number."
     }
   ],
   "faq": [
