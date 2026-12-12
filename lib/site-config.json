@@ -146,7 +146,7 @@
       "title": "PSL Scale Test: Score Your Face Free, Right in Your Browser",
       "description": "Take a free PSL scale test in your browser: upload one straight-on photo and get your 0–8 score, tier name and percentile on the page. Nothing is uploaded, nothing is stored.",
       "index": true,
-      "navLabel": "PSL scale test",
+      "navLabel": "PSL Scale Test",
       "lastModified": "2026-12-10",
       "canonical": "/psl-scale-test/"
     },
@@ -176,7 +176,7 @@
       "href": "/psl-scale-explained/"
     },
     {
-      "label": "PSL scale test",
+      "label": "PSL Scale Test",
       "href": "/psl-scale-test/"
     },
     {
@@ -210,7 +210,7 @@
           "href": "/psl-scale-explained/"
         },
         {
-          "label": "PSL scale test",
+          "label": "PSL Scale Test",
           "href": "/psl-scale-test/"
         },
         {
