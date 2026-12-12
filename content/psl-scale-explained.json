@@ -83,7 +83,7 @@
     {
       "id": "run-the-self-check",
       "title": "Run the self-check in one step",
-      "body": "The self-check takes one front-facing photo. Open the scorer on [the PSL scale test](/psl-scale-test/), choose a straight-on, well-lit photo, and read the result on your own device. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it. No account is needed. You get the score, the band, and the per-feature explanation behind it."
+      "body": "The self-check takes one front-facing photo. Open the scorer on [the PSL scale test](/psl-scale-test/), choose a straight-on, well-lit photo, and read the result on your own device. The measurement runs entirely inside the browser tab you opened it on, so the photo file itself never leaves your machine, nothing is written down, and closing the tab erases it. You get the score, the band, and the per-feature explanation behind it, with the measured facial thirds, symmetry, canthal tilt and jawline readings that produced the number."
     }
   ],
   "faq": [
