@@ -20,7 +20,9 @@ export default function HomePage({ content, config }: NativeRouteProps) {
             <div className="lede">{renderCopy(content.heroText)}</div>
           </Container>
         </div>
-        <div id="rate-holder" className="tool-holder">
+        {/* The tool's own anchor: pages point at /#tool, so the home page
+            carries that id on the holder the card sits in. */}
+        <div id="tool" className="tool-holder">
           <Container>
             <RatingTool t={t} />
           </Container>

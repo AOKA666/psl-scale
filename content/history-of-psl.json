@@ -1,12 +1,12 @@
 {
-  "title": "History of the PSL Scale: From Forum Threads to 0–8",
-  "description": "Where the PSL scale came from, why it runs 0–8 in half steps, and how it differs from the 1–10 scale — then rate your own face in your browser.",
+  "title": "History of the PSL Scale: From Forum Threads to a 0–8 Score",
+  "description": "The PSL scale began in forum rating threads, not in a lab. Here is how it grew into a 0–8 half-step ladder, why it dropped 1–10, and what it can and cannot tell you.",
   "h1": "History of the PSL Scale",
-  "heroText": "The PSL scale is a looksmaxxing community rating standard: a harsher, community-run way of scoring faces on a 0–8 range in half-step tiers, usually paired with percentile talk. It was never built by researchers — it grew out of forum threads — and it is publicly labelled pseudoscience, not a scientific measure. Here is where it came from, how it works, and how you can score your own face with our browser tool, entirely on your device.",
+  "heroText": "The PSL scale is a looksmaxxing community rating standard: a harsher, community-run way of scoring faces on a 0–8 range in half-point tiers, usually paired with percentile talk. It was never built by researchers — it grew out of forum threads — and it is publicly labelled pseudoscience, not a scientific measure. This page is where it came from, why the community walked away from 1–10, and what the numbers do and do not mean once you have one in front of you.",
   "ctas": [
     {
-      "label": "Rate your face in your browser",
-      "href": "/",
+      "label": "Score my face",
+      "href": "/#tool",
       "primary": true
     }
   ],
