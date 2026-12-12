@@ -14,10 +14,12 @@ export default function HomePage({ content, config }: NativeRouteProps) {
     <>
       <SiteHeader config={config} />
       <main id="main">
-        <Container className="ss-hero">
-          <h1>{content.h1}</h1>
-          <div className="lede">{renderCopy(content.heroText)}</div>
-        </Container>
+        <div className="ss-lines">
+          <Container className="ss-hero">
+            <h1>{content.h1}</h1>
+            <div className="lede">{renderCopy(content.heroText)}</div>
+          </Container>
+        </div>
         <div id="rate-holder" className="tool-holder">
           <Container>
             <RatingTool t={t} />

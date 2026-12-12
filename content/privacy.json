@@ -1,8 +1,8 @@
 {
   "title": "Psl Scale Privacy Policy — Photos Stay on Your Device",
-  "description": "Psl Scale runs in your browser. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it.",
+  "description": "Psl Scale runs in your browser. Your photo is decoded and measured on your own device with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it.",
   "h1": "Privacy Policy",
-  "heroText": "This policy describes what Psl Scale does with your photo and your data. The short version: the photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it.",
+  "heroText": "This policy describes what Psl Scale does with your photo and your data. The short version: your picture never leaves the machine you opened the page on, the page keeps no copy of it, and closing the tab erases it. The details of what happens to your file — who can see it, what the server is asked for and what is written down — are in the sections below.",
   "ctas": [
     {
       "label": "Read the Terms of Use",
@@ -14,7 +14,7 @@
     {
       "id": "photo-processing",
       "title": "Your photo stays on your device",
-      "body": "When you rate a face, the picture is processed entirely in your browser. The measurements behind the score — jawline width, canthal tilt, the proportions that feed facial harmony and the final psl rating — are computed on your device by code the page loaded. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
+      "body": "When you rate a face, the picture is processed entirely in your browser. The measurements behind the score — jawline width, canthal tilt, the proportions that feed facial harmony and the final psl rating — are computed on your device by code the page loaded. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it. Nothing about your picture is ever written to this site's server, and no account is needed to run the test."
     },
     {
       "id": "your-files",
