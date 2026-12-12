@@ -36,7 +36,7 @@
         },
         {
           "title": "Where it runs",
-          "body": "The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
+          "body": "On your own device, inside the browser tab you opened. Nothing is sent to a server: the landmarker model the page loads measures the face locally, and closing the tab erases the image."
         }
       ],
       "faq": [],
@@ -234,7 +234,7 @@
     },
     {
       "question": "Does my photo get uploaded or saved?",
-      "answer": "No. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it. No account is needed."
+      "answer": "No. The image never leaves your device: the page's own landmarker model measures it locally in your browser, so there is no upload to any server and nothing is kept once you close the tab. No account is needed."
     },
     {
       "question": "Why did I get a different score on a second photo?",
