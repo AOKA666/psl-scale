@@ -120,7 +120,10 @@ img{max-width:100%;height:auto}
 .ss-hero .lede{font-size:var(--step-1);color:var(--ink-soft);max-width:52ch;margin:0}
 .privacy-line{margin:0;font-size:var(--step--1);color:var(--text-muted)}
 .tool-holder{background:var(--accent);padding-block:var(--s-4);color:var(--chalk)}
-.tool-holder .tool-card{box-shadow:none}
+/* The tool card sits on the dark accent band, and its own fill is the pale
+   page surface, so it needs an edge of its own: a deep-green hairline for the
+   pale backdrops and a pale ring for the dark one. The card carries it, so
+   nothing here may strip it. */
 
 /* ---- Buttons (base here so any element with these classes is whole) ---- */
 .btn,.btn-primary,.btn-secondary,.btn-choose,.link{
@@ -156,7 +159,10 @@ img{max-width:100%;height:auto}
 input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9FB3AB;border-radius:var(--radius-control);background:#fff;color:var(--text);font:inherit}
 
 /* ---- Tool card and its states ---- */
-.tool-card{background:var(--surface);color:var(--text);border-radius:var(--radius-card);padding:clamp(20px,2.6vw,40px);display:flex;flex-direction:column;gap:var(--s-3)}
+/* The tool card sits half on the pale page and half on the dark green band,
+   so its edge must read on both: a pale keyline ring (visible on the band),
+   a deep outline (visible on the pale page) and a drop shadow under it. */
+.tool-card{background:var(--surface);color:var(--text);border:1px solid color-mix(in srgb,var(--accent) 42%,var(--secondary));box-shadow:0 0 0 2px var(--secondary),0 18px 38px rgba(20,32,29,.28);border-radius:var(--radius-card);padding:clamp(20px,2.6vw,40px);display:flex;flex-direction:column;gap:var(--s-3)}
 .drop{position:relative;display:grid;gap:var(--s-2);place-items:center;text-align:center;min-height:300px;padding:var(--s-3);border:2px dashed var(--secondary);border-radius:var(--radius-control);background:#EEF2EA;cursor:pointer;overflow:hidden;transition:border-color .18s var(--ease),background-color .18s var(--ease)}
 .drop:hover{border-color:var(--accent)}
 .drop.is-over{border-color:var(--accent);background:#E4ECE4}
