@@ -12,6 +12,31 @@
   ],
   "sections": [
     {
+      "id": "full-0-8-table",
+      "title": "The full 0–8 table, band by band",
+      "body": "0 = 非常低（约百分位 1 以下）；1 = 低（约 5）；2 = 低于平均（约 15）；3 = 中等偏下（约 30）；4 = 中等（约 50）；5 = 中等偏上（约 70）；6 = 高（约 85）；7 = 很高（约 95）；8 = 极高（约 99+）。每档对应明确的特征组合：骨相（颌面、颧骨、眉骨）、皮相（皮肤、毛发）与比例（三庭、眼间距）分别计分后折算。"
+    },
+    {
+      "id": "half-steps-and-tier-names",
+      "title": "Half steps and tier names on the table",
+      "body": "社区常用半步（如 4.5、5.5）表示落在两档之间：逐特征均值带小数时保留半步，整数时取整档。档位黑话与表的对应：\"low-tier\" 约 2–3，\"normie\" 约 4，\"high-tier\" 约 5–6，\"chadlite\" 约 6.5，\"chad\" 约 7+。"
+    },
+    {
+      "id": "rating-men-and-women",
+      "title": "Rating men and women: what shifts",
+      "body": "同一张 0–8 表对男女都适用，但各特征权重有偏移：男性打分更看重下庭与颌面骨相，女性打分对中庭比例、皮肤与眼部权重要求更高。同一百分位在两性分布中的绝对分数不完全相同，例如男性 5 分与女性 5 分对应的百分位接近，但逐特征构成不同。"
+    },
+    {
+      "id": "looksmaxxing-threads",
+      "title": "How looksmaxxing threads use the table",
+      "body": "looksmaxxing（外貌提升）帖子用这张表定位起点与目标：先给当前状态打分，再按\"提升空间最大的特征优先\"排顺序——骨相不可改，皮相与毛发可改，比例可通过发型与体脂微调。改完后复测，看总分与百分位移动了半档还是一档。"
+    },
+    {
+      "id": "measure-your-own-face",
+      "title": "Measure your own face against the table",
+      "body": "读完表，用同站的浏览器测分工具上传一张正面照片，立即得到 0–8 分、档位名、百分位与逐特征说明，直接对照上表定位自己所在的档。"
+    },
+    {
       "id": "what-the-scale-is",
       "title": "What the PSL scale is",
       "body": "The PSL scale is a community face-rating convention: a score from 0 to 8, awarded in half-point steps, with a band and a percentile attached. The letters are an acronym from the forums where the convention took shape — Puahate, Sluthate and Lookism. The full origin story belongs on [History of the PSL scale](/history-of-psl/); what matters for reading a score is the range itself: 0–8, half steps, community-run."

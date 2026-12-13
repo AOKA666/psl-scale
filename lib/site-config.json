@@ -42,7 +42,7 @@
       "copyContractRef": "copy:e9484be1d3b7781d095c711aa579647899b6ee84126e3526ef2d63791ea1c564",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-08"
+      "lastModified": "2026-12-13"
     },
     {
       "path": "/contact/",
@@ -158,7 +158,7 @@
       "description": "What the PSL rating scale means, how the 0–8 tiers read, and which facial proportions the score reflects — then score one photo in your browser, no upload.",
       "index": true,
       "navLabel": "PSL scale explained",
-      "lastModified": "2026-12-11",
+      "lastModified": "2026-12-13",
       "canonical": "/psl-scale-explained/"
     }
   ],
