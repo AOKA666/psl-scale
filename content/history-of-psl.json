@@ -12,39 +12,59 @@
   ],
   "sections": [
     {
+      "body": "In looksmaxxing forums, people rated the same face against a tier chart and posted their scores from 0 to 8. Readers came to call that chart the PSL scale. It came from those discussions, not a laboratory study or a research paper.",
       "id": "origin-forum",
-      "title": "Where PSL began: forum threads, not a lab",
-      "body": "In looksmaxxing forums, people rated the same face against a tier chart and posted their scores from 0 to 8. Readers came to call that chart the PSL scale. It came from those discussions, not a laboratory study or a research paper."
+      "title": "Where PSL began: forum threads, not a lab"
     },
     {
+      "body": "The letters stand for Puahate, Sluthate and Lookism — the three rating forums where the convention took shape. Unlike most acronyms, PSL was never one site or one organisation; it is shorthand for the community lineage that produced the shared tier chart readers still use today.",
+      "id": "acronym-origin",
+      "title": "What the three letters PSL stand for"
+    },
+    {
+      "body": "On a 1–10 scale, one forum might call a face average and give it a 5. Another might mean the same thing by a 7. To counter that drift, communities gradually adopted a common chart with half-point steps. Readers could then compare ratings across threads.",
       "id": "shared-table",
-      "title": "How forums settled on a shared tier chart",
-      "body": "On a 1–10 scale, one forum might call a face average and give it a 5. Another might mean the same thing by a 7. To counter that drift, communities gradually adopted a common chart with half-point steps. Readers could then compare ratings across threads."
+      "title": "How forums settled on a shared tier chart"
     },
     {
+      "body": "Regulars shortened tier names and percentile descriptions to phrases like “high-tier” and “low-tier.” Those terms stuck. Over time the label stopped being forum insider shorthand: today search results, YouTube videos and Reddit threads all say “PSL scale” when they mean this shared 0–8 chart, even among people who have never visited the original forums.",
+      "id": "acronym-to-common",
+      "title": "From forum slang to the name everyone uses"
+    },
+    {
+      "body": "On 1–10, scores drifted upward: every community inflated its numbers until “7” meant average, and half-step distinctions like the difference between a strong 6 and a weak 7 were impossible. The 0–8 ladder with half-point steps fixed both problems — it anchors average lower on the ladder, makes each step a defined band with a tier name and percentile, and keeps ratings comparable across threads.",
+      "id": "why-0-8",
+      "title": "Why forums dropped 1–10 for 0–8"
+    },
+    {
+      "body": "Regulars shortened tier names and percentile descriptions to phrases like “high-tier” and “low-tier.” Those terms stuck. Even today, someone can describe a position on the chart without quoting a score.",
       "id": "slang",
-      "title": "How tier names became forum slang",
-      "body": "Regulars shortened tier names and percentile descriptions to phrases like “high-tier” and “low-tier.” Those terms stuck. Even today, someone can describe a position on the chart without quoting a score."
+      "title": "How tier names became forum slang"
     },
     {
+      "body": "A quick reference for the community shorthand, mapped to the 0–8 ladder: sub5 covers the lowest scores, average sits around the middle bands, htn (high-tier normie) marks the upper-middle, and chadlite and chad name the top bands. Each tier has exact score boundaries and percentiles — see [the PSL scale explained](/psl-scale-explained/) for the full band-by-band table.",
+      "id": "tier-names-quick",
+      "title": "Tier names at a glance"
+    },
+    {
+      "body": "People who post photos for ratings choose to take part. They aren’t a random sample, and the standards people use to judge faces are subjective. A percentile on the chart therefore can’t tell you where someone ranks in the general population.",
       "id": "pseudoscience",
-      "title": "Why critics call PSL pseudoscience",
-      "body": "People who post photos for ratings choose to take part. They aren’t a random sample, and the standards people use to judge faces are subjective. A percentile on the chart therefore can’t tell you where someone ranks in the general population."
+      "title": "Why critics call PSL pseudoscience"
     },
     {
+      "body": "A score tells you where a photo falls on the community chart. It doesn’t measure attractiveness objectively or predict how someone will respond to you in person.",
       "id": "what-it-means",
-      "title": "What a score can and can’t tell you",
-      "body": "A score tells you where a photo falls on the community chart. It doesn’t measure attractiveness objectively or predict how someone will respond to you in person."
+      "title": "What a score can and can’t tell you"
     },
     {
+      "body": "See [the PSL scale explained](/psl-scale-explained/) for the boundaries of each tier and how to read them.",
       "id": "tiers-see-explained",
-      "title": "Where to find the 0–8 tiers",
-      "body": "See [the PSL scale explained](/psl-scale-explained/) for the boundaries of each tier and how to read them."
+      "title": "Where to find the 0–8 tiers"
     },
     {
+      "body": "Choose a front-facing photo to see a 0–8 score, tier name, percentile and breakdown by feature. Your browser processes the photo on your device without uploading it.",
       "id": "try-tool",
-      "title": "Try the scale with your own photo",
-      "body": "Choose a front-facing photo to see a 0–8 score, tier name, percentile and breakdown by feature. Your browser processes the photo on your device without uploading it."
+      "title": "Try the scale with your own photo"
     }
   ],
   "faq": [
