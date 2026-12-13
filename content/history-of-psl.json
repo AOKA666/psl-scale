@@ -119,7 +119,7 @@
         },
         {
           "title": "2. Upload a front-facing photo",
-          "body": "Upload a straight-on, well-lit photo. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
+          "body": "Upload a straight-on, well-lit photo. The photo is measured entirely on your own device and never leaves the browser — nothing is uploaded or stored."
         },
         {
           "title": "3. Read your result",
