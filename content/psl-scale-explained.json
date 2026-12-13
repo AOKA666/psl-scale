@@ -12,6 +12,31 @@
   ],
   "sections": [
     {
+      "id": "full-0-8-table",
+      "title": "The full 0–8 table, band by band",
+      "body": "0 = very low (around the 1st percentile or below); 1 = low (around 5); 2 = below average (around 15); 3 = slightly below average (around 30); 4 = average (around 50); 5 = slightly above average (around 70); 6 = high (around 85); 7 = very high (around 95); 8 = extreme (around 99+). Each band maps to a definite combination of features: bone structure (jaw, cheekbones, brow ridge), soft features (skin, hair) and proportions (facial thirds, eye spacing) are scored separately, then converted."
+    },
+    {
+      "id": "half-steps-and-tier-names",
+      "title": "Half steps and tier names on the table",
+      "body": "The community commonly uses half steps (like 4.5, 5.5) for scores that fall between two bands: when the per-feature average carries a decimal, the half step is kept; when it is a whole number, the whole band stands. How the community's slang maps onto the table: \"low-tier\" around 2–3, \"normie\" around 4, \"high-tier\" around 5–6, \"chadlite\" around 6.5, \"chad\" around 7+."
+    },
+    {
+      "id": "rating-men-and-women",
+      "title": "Rating men and women: what shifts",
+      "body": "The same 0–8 table applies to men and women, but each feature's weight shifts: rating a man leans harder on the lower third and jaw bone structure, while rating a woman puts more weight on midface proportions, skin and the eye area. The same percentile does not always sit at the same absolute score in the male and female distributions — a man's 5 and a woman's 5 sit near the same percentile, but they are built from a different feature mix."
+    },
+    {
+      "id": "looksmaxxing-threads",
+      "title": "How looksmaxxing threads use the table",
+      "body": "Looksmaxxing threads use this table to fix a starting point and a goal: score your current state first, then order the work by \"the feature with the most room to improve comes first\" — bone structure cannot be changed, soft features and hair can, and proportions can be nudged with hairstyle and body fat. Re-score after a change to see whether your total and percentile moved half a band or a full one."
+    },
+    {
+      "id": "measure-your-own-face",
+      "title": "Measure your own face against the table",
+      "body": "Once you have read the table, upload a front-facing photo to this site's browser scorer and immediately get your 0–8 score, tier name, percentile and per-feature breakdown, placed straight against the table above to find your band."
+    },
+    {
       "id": "what-the-scale-is",
       "title": "What the PSL scale is",
       "body": "The PSL scale is a community face-rating convention: a score from 0 to 8, awarded in half-point steps, with a band and a percentile attached. The letters are an acronym from the forums where the convention took shape — Puahate, Sluthate and Lookism. The full origin story belongs on [History of the PSL scale](/history-of-psl/); what matters for reading a score is the range itself: 0–8, half steps, community-run."

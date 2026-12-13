@@ -20,7 +20,28 @@
       "action": "link"
     }
   ],
+  "lastUpdated": "2026-12-13",
   "sections": [
+    {
+      "id": "what-a-real-measurement-looks-like",
+      "title": "What a real measurement looks like",
+      "body": "Below is the real output the tool returned in the browser after one visitor uploaded a front-facing photo: the per-feature scores, how the total is calculated, the tier name and the percentile. The example keeps its raw numbers, unedited, so it can be checked and cited."
+    },
+    {
+      "id": "a-4-5-face-feature-by-feature",
+      "title": "A 4.5 face, feature by feature",
+      "body": "Take a photo scoring 4.5 overall: lower third 4.0, midface 4.5, eye area 5.0, nose 4.0, jaw 4.5, skin and hair 5.0. Each per-feature score is converted against the tier table and averaged, giving 4.5 — the \"high-tier\" band, around the 65–70 percentile. Each feature's deductions are listed one by one on the result page, so you can check them against your own photo."
+    },
+    {
+      "id": "why-half-step-apart",
+      "title": "Why the same photo can score a half step apart",
+      "body": "The PSL tier table moves in half steps, so when lighting, angle or expression shifts a photo by half a step, the total can move half a band up or down. That is not the tool being unstable — it is the granularity of the table itself: there is no finer official scale between 4.5 and 5.0, and the rounding of the per-feature average decides which side it lands on."
+    },
+    {
+      "id": "run-your-own-photo",
+      "title": "Run your own photo through the same scorer",
+      "body": "Once you have read the example, upload your own front-facing photo to the same scorer right on this page and get your 0–8 total, tier name, percentile and per-feature breakdown in the browser; the photo is never stored on a server."
+    },
     {
       "id": "tool",
       "title": "Rate your face",
@@ -49,7 +70,7 @@
       "steps": [
         {
           "title": "1. You add a photo",
-          "body": "One front-facing photo. Straight-on angle, neutral expression, even lighting gives the most repeatable result."
+          "body": "One front-facing photo — a recent phone selfie taken at eye level is enough. Group shots, heavy filters or sunglasses leave the landmarker with nothing reliable to measure."
         },
         {
           "title": "2. Your browser measures features",

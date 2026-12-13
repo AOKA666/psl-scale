@@ -28,6 +28,19 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           </Container>
         </div>
         <PageBody sections={content.sections} faq={content.faq} />
+        {/* The copy's own last-updated date, where the visitor can see it. */}
+        {content.lastUpdated ? (
+          <Container>
+            <p className="privacy-line">
+              Last updated{" "}
+              {new Date(content.lastUpdated + "T00:00:00").toLocaleDateString("en-GB", {
+                day: "numeric",
+                month: "long",
+                year: "numeric",
+              })}
+            </p>
+          </Container>
+        ) : null}
         <Closing
           id="rate-again"
           title={t.closingTitle}
