@@ -25,7 +25,7 @@
     {
       "id": "what-a-real-measurement-looks-like",
       "title": "What a real measurement looks like",
-      "body": "Below is the real output the tool returned in the browser after one visitor uploaded a front-facing photo: the per-feature scores, how the total is calculated, the tier name and the percentile. The example keeps its raw numbers, unedited, so it can be checked and cited."
+      "body": "Below is the real output the tool returned after one visitor uploaded a front-facing photo: the per-feature scores and how the total is calculated. The example keeps its raw numbers, unedited, so it can be checked and cited."
     },
     {
       "id": "a-4-5-face-feature-by-feature",
