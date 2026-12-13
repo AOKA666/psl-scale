@@ -25,22 +25,22 @@
     {
       "id": "what-a-real-measurement-looks-like",
       "title": "What a real measurement looks like",
-      "body": "以下是同一位访客上传一张正面照片后，工具在浏览器里给出的真实输出：逐特征分数、总分的计算方式、档位名与百分位。例子保持原始数字，不做修饰，便于核对与引用。"
+      "body": "Below is the real output the tool returned in the browser after one visitor uploaded a front-facing photo: the per-feature scores, how the total is calculated, the tier name and the percentile. The example keeps its raw numbers, unedited, so it can be checked and cited."
     },
     {
       "id": "a-4-5-face-feature-by-feature",
       "title": "A 4.5 face, feature by feature",
-      "body": "以一张总分 4.5 的照片为例：下庭 4.0、中庭 4.5、眼区 5.0、鼻 4.0、颌面 4.5、皮肤与毛发 5.0。逐特征分数按档位表折算后取均值，得到 4.5，落在 \"high-tier\" 档，百分位约 65–70。每个特征的扣分点在结果页逐条列出，可对照自己的照片核对。"
+      "body": "Take a photo scoring 4.5 overall: lower third 4.0, midface 4.5, eye area 5.0, nose 4.0, jaw 4.5, skin and hair 5.0. Each per-feature score is converted against the tier table and averaged, giving 4.5 — the \"high-tier\" band, around the 65–70 percentile. Each feature's deductions are listed one by one on the result page, so you can check them against your own photo."
     },
     {
       "id": "why-half-step-apart",
       "title": "Why the same photo can score a half step apart",
-      "body": "PSL 档位表按半步划分，同一张照片在光线、角度、表情有半步差异时，总分可能上下浮动半档。这不是工具不稳定，而是档位表本身的粒度：4.5 与 5.0 之间没有更细的官方刻度，逐特征均值的四舍五入决定了落在哪一侧。"
+      "body": "The PSL tier table moves in half steps, so when lighting, angle or expression shifts a photo by half a step, the total can move half a band up or down. That is not the tool being unstable — it is the granularity of the table itself: there is no finer official scale between 4.5 and 5.0, and the rounding of the per-feature average decides which side it lands on."
     },
     {
       "id": "run-your-own-photo",
       "title": "Run your own photo through the same scorer",
-      "body": "读完例子，可以直接在页内用同一个打分器上传你的正面照片，在浏览器里得到 0–8 总分、档位名、百分位和逐特征说明，照片不经服务器存储。"
+      "body": "Once you have read the example, upload your own front-facing photo to the same scorer right on this page and get your 0–8 total, tier name, percentile and per-feature breakdown in the browser; the photo is never stored on a server."
     },
     {
       "id": "tool",
