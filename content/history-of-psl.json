@@ -22,12 +22,35 @@
       "title": "What the three letters PSL stand for"
     },
     {
+      "id": "timeline",
+      "title": "From arguments to a shared tier table",
+      "body": "The scale's history is a story of standardisation: loose forum opinions hardening into tables the whole community could point at.",
+      "items": [
+        {
+          "title": "Loose rating threads",
+          "body": "Users posted their faces and rated each other harshly in threads, with every score argued over in replies. There was no fixed standard — just a shared expectation that scores would be tougher than mainstream sites gave."
+        },
+        {
+          "title": "A shared tier table",
+          "body": "Out of those threads came community-agreed tier tables: a fixed range, half-step increments, and a defined band for each score. Posting a number now meant something the table defined, not something one thread decided."
+        },
+        {
+          "title": "Tier names and percentile talk",
+          "body": "The tiers acquired names and percentile ranges, which became the community's shorthand. Saying a score meant placing someone on the table — a tier, and roughly where they stood against everyone else."
+        },
+        {
+          "title": "Spread into looksmaxxing vocabulary",
+          "body": "The table outgrew its original forums and became the wider looksmaxxing community's default reference for face ratings, which is why the scale you meet in searches today is the 0–8 half-step version."
+        }
+      ]
+    },
+    {
       "body": "On a 1–10 scale, one forum might call a face average and give it a 5. Another might mean the same thing by a 7. To counter that drift, communities gradually adopted a common chart with half-point steps. Readers could then compare ratings across threads.",
       "id": "shared-table",
       "title": "How forums settled on a shared tier chart"
     },
     {
-      "body": "Regulars shortened tier names and percentile descriptions to phrases like “high-tier” and “low-tier.” Those terms stuck. Over time the label stopped being forum insider shorthand: today search results, YouTube videos and Reddit threads all say “PSL scale” when they mean this shared 0–8 chart, even among people who have never visited the original forums.",
+      "body": "Over time the label stopped being forum insider shorthand: today search results, YouTube videos and Reddit threads all say “PSL scale” when they mean this shared 0–8 chart, even among people who have never visited the original forums.",
       "id": "acronym-to-common",
       "title": "From forum slang to the name everyone uses"
     },
@@ -35,6 +58,11 @@
       "body": "On 1–10, scores drifted upward: every community inflated its numbers until “7” meant average, and half-step distinctions like the difference between a strong 6 and a weak 7 were impossible. The 0–8 ladder with half-point steps fixed both problems — it anchors average lower on the ladder, makes each step a defined band with a tier name and percentile, and keeps ratings comparable across threads.",
       "id": "why-0-8",
       "title": "Why forums dropped 1–10 for 0–8"
+    },
+    {
+      "id": "recalibration",
+      "title": "Why the community left 1–10 for 0–8",
+      "body": "The familiar 1–10 scale gave users ten whole numbers, and forum raters felt it got inflated: most faces crowded into a polite middle band, and the decimals meant nothing agreed on. The community's fix was to recalibrate to a 0–8 range with half-step tiers — a chart where each step marks a position on the scale, and percentile ranges attach to each tier. Same instinct as the old threads (score harshly, place people precisely), but with a table everyone could read the same way. Our own tool follows that convention: it scores 0–8 in half steps, names the tier using community-style naming, and gives a percentile, with the mapping rules written out on [our PSL scale chart](/#tool) so any result can be checked against the table. What each step of that 0-8 range means today is read out on [the PSL scale explained](/psl-scale-explained/) page."
     },
     {
       "body": "Regulars shortened tier names and percentile descriptions to phrases like “high-tier” and “low-tier.” Those terms stuck. Even today, someone can describe a position on the chart without quoting a score.",
@@ -60,6 +88,44 @@
       "body": "See [the PSL scale explained](/psl-scale-explained/) for the boundaries of each tier and how to read them.",
       "id": "tiers-see-explained",
       "title": "Where to find the 0–8 tiers"
+    },
+    {
+      "id": "real-output",
+      "title": "What a result looks like today",
+      "body": "Charts and history pages tell you what the scale is; a real run of the tool shows what it does. Here is an example of how to read the score, tier, percentile and per-feature explanation together.",
+      "items": [
+        {
+          "title": "Score and tier",
+          "body": "PSL score: 4.5. Tier: Median. A half step above 4 still falls in the same tier. The percentile gives a finer position within the chart."
+        },
+        {
+          "title": "Per-feature explanation",
+          "body": "Look for the measurements that produced the score. For example, a midface ratio within the neutral band and mild eye-area asymmetry can contribute differently to the same result."
+        },
+        {
+          "title": "Why this matters",
+          "body": "This is the 0–8 convention doing its job — a tier you can look up on the chart, a percentile you can argue with, and a reason for every decimal instead of a bare number. That audit trail is what the original forum tables promised and what [our methodology](/#how-it-works) keeps to."
+        }
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "title": "Score your own face in three steps",
+      "body": "Reading history is one thing; the scale only makes sense when you run it once yourself.",
+      "items": [
+        {
+          "title": "1. Open the tool",
+          "body": "Open the PSL Scale scorer on the home page. There is no account to create and nothing to install — it runs in your browser."
+        },
+        {
+          "title": "2. Upload a front-facing photo",
+          "body": "Upload a straight-on, well-lit photo. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it."
+        },
+        {
+          "title": "3. Read your result",
+          "body": "You get your PSL score out of 8, your tier name, your percentile, and a per-feature explanation of where the score came from."
+        }
+      ]
     },
     {
       "body": "Choose a front-facing photo to see a 0–8 score, tier name, percentile and breakdown by feature. Your browser processes the photo on your device without uploading it.",
