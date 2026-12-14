@@ -274,6 +274,20 @@ input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9F
   .btn-primary{min-height:52px}
 }
 
+/* ---- Reading rhythm (shared) ---- */
+/* Leads and ledes are display-size prose: balancing their lines keeps a short
+   word strand from ending a wrapped lead alone (A15). */
+.ss-lead,.ss-hero-lead,.lede{text-wrap:balance}
+/* Item bodies are reading text. A point set the kit lays out in three columns
+   runs those bodies at about 33 characters a line at 1440px, under the 45 a
+   reader can follow, so a three-column set reads in two. The extra
+   specificity beats the kit's own @container rule. */
+.ss-set .ss-points[data-columns="3"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* The contact page's sections sit in their own copy column, not in the
+   engine's section lines, so they take the site's section rhythm here: the
+   same room above each section on every page (reading-rhythm). */
+.contact-copy-col.ss-flow{gap:var(--space-section)}
+
 /* No-face result: the photo was read but there was no face to score. */
 .noface-title {
   margin: 0 0 8px;
