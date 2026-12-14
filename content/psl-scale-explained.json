@@ -143,6 +143,11 @@
       ]
     },
     {
+      "id": "psl-scale-looksmax",
+      "title": "PSL scale looksmax: how the rating is used",
+      "body": "When a looksmax user quotes a \u201cPSL\u201d number \u2014 \u201che\u2019s a 4.5\u201d, \u201cyou need to be PSL 6+\u201d \u2014 the figure is a point on the same 0\u20138 table above, read in half-point steps: 4 is an ordinary face, 5\u20136 is high-tier, and 7 and up is the chad range. The number names a band on the table, not a separate rating system, so once you can read the bands you can read any quoted PSL score. To put yourself on the same table, [Take the PSL Scale Test](/psl-scale-test/) with one front-facing photo and get your own score and band in the browser."
+    },
+    {
       "id": "measure-your-own-face",
       "title": "Measure your own face against the table",
       "body": "Once you have read the table, upload a front-facing photo to this site's browser scorer and immediately get your 0–8 score, tier name, percentile and per-feature breakdown, placed straight against the table above to find your band."
