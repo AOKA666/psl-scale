@@ -232,7 +232,17 @@
     {
       "id": "limitations",
       "title": "What this score is — and is not",
-      "body": "Treat the result as a community-standard estimate, not a scientific or medical assessment. PSL comes from internet forums, and its tiers are community conventions, not clinical categories. A photo can also move your score: harsh lighting, a tilted head or a wide lens changes measured proportions, so the same face under a better photo can land half a point higher. The tool does not promise accuracy, and it gives no advice on changing how you look. Questions or a result that looks off? [Write to us](/contact/). For how your photo is handled, see the [privacy policy](/privacy/); for the terms around using the tool, see the [terms of use](/terms/)."
+      "body": "Treat the result as a community-standard estimate, not a scientific or medical assessment. PSL comes from internet forums, and its tiers are community conventions, not clinical categories. A photo can also move your score: harsh lighting, a tilted head or a wide lens changes measured proportions, so the same face under a better photo can land half a point higher.",
+      "items": [
+        {
+          "title": "No promise, no advice",
+          "body": "The tool does not promise accuracy, and it gives no advice on changing how you look."
+        },
+        {
+          "title": "Questions or a result that looks off?",
+          "body": "[Write to us](/contact/). For how your photo is handled, see the [privacy policy](/privacy/); for the terms around using the tool, see the [terms of use](/terms/)."
+        }
+      ]
     },
     {
       "id": "faq",
