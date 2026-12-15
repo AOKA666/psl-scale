@@ -19,7 +19,21 @@
     {
       "id": "worked-example-4-5",
       "title": "A worked example: one front-facing photo scored to 4.5, item by item",
-      "body": "Take one straight-on photo of a 27-year-old man, evenly lit, neutral expression, shot at arm's length. The scorer measures five features on the photo's landmarks, reads each on its own 0–8 curve, and blends the five with fixed weights into one total. Here is that photo's complete calculation, exactly as the scorer computes it: the result lists each feature snapped to half points, while the blend itself uses the unrounded curve values shown beside them. The contributions add to 4.70; snapped to the nearest half point the photo earns **4.5 — tier 'Median', around the 68th percentile** — and the band-by-band read of that 4.5 is the section after this one.",
+      "body": "Take one straight-on photo of a 27-year-old man, evenly lit, neutral expression, shot at arm's length. Here is that photo's complete calculation, exactly as the scorer computes it.",
+      "steps": [
+        {
+          "title": "How the score is computed",
+          "body": "The scorer measures five features on the photo's landmarks, reads each on its own 0–8 curve, and blends the five with fixed weights into one total."
+        },
+        {
+          "title": "How the result reads it back",
+          "body": "The result lists each feature snapped to half points, while the blend itself uses the unrounded curve values shown beside them."
+        },
+        {
+          "title": "What this photo earns",
+          "body": "The contributions add to 4.70; snapped to the nearest half point the photo earns **4.5 — tier 'Median', around the 68th percentile** — and the band-by-band read of that 4.5 is the section after this one."
+        }
+      ],
       "table": {
         "caption": "One photo, five features: result score, blend value, weight, contribution",
         "columns": [
