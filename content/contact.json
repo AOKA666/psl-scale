@@ -15,6 +15,11 @@
       "id": "what-to-write",
       "title": "What to include",
       "body": "The form is the only way to reach this site — there is no email address or phone line. Write in English if you can; short and specific gets a faster answer.",
+      "image": {
+        "src": "/images/writing-message.jpg",
+        "alt": "Hands typing a message on a laptop keyboard",
+        "caption": "Most useful messages look like this: typed, specific, with the result attached."
+      },
       "items": [
         {
           "title": "A score that looks wrong",

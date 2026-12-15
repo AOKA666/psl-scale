@@ -2,7 +2,7 @@
   "title": "PSL Rating Scale Explained: 0–8 in Looksmaxxing",
   "description": "What the PSL rating scale means, how the 0–8 tiers read, and which facial proportions the score reflects — then score one photo in your browser, no upload.",
   "h1": "The PSL Rating Scale Explained: How to Read 0–8",
-  "heroText": "The PSL rating scale is the looksmaxxing community's 0–8 face rating, scored in half-point steps: 4 is the midpoint of an ordinary face, and 8 is the practical ceiling. It is a subculture shorthand, not a scientific measurement. This page reads the bands, names what the score is built from, and shows how to run one photo through the browser scorer without it leaving your device.",
+  "heroText": "One front-facing photo in, one place on the community's table out: this page works one photo's score item by item so every number in it is checkable by hand, names the five facial proportions the score is built from, and shows how to run your own photo through the browser scorer without it leaving your device. It is a subculture shorthand, not a scientific measurement.",
   "ctas": [
     {
       "label": "Take the PSL Scale Test in your browser",
@@ -31,11 +31,56 @@
           "Weight × blend value"
         ],
         "rows": [
-          { "cells": ["Symmetry", "Mirrored landmarks drift 4.0% of face width off the midline", "4.0", "4.00", "0.26", "1.04"] },
-          { "cells": ["Facial thirds", "The three vertical thirds sit 8.3% of face height off equal", "6.0", "6.10", "0.24", "1.46"] },
-          { "cells": ["Jaw", "Bigonial ÷ bizygomatic width 0.62 against the 0.75 ideal", "4.5", "4.74", "0.20", "0.95"] },
-          { "cells": ["Canthal tilt", "−0.25°: the outer corner sits a hair below the inner", "4.5", "4.36", "0.16", "0.70"] },
-          { "cells": ["Eye spacing", "Interocular ÷ face width 0.61 against the 0.46 ideal", "4.0", "3.90", "0.14", "0.55"] }
+          {
+            "cells": [
+              "Symmetry",
+              "Mirrored landmarks drift 4.0% of face width off the midline",
+              "4.0",
+              "4.00",
+              "0.26",
+              "1.04"
+            ]
+          },
+          {
+            "cells": [
+              "Facial thirds",
+              "The three vertical thirds sit 8.3% of face height off equal",
+              "6.0",
+              "6.10",
+              "0.24",
+              "1.46"
+            ]
+          },
+          {
+            "cells": [
+              "Jaw",
+              "Bigonial ÷ bizygomatic width 0.62 against the 0.75 ideal",
+              "4.5",
+              "4.74",
+              "0.20",
+              "0.95"
+            ]
+          },
+          {
+            "cells": [
+              "Canthal tilt",
+              "−0.25°: the outer corner sits a hair below the inner",
+              "4.5",
+              "4.36",
+              "0.16",
+              "0.70"
+            ]
+          },
+          {
+            "cells": [
+              "Eye spacing",
+              "Interocular ÷ face width 0.61 against the 0.46 ideal",
+              "4.0",
+              "3.90",
+              "0.14",
+              "0.55"
+            ]
+          }
         ]
       }
     },
@@ -51,15 +96,69 @@
           "Where the example's 4.5 stands"
         ],
         "rows": [
-          { "cells": ["0", "Bottom of scale", "Cleared by 4.5 points; nothing in the example's measurement approaches this band."] },
-          { "cells": ["1", "Very low", "Cleared by 3.5 points; the example has no feature scoring below 4.0."] },
-          { "cells": ["2", "Low", "Cleared by 2.5 points."] },
-          { "cells": ["3", "Below median", "Cleared by 1.5 points; the example's lowest curve score is 4.0."] },
-          { "cells": ["4", "Median", "The example's band: the floor of 4.5, half a step above the midpoint anchor."] },
-          { "cells": ["5", "Above median", "Half a step away; the 0.62 jaw and 0.61 eye spacing are the two costs standing in the way."] },
-          { "cells": ["6", "High", "1.5 points short; reaching it needs jaw and spacing near their ideals with the other three features held."] },
-          { "cells": ["7", "Elite", "2.5 points short; modeled-level bone structure the example does not have."] },
-          { "cells": ["8", "Perfect", "3.5 points short; the theoretical ceiling, and the scorer clamps its blend at 7.5, so no photo reaches it."] }
+          {
+            "cells": [
+              "0",
+              "Bottom of scale",
+              "Cleared by 4.5 points; nothing in the example's measurement approaches this band."
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "Very low",
+              "Cleared by 3.5 points; the example has no feature scoring below 4.0."
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "Low",
+              "Cleared by 2.5 points."
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "Below median",
+              "Cleared by 1.5 points; the example's lowest curve score is 4.0."
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "Median",
+              "The example's band: the floor of 4.5, half a step above the midpoint anchor."
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "Above median",
+              "Half a step away; the 0.62 jaw and 0.61 eye spacing are the two costs standing in the way."
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "High",
+              "1.5 points short; reaching it needs jaw and spacing near their ideals with the other three features held."
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "Elite",
+              "2.5 points short; modeled-level bone structure the example does not have."
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "Perfect",
+              "3.5 points short; the theoretical ceiling, and the scorer clamps its blend at 7.5, so no photo reaches it."
+            ]
+          }
         ]
       }
     },
@@ -76,21 +175,53 @@
           "Curve value"
         ],
         "rows": [
-          { "cells": ["Symmetry", "7.6 − 90 × drift", "drift 0.040", "4.00"] },
-          { "cells": ["Facial thirds",
-     "7.6 − 18 × deviation",
-     "deviation 0.0833",
-     "6.10"] },
-          { "cells": ["Jaw", "7.6 − 22 × |ratio − 0.75|", "ratio 0.62", "4.74"] },
-          { "cells": ["Canthal tilt", "6.6 + 0.35 × (tilt − 5)", "tilt −0.25°", "4.36"] },
-          { "cells": ["Eye spacing", "7.2 − 22 × |spacing − 0.46|", "spacing 0.61", "3.90"] }
+          {
+            "cells": [
+              "Symmetry",
+              "7.6 − 90 × drift",
+              "drift 0.040",
+              "4.00"
+            ]
+          },
+          {
+            "cells": [
+              "Facial thirds",
+              "7.6 − 18 × deviation",
+              "deviation 0.0833",
+              "6.10"
+            ]
+          },
+          {
+            "cells": [
+              "Jaw",
+              "7.6 − 22 × |ratio − 0.75|",
+              "ratio 0.62",
+              "4.74"
+            ]
+          },
+          {
+            "cells": [
+              "Canthal tilt",
+              "6.6 + 0.35 × (tilt − 5)",
+              "tilt −0.25°",
+              "4.36"
+            ]
+          },
+          {
+            "cells": [
+              "Eye spacing",
+              "7.2 − 22 × |spacing − 0.46|",
+              "spacing 0.61",
+              "3.90"
+            ]
+          }
         ]
       }
     },
     {
       "id": "run-your-own-photo",
       "title": "Next: run your own photo through the browser scorer",
-      "body": "The calculation above is not a description of a method somewhere else — it is the code this site's own browser scorer runs. The scorer takes one front-facing photo and returns the 0–8 score, the tier name, the percentile and the per-feature detail behind them, in exactly the shape of the worked example. The photo is decoded and measured inside your own browser by the face-landmark model the page loads; it never leaves the device, nothing is stored, and closing the tab erases it. [Take the PSL Scale Test](/psl-scale-test/), pick a straight-on, well-lit photo, and compare your own five features with the example's."
+      "body": "The calculation above is not a description of a method somewhere else — it is the code this site's own browser scorer runs. The scorer takes one front-facing photo and returns the 0–8 score, the tier name, the percentile and the per-feature detail behind them, in exactly the shape of the worked example. The photo is decoded and measured inside your own browser by the face-landmark model the page loads; it never leaves the device, nothing is stored, and closing the tab erases it. Open [the scorer](/psl-scale-test/), pick a straight-on, well-lit photo, and compare your own five features with the example's."
     },
     {
       "id": "full-0-8-table",
@@ -226,7 +357,7 @@
     {
       "id": "psl-scale-looksmax",
       "title": "PSL scale looksmax: how the rating is used",
-      "body": "When a looksmax user quotes a \u201cPSL\u201d number \u2014 \u201che\u2019s a 4.5\u201d, \u201cyou need to be PSL 6+\u201d \u2014 the figure is a point on the same 0\u20138 table above, read in half-point steps: 4 is an ordinary face, 5\u20136 is high-tier, and 7 and up is the chad range.",
+      "body": "When a looksmax user quotes a “PSL” number — “he’s a 4.5”, “you need to be PSL 6+” — the figure is a point on the same 0–8 table above, read in half-point steps: 4 is an ordinary face, 5–6 is high-tier, and 7 and up is the chad range.",
       "items": [
         {
           "title": "A band, not a separate system",
@@ -234,7 +365,7 @@
         },
         {
           "title": "Put yourself on the same table",
-          "body": "To put yourself on the same table, [Take the PSL Scale Test](/psl-scale-test/) with one front-facing photo and get your own score and band in the browser."
+          "body": "One front-facing photo read by [the scorer](/psl-scale-test/) gives you your own score and band to set beside the table."
         }
       ]
     },
@@ -317,6 +448,11 @@
       "id": "misreadings",
       "title": "Common misreadings to clear up",
       "body": "A few assumptions travel with the scale and are worth separating from what it actually says.",
+      "image": {
+        "src": "/images/mirror-photo.jpg",
+        "alt": "A woman photographing herself in a bathroom mirror with her phone",
+        "caption": "The mirror selfie: the kind of photo the tier threads were argued over, read exactly as it was given."
+      },
       "items": [
         {
           "title": "A score is not an aesthetic verdict",
@@ -339,7 +475,25 @@
     {
       "id": "run-the-self-check",
       "title": "Run the self-check in one step",
-      "body": "The self-check takes one front-facing photo. Open the scorer on [the PSL Scale Test](/psl-scale-test/), choose a straight-on, well-lit photo, and read the result on your own device. The measurement runs entirely inside the browser tab you opened it on, so the photo file itself never leaves your machine, nothing is written down, and closing the tab erases it. You get the score, the band, and the per-feature explanation behind it, with the measured facial thirds, symmetry, canthal tilt and jawline readings that produced the number."
+      "body": "The self-check takes one front-facing photo and four moves, none of which sends the photo anywhere.",
+      "steps": [
+        {
+          "title": "Pick one straight-on photo",
+          "body": "Well lit and front-facing — a recent phone selfie taken at eye level is enough."
+        },
+        {
+          "title": "Open the scorer",
+          "body": "Add it on [the PSL Scale Test](/psl-scale-test/). The measurement runs entirely inside your browser tab; the image is never uploaded."
+        },
+        {
+          "title": "Read your number",
+          "body": "The result shows the score, the band, and the per-feature explanation behind it, with the measured facial thirds, symmetry, canthal tilt and jawline readings that produced the number."
+        },
+        {
+          "title": "Close the tab when you are done",
+          "body": "Closing the tab erases the photo. Nothing is kept after you leave."
+        }
+      ]
     }
   ],
   "faq": [
