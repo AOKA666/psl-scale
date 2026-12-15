@@ -110,6 +110,59 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// Canonical public host. On production only, a static public page asked on the
+// site's www alias (or the alias of a www canonical) moves once, permanently,
+// to the canonical host in NEXT_PUBLIC_SITE_URL. Everything else stays where
+// it was asked: API and payment/auth routes, previews, non-https or ported
+// hosts, deep or parameterised paths, and any request that could not carry a
+// redirect (it may carry an OAuth code, token, state or checkout session id).
+export function publicHostRedirect(request, env) {
+  if (env.SHIPSITE_ENVIRONMENT !== "production" || !["GET", "HEAD"].includes(request.method)) return null;
+  const url = new URL(request.url);
+  let site;
+  try { site = new URL(env.NEXT_PUBLIC_SITE_URL); } catch { return null; }
+  if (site.protocol !== "https:" || site.port || site.pathname !== "/" || url.port || url.protocol !== "https:" ||
+      !site.hostname.includes(".") || /(?:^|\.)(?:workers\.dev|pages\.dev|localhost)$/.test(site.hostname)) return null;
+  const twin = site.hostname.startsWith("www.") ? site.hostname.slice(4) : "www." + site.hostname;
+  if (url.hostname !== twin || !/^\/(?:[a-z0-9-]+\/)*[a-z0-9-]*$|^\/(?:robots\.txt|sitemap\.xml)$/i.test(url.pathname) ||
+      /\/(?:api|auth|oauth|callback|login|logout|sign-?in|sign-?up|account|billing|checkout|pay|payment|webhook|admin)(?:\/|$)/i.test(url.pathname) ||
+      /(?:^|[?&])(?:code|token|state|session_id)=/i.test(url.search)) return null;
+  url.hostname = site.hostname;
+  return url.href;
+}
+
+// Stylesheet recovery, the Worker half of the platform kit's client retry
+// (components/SiteEvents.tsx). A deploy renames the hashed stylesheets, so a
+// browser still holding the old HTML asks for CSS the asset layer no longer
+// has. Every public hashed stylesheet this Worker serves in production is
+// kept in the edge cache under its exact URL; a later 404 for the same URL
+// restores that exact cached copy, so the open page renders as styled as it
+// was. Only the exact cached public hashed CSS is restored — never a guess —
+// and only in production: a preview is rebuilt as a whole and must show its
+// own assets or nothing. Cache availability never blocks asset delivery.
+export async function retainedStyle(request, response, env, ctx) {
+  const url = new URL(request.url);
+  if (env.SHIPSITE_ENVIRONMENT !== "production" || request.method !== "GET" || url.search ||
+      request.headers.has("Authorization") || request.headers.has("Range") ||
+      !/^\/(?:_next\/static\/(?:chunks|css)|__shipsite\/static)\/(?:recipe\.)?[a-z0-9_-]{8,}\.css$/i.test(url.pathname)) return response;
+  try {
+    const cache = globalThis.caches?.default;
+    if (!cache) return response;
+    if (response.status === 404) {
+      const old = await cache.match(url.href);
+      if (old?.status === 200 && old.headers.get("X-Shipsite-Style") === "1" && /^text\/css\b/i.test(old.headers.get("Content-Type"))) return old;
+    }
+    if (ctx?.waitUntil && response.status === 200 && /^text\/css\b/i.test(response.headers.get("Content-Type")) &&
+        !response.headers.has("Set-Cookie") && !/private|no-store/i.test(response.headers.get("Cache-Control"))) {
+      const copy = new Response(response.clone().body, { headers: {
+        "Content-Type": "text/css; charset=utf-8", "Cache-Control": "public, max-age=2592000, immutable", "X-Shipsite-Style": "1",
+      } });
+      ctx.waitUntil(cache.put(url.href, copy).catch(() => {}));
+    }
+  } catch { /* Cache availability never blocks asset delivery. */ }
+  return response;
+}
+
 // Contact: POST /api/_site/contact stores a visitor's message in D1 and
 // answers JSON. Rate-limited per visitor by counting this visitor's recent
 // messages, so one address cannot flood the owner's inbox. A GET here falls
@@ -240,7 +293,7 @@ export async function handleEvents(request, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (url.pathname === "/api/_site/events") {
       const events = await handleEvents(request, env);
@@ -252,7 +305,15 @@ export default {
     }
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    const response = await env.ASSETS.fetch(request);
+    // Canonical public host: only static public pages, after the site's own
+    // routes above. API, payment, auth and the preview never redirect.
+    const hostRedirect = publicHostRedirect(request, env);
+    if (hostRedirect) return new Response(null, { status: 301, headers: { Location: hostRedirect, "Cache-Control": "public, max-age=3600" } });
+    const assets = await env.ASSETS.fetch(request);
+    // Stylesheet recovery (pairs with the platform SiteEvents retry): await it
+    // before applying response headers, so a restored cached asset keeps the
+    // site's security headers.
+    const response = await retainedStyle(request, assets, env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);
