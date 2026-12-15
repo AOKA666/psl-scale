@@ -295,8 +295,9 @@ input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9F
 .ss-set .ss-points[data-columns="3"]{grid-template-columns:repeat(2,minmax(0,1fr))}
 /* The contact page's sections sit in their own copy column, not in the
    engine's section lines, so they take the site's section rhythm here: the
-   same room above each section on every page (reading-rhythm). */
-.contact-copy-col.ss-flow{gap:var(--space-section)}
+   same room above each section's content as the engine's sections have. */
+.contact-copy-col.ss-flow{gap:0}
+.contact-section{padding-top:var(--space-section)}
 
 /* No-face result: the photo was read but there was no face to score. */
 .noface-title {

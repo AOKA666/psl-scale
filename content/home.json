@@ -35,12 +35,22 @@
     {
       "id": "why-half-step-apart",
       "title": "Why the same photo can score a half step apart",
-      "body": "The PSL tier table moves in half steps, so when lighting, angle or expression shifts a photo by half a step, the total can move half a band up or down. That is not the tool being unstable — it is the granularity of the table itself: there is no finer official scale between 4.5 and 5.0, and the rounding of the per-feature average decides which side it lands on."
+      "body": "The PSL tier table moves in half steps, so when lighting, angle or expression shifts a photo by half a step, the total can move half a band up or down. That is not the tool being unstable — it is the granularity of the table itself: there is no finer official scale between 4.5 and 5.0, and the rounding of the per-feature average decides which side it lands on.",
+      "image": {
+        "src": "/images/window-light.jpg",
+        "alt": "A close-up of a face lit by a hard beam of light from one side, the other half in deep shadow",
+        "caption": "Lighting alone can move what the model reads — about half a step of the table."
+      }
     },
     {
       "id": "run-your-own-photo",
       "title": "Run your own photo through the same scorer",
-      "body": "Once you have read the example, upload your own front-facing photo to the same scorer right on this page and get your 0–8 total, tier name, percentile and per-feature breakdown in the browser; the photo is never stored on a server."
+      "body": "Once you have read the example, upload your own front-facing photo to the same scorer right on this page and get your 0–8 total, tier name, percentile and per-feature breakdown in the browser; the photo is never stored on a server.",
+      "image": {
+        "src": "/images/selfie-moment.png",
+        "alt": "A hand holding up a smartphone with a photo on its screen",
+        "caption": "One straight-on phone photo is all the scorer needs."
+      }
     },
     {
       "id": "tool",
@@ -67,6 +77,11 @@
       "id": "how-it-works",
       "title": "How the PSL score works",
       "body": "The PSL scale is a community rating system that scores facial attractiveness from 0 to 8, where 4 is the population median and 8 is practical perfection. [Incel Wiki's PSL rating reference](https://incels.wiki/w/PSL_rating) defines the full ladder. This tool measures the features that feed it — here is what a score means.",
+      "image": {
+        "src": "/images/browser-device.jpg",
+        "alt": "An open laptop on a wooden desk beside a notebook, phone and headphones",
+        "caption": "The whole measurement runs in the browser already open on your desk."
+      },
       "steps": [
         {
           "title": "1. You add a photo",
