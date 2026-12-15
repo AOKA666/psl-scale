@@ -14,7 +14,7 @@
     {
       "id": "what-the-test-measures",
       "title": "What a PSL scale test measures",
-      "body": "The PSL scale is a community rating standard, not a clinical measurement. A test on it returns a score between 0 and 8 in half-point steps, where 4 is the population midpoint and most faces land within a band of it. The community writes the result as a tier plus a decimal — a \"4.5\" — and often adds a percentile to say where that sits among everyone else. Our tool reads the geometry of the face in your photo: proportions, symmetry, and how the features sit relative to each other, then places the result on that same 0–8 ladder.",
+      "body": "The [psl scale](/) is a community rating standard, not a clinical measurement. A test on it returns a score between 0 and 8 in half-point steps, where 4 is the population midpoint and most faces land within a band of it. The community writes the result as a tier plus a decimal — a \"4.5\" — and often adds a percentile to say where that sits among everyone else. Our tool reads the geometry of the face in your photo: proportions, symmetry, and how the features sit relative to each other, then places the result on that same 0–8 ladder.",
       "items": [
         {
           "title": "The number, in half steps",
