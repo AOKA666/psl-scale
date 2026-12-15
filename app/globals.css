@@ -160,8 +160,11 @@ img{max-width:100%;height:auto}
 .link{background:none;border:none;min-height:24px;padding:0;color:var(--accent);text-decoration:underline;text-underline-offset:3px;font-weight:500}
 /* Prose links carry an underline so they are told apart from the words around them by more than colour. */
 .lede a,.prose a,.section-body a,.ss-flow a,dd a,li a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:3px}
-/* Buttons keep their own colours: the link rule above would otherwise outrank .btn-primary's chalk ink. */
-.lede a.btn-primary,.prose a.btn-primary,.section-body a.btn-primary,.ss-flow a.btn-primary,dd a.btn-primary,li a.btn-primary{color:var(--chalk)}
+/* Buttons keep their own colours: the link rule above would otherwise outrank
+   .btn-primary's chalk ink and the kit's .ss-primary on-accent ink (a dark
+   404 button on its own accent fill measured 1.36:1). */
+.lede a.btn-primary,.prose a.btn-primary,.section-body a.btn-primary,.ss-flow a.btn-primary,dd a.btn-primary,li a.btn-primary,
+.lede a.ss-primary,.prose a.ss-primary,.section-body a.ss-primary,.ss-flow a.ss-primary,dd a.ss-primary,li a.ss-primary{color:var(--on-accent,var(--chalk));text-decoration:none}
 .link:hover{color:var(--accent-deep)}
 .btn:focus-visible,.btn-primary:focus-visible,.btn-secondary:focus-visible,.btn-choose:focus-visible,.link:focus-visible,
 .drop:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{
