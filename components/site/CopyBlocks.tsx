@@ -11,27 +11,31 @@ import type { PageContent, PageSection } from "@/lib/content";
 function Table({ table }: { table: NonNullable<PageSection["table"]> }) {
   return (
     <figure className="copy-table">
-      <table>
-        {table.caption ? <caption>{table.caption}</caption> : null}
-        <thead>
-          <tr>
-            {table.columns.map((c, i) => (
-              <th key={i} scope="col">
-                {c}
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {table.rows.map((row, i) => (
-            <tr key={i}>
-              {row.cells.map((cell, j) => (
-                <td key={j}>{renderCopy(cell)}</td>
+      {/* The kit's scroll frame (Layout.tsx wraps its own tables the same
+          way): a wide table scrolls inside its box on a phone. */}
+      <div className="ss-scroll">
+        <table>
+          {table.caption ? <caption>{table.caption}</caption> : null}
+          <thead>
+            <tr>
+              {table.columns.map((c, i) => (
+                <th key={i} scope="col">
+                  {c}
+                </th>
               ))}
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {table.rows.map((row, i) => (
+              <tr key={i}>
+                {row.cells.map((cell, j) => (
+                  <td key={j}>{renderCopy(cell)}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
       {table.lastCheckedAt ? (
         <figcaption className="copy-table-note">
           Tier definitions last checked{" "}

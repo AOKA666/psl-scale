@@ -12,6 +12,87 @@
   ],
   "sections": [
     {
+      "id": "direct-answer-what-is-psl-scale",
+      "title": "Direct answer: what the PSL scale is, in one paragraph",
+      "body": "The PSL scale is the looksmaxxing community's face-rating table: one front-facing photo is read as a score from 0 to 8 in half-point steps, where 4 is the midpoint of an ordinary face and 8 is the practical ceiling. Each band on the table carries a community tier name and a rough percentile — 4 sits on 'Median', the midpoint of the population — and a photo's score is read as a place on that table, not as a scientific measurement. The name is forum shorthand (Puahate, Sluthate, Lookism), and a PSL scale score today usually comes from a browser scorer: five facial measurements, one weighted blend, one band."
+    },
+    {
+      "id": "worked-example-4-5",
+      "title": "A worked example: one front-facing photo scored to 4.5, item by item",
+      "body": "Take one straight-on photo of a 27-year-old man, evenly lit, neutral expression, shot at arm's length. The scorer measures five features on the photo's landmarks, reads each on its own 0–8 curve, and blends the five with fixed weights into one total. Here is that photo's complete calculation, exactly as the scorer computes it: the result lists each feature snapped to half points, while the blend itself uses the unrounded curve values shown beside them. The contributions add to 4.70; snapped to the nearest half point the photo earns **4.5 — tier 'Median', around the 68th percentile** — and the band-by-band read of that 4.5 is the section after this one.",
+      "table": {
+        "caption": "One photo, five features: result score, blend value, weight, contribution",
+        "columns": [
+          "Feature",
+          "What this photo measures",
+          "Score in the result",
+          "Blend value",
+          "Weight",
+          "Weight × blend value"
+        ],
+        "rows": [
+          { "cells": ["Symmetry", "Mirrored landmarks drift 4.0% of face width off the midline", "4.0", "4.00", "0.26", "1.04"] },
+          { "cells": ["Facial thirds", "The three vertical thirds sit 8.3% of face height off equal", "6.0", "6.10", "0.24", "1.46"] },
+          { "cells": ["Jaw", "Bigonial ÷ bizygomatic width 0.62 against the 0.75 ideal", "4.5", "4.74", "0.20", "0.95"] },
+          { "cells": ["Canthal tilt", "−0.25°: the outer corner sits a hair below the inner", "4.5", "4.36", "0.16", "0.70"] },
+          { "cells": ["Eye spacing", "Interocular ÷ face width 0.61 against the 0.46 ideal", "4.0", "3.90", "0.14", "0.55"] }
+        ]
+      }
+    },
+    {
+      "id": "example-against-the-bands",
+      "title": "The same 4.5 read against the 0–8 table, band by band",
+      "body": "A total only means something against the table. Walked band by band, the example's 4.5 — half a step above the midpoint — clears the four bands below it, lands on the Median band for its floor, and falls short of every band above it for reasons the feature list names: the narrow jaw (0.62 against the 0.75 ideal) and the wide-set eyes (0.61 against 0.46) are what keep it out of 'Above median'.",
+      "table": {
+        "caption": "The example's 4.5 against every band on the table — tier names as the scorer prints them; the community's own shorthand sits in the full table below",
+        "columns": [
+          "Band",
+          "Tier",
+          "Where the example's 4.5 stands"
+        ],
+        "rows": [
+          { "cells": ["0", "Bottom of scale", "Cleared by 4.5 points; nothing in the example's measurement approaches this band."] },
+          { "cells": ["1", "Very low", "Cleared by 3.5 points; the example has no feature scoring below 4.0."] },
+          { "cells": ["2", "Low", "Cleared by 2.5 points."] },
+          { "cells": ["3", "Below median", "Cleared by 1.5 points; the example's lowest curve score is 4.0."] },
+          { "cells": ["4", "Median", "The example's band: the floor of 4.5, half a step above the midpoint anchor."] },
+          { "cells": ["5", "Above median", "Half a step away; the 0.62 jaw and 0.61 eye spacing are the two costs standing in the way."] },
+          { "cells": ["6", "High", "1.5 points short; reaching it needs jaw and spacing near their ideals with the other three features held."] },
+          { "cells": ["7", "Elite", "2.5 points short; modeled-level bone structure the example does not have."] },
+          { "cells": ["8", "Perfect", "3.5 points short; the theoretical ceiling, and the scorer clamps its blend at 7.5, so no photo reaches it."] }
+        ]
+      }
+    },
+    {
+      "id": "raw-numbers-and-check",
+      "title": "The raw numbers, and how to check them",
+      "body": "Every number above is checkable by hand, because the scorer's arithmetic is short and fixed. Each distance is taken as a fraction of the face's own width (the thirds against face height), so photo size and resolution cancel out; each feature's curve is a line centred on the proportion the community calls good, clamped to the 0–8 range and snapped to half points. The table gives the five curves with this photo's raw readings, so the whole section can be quoted and rerun by anyone. To recheck the total: 0.26 × 4.00 + 0.24 × 6.10 + 0.20 × 4.74 + 0.16 × 4.36 + 0.14 × 3.90 = 4.70, which snaps to 4.5. The percentile comes from the same normal curve the tool uses, centred on 4 with one standard deviation at ±1.1 points: (4.5 − 4) ÷ 1.1 ≈ 0.45, or about the 68th percentile. The blend itself is clamped to 1–7.5 before snapping, so no photo can score below 1 or above 7.5. One extra rule sits inside the tilt curve: a canthal tilt below zero loses a further 1.6 points per degree, which is what takes this photo's tilt reading to 4.36.",
+      "table": {
+        "caption": "The five curves with this photo's raw readings",
+        "columns": [
+          "Feature",
+          "Curve",
+          "This photo",
+          "Curve value"
+        ],
+        "rows": [
+          { "cells": ["Symmetry", "7.6 − 90 × drift", "drift 0.040", "4.00"] },
+          { "cells": ["Facial thirds",
+     "7.6 − 18 × deviation",
+     "deviation 0.0833",
+     "6.10"] },
+          { "cells": ["Jaw", "7.6 − 22 × |ratio − 0.75|", "ratio 0.62", "4.74"] },
+          { "cells": ["Canthal tilt", "6.6 + 0.35 × (tilt − 5)", "tilt −0.25°", "4.36"] },
+          { "cells": ["Eye spacing", "7.2 − 22 × |spacing − 0.46|", "spacing 0.61", "3.90"] }
+        ]
+      }
+    },
+    {
+      "id": "run-your-own-photo",
+      "title": "Next: run your own photo through the browser scorer",
+      "body": "The calculation above is not a description of a method somewhere else — it is the code this site's own browser scorer runs. The scorer takes one front-facing photo and returns the 0–8 score, the tier name, the percentile and the per-feature detail behind them, in exactly the shape of the worked example. The photo is decoded and measured inside your own browser by the face-landmark model the page loads; it never leaves the device, nothing is stored, and closing the tab erases it. [Take the PSL Scale Test](/psl-scale-test/), pick a straight-on, well-lit photo, and compare your own five features with the example's."
+    },
+    {
       "id": "full-0-8-table",
       "title": "The full 0–8 table, band by band",
       "body": "The table is the scale's whole vocabulary: nine bands, each anchored to a rough percentile of the population and a one-line read. A band is a place on the community's table, not a judgment about a person. Each band maps to a definite combination of features: bone structure (jaw, cheekbones, brow ridge), soft features (skin, hair) and proportions (facial thirds, eye spacing) are scored separately, then converted into the band — and the half steps between bands — on this table.",
