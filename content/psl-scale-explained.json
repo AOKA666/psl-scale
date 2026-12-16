@@ -14,7 +14,7 @@
     {
       "id": "direct-answer-what-is-psl-scale",
       "title": "Direct answer: what the PSL scale is, in one paragraph",
-      "body": "The [psl scale](/) is the looksmaxxing community's face-rating table: one front-facing photo is read as a score from 0 to 8 in half-point steps, where 4 is the midpoint of an ordinary face and 8 is the practical ceiling. Each band on the table carries a community tier name and a rough percentile — 4 sits on 'Median', the midpoint of the population — and a photo's score is read as a place on that table, not as a scientific measurement. The name is forum shorthand (Puahate, Sluthate, Lookism), and a PSL scale score today usually comes from a browser scorer: five facial measurements, one weighted blend, one band."
+      "body": "The [psl scale](/) is the looksmaxxing community's face-rating table: one front-facing photo is read as a score from 0 to 8 in half-point steps, where 4 is the midpoint of an ordinary face and 8 is the practical ceiling. Each band on the table carries a community tier name and a [rough percentile](https://incels.wiki/w/PSL_rating) — 4 sits on 'Median', the midpoint of the population — and a photo's score is read as a place on that table, not as a scientific measurement. The name is forum shorthand (Puahate, Sluthate, Lookism), and a PSL scale score today usually comes from a browser scorer: five facial measurements, one weighted blend, one band."
     },
     {
       "id": "worked-example-4-5",
@@ -179,7 +179,33 @@
     {
       "id": "raw-numbers-and-check",
       "title": "The raw numbers, and how to check them",
-      "body": "Every number above is checkable by hand, because the scorer's arithmetic is short and fixed. Each distance is taken as a fraction of the face's own width (the thirds against face height), so photo size and resolution cancel out; each feature's curve is a line centred on the proportion the community calls good, clamped to the 0–8 range and snapped to half points. The table gives the five curves with this photo's raw readings, so the whole section can be quoted and rerun by anyone. To recheck the total: 0.26 × 4.00 + 0.24 × 6.10 + 0.20 × 4.74 + 0.16 × 4.36 + 0.14 × 3.90 = 4.70, which snaps to 4.5. The percentile comes from the same normal curve the tool uses, centred on 4 with one standard deviation at ±1.1 points: (4.5 − 4) ÷ 1.1 ≈ 0.45, or about the 68th percentile. The blend itself is clamped to 1–7.5 before snapping, so no photo can score below 1 or above 7.5. One extra rule sits inside the tilt curve: a canthal tilt below zero loses a further 1.6 points per degree, which is what takes this photo's tilt reading to 4.36.",
+      "body": "Every number above is checkable by hand, because the scorer's arithmetic is short and fixed. The table gives the five curves with this photo's raw readings, so the whole section can be quoted and rerun by anyone.",
+      "items": [
+        {
+          "title": "Distances cancel photo size",
+          "body": "Each distance is taken as a fraction of the face's own width (the thirds against face height), so photo size and resolution cancel out."
+        },
+        {
+          "title": "Each curve is one line",
+          "body": "Each feature's curve is a line centred on the proportion the community calls good, clamped to the 0–8 range and snapped to half points."
+        },
+        {
+          "title": "The total in one sum",
+          "body": "0.26 × 4.00 + 0.24 × 6.10 + 0.20 × 4.74 + 0.16 × 4.36 + 0.14 × 3.90 = 4.70, which snaps to 4.5."
+        },
+        {
+          "title": "The percentile in one sum",
+          "body": "The percentile comes from the same normal curve the tool uses, centred on 4 with one standard deviation at ±1.1 points: (4.5 − 4) ÷ 1.1 ≈ 0.45, or about the 68th percentile."
+        },
+        {
+          "title": "The clamp: 1 to 7.5",
+          "body": "The blend itself is clamped to 1–7.5 before snapping, so no photo can score below 1 or above 7.5."
+        },
+        {
+          "title": "The tilt curve's extra rule",
+          "body": "A canthal tilt below zero loses a further 1.6 points per degree, which is what takes this photo's tilt reading to 4.36."
+        }
+      ],
       "table": {
         "caption": "The five curves with this photo's raw readings",
         "columns": [
@@ -235,7 +261,25 @@
     {
       "id": "run-your-own-photo",
       "title": "Next: run your own photo through the browser scorer",
-      "body": "The calculation above is not a description of a method somewhere else — it is the code this site's own browser scorer runs. The scorer takes one front-facing photo and returns the 0–8 score, the tier name, the percentile and the per-feature detail behind them, in exactly the shape of the worked example. The photo is decoded and measured inside your own browser by the face-landmark model the page loads; it never leaves the device, nothing is stored, and closing the tab erases it. Open [the scorer](/psl-scale-test/), pick a straight-on, well-lit photo, and compare your own five features with the example's."
+      "body": "The calculation above is not a description of a method somewhere else — it is the code this site's own browser scorer runs.",
+      "items": [
+        {
+          "title": "What it takes",
+          "body": "One front-facing photo — nothing else."
+        },
+        {
+          "title": "What it returns",
+          "body": "The 0–8 score, the tier name, the percentile and the per-feature detail behind them, in exactly the shape of the worked example."
+        },
+        {
+          "title": "Where the photo goes",
+          "body": "Nowhere. It is decoded and measured inside your own browser by the [face-landmark model](https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker) the page loads; it never leaves the device, nothing is stored, and closing the tab erases it."
+        },
+        {
+          "title": "How to try it",
+          "body": "Open [the scorer](/psl-scale-test/), pick a straight-on, well-lit photo, and compare your own five features with the example's."
+        }
+      ]
     },
     {
       "id": "full-0-8-table",
