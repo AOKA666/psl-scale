@@ -169,6 +169,28 @@ export function PageFaq({ faq, id = "faq", title = "Questions people ask" }: { f
   );
 }
 
+/**
+ * A page's related-links line: one muted row at the end of the body, before
+ * the closing band. Links only — it adds no body copy, so pages under a
+ * content observation window can carry it without touching their approved
+ * prose.
+ */
+export function RelatedLinks({ links }: { links: { href: string; label: string }[] }) {
+  return (
+    <Container className="related-links">
+      <p className="privacy-line">
+        Related:{" "}
+        {links.map((link, i) => (
+          <span key={link.href}>
+            {i > 0 ? " · " : null}
+            <a href={link.href}>{link.label}</a>
+          </span>
+        ))}
+      </p>
+    </Container>
+  );
+}
+
 /** Kept for pages that need a standalone band; most pages use Section directly. */
 export function Band({ children }: { children: React.ReactNode }) {
   return (
