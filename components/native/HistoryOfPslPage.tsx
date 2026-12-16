@@ -1,5 +1,5 @@
 import { Closing, Container } from "@/components/Layout";
-import { PageFaq, PageSections } from "@/components/site/CopyBlocks";
+import { RelatedLinks, PageFaq, PageSections } from "@/components/site/CopyBlocks";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { renderCopy } from "@/lib/render-copy";
 import type { NativeRouteProps } from "./registry";
@@ -30,6 +30,7 @@ export default function HistoryOfPslPage({ content, config }: NativeRouteProps) 
           </div>
           <PageFaq faq={content.faq} />
         </div>
+        <RelatedLinks links={[{ href: "/psl-scale-explained/", label: "PSL score" }]} />
         {cta && closing ? (
           <div id="try-it">
             <Closing

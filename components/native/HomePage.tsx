@@ -1,5 +1,5 @@
 import { Closing, Container } from "@/components/Layout";
-import { PageBody } from "@/components/site/CopyBlocks";
+import { RelatedLinks, PageBody } from "@/components/site/CopyBlocks";
 import { SiteFooter, SiteHeader } from "@/components/site/SiteChrome";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { renderCopy } from "@/lib/render-copy";
@@ -28,6 +28,7 @@ export default function HomePage({ content, config }: NativeRouteProps) {
           </Container>
         </div>
         <PageBody sections={content.sections} faq={content.faq} />
+        <RelatedLinks links={[{ href: "/psl-scale-explained/", label: "PSL score" }]} />
         {/* The copy's own last-updated date, where the visitor can see it. */}
         {content.lastUpdated ? (
           <Container>
