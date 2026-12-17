@@ -45,7 +45,7 @@
     {
       "id": "run-your-own-photo",
       "title": "Run your own photo through the same scorer",
-      "body": "Once you have read the example, upload your own front-facing photo to the same scorer right on this page and get your 0–8 total, tier name, percentile and per-feature breakdown in the browser; the photo is never stored on a server.",
+      "body": "Once you have read the example, upload your own front-facing photo to the same scorer right on this page and get your 0–8 total, tier name, percentile and per-feature breakdown in the browser; the photo is never stored on a server. The same scorer also runs on its own [psl scale test](/psl-scale-test/) page.",
       "image": {
         "src": "/images/selfie-moment.png",
         "alt": "A hand holding up a smartphone with a photo on its screen",

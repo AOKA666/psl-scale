@@ -92,7 +92,7 @@
     {
       "id": "real-output",
       "title": "What a result looks like today",
-      "body": "Charts and history pages tell you what the scale is; a real run of the tool shows what it does. Here is an example of how to read the score, tier, percentile and per-feature explanation together.",
+      "body": "Charts and history pages tell you what the scale is; a real run of the tool shows what it does. Here is an example of how to read the score, tier, percentile and per-feature explanation together — and you can produce one yourself with the [psl scale test](/psl-scale-test/).",
       "items": [
         {
           "title": "Score and tier",
