@@ -13,8 +13,13 @@
   "sections": [
     {
       "id": "direct-answer-what-is-psl-scale",
-      "title": "Direct answer: what the PSL scale is, in one paragraph",
-      "body": "The [psl scale](/) is the looksmaxxing community's face-rating table: one front-facing photo is read as a score from 0 to 8 in half-point steps, where 4 is the midpoint of an ordinary face and 8 is the practical ceiling. Each band on the table carries a community tier name and a [rough percentile](https://incels.wiki/w/PSL_rating) — 4 sits on 'Median', the midpoint of the population — and a photo's score is read as a place on that table, not as a scientific measurement. The name is forum shorthand (Puahate, Sluthate, Lookism), and a PSL scale score today usually comes from a browser scorer: five facial measurements, one weighted blend, one band. Run one on your own photo with the [psl scale test](/psl-scale-test/)."
+      "title": "Direct answer: what the PSL scale is",
+      "body": "The [psl scale](/) is the looksmaxxing community's face-rating table: one front-facing photo is read as a score from 0 to 8 in half-point steps, where 4 is the midpoint of an ordinary face and 8 is the practical ceiling.",
+      "items": [
+        { "title": "What each band means", "body": "Each band on the table carries a community tier name and a [rough percentile](https://incels.wiki/w/PSL_rating) — 4 sits on 'Median', the midpoint of the population — and a photo's score is read as a place on that table, not as a scientific measurement." },
+        { "title": "Where a score comes from", "body": "The name is forum shorthand (Puahate, Sluthate, Lookism), and a PSL scale score today usually comes from a browser scorer: five facial measurements, one weighted blend, one band." },
+        { "title": "Try it on your own photo", "body": "Run one on your own photo with the [psl scale test](/psl-scale-test/)." }
+      ]
     },
     {
       "id": "worked-example-4-5",
