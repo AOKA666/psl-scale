@@ -27,8 +27,22 @@ export default function HomePage({ content, config }: NativeRouteProps) {
             <RatingTool t={t} />
           </Container>
         </div>
-        <PageBody sections={content.sections} faq={content.faq} />
-        <RelatedLinks links={[{ href: "/psl-scale-explained/", label: "PSL score" }]} />
+        {/* The questions stay late: the reading sections run in the copy's
+            order, the related-links line follows them, and the FAQ — the
+            section the copy reserves for the questions — closes the body so
+            the page ends back at the tool. */}
+        {(() => {
+          const faqAt = content.sections.findIndex((s) => s.id === "faq");
+          const head = faqAt < 0 ? content.sections : content.sections.slice(0, faqAt);
+          const tail = faqAt < 0 ? [] : content.sections.slice(faqAt);
+          return (
+            <>
+              <PageBody sections={head} />
+              <RelatedLinks links={[{ href: "/psl-scale-explained/", label: "PSL score" }]} />
+              <PageBody sections={tail} faq={content.faq} />
+            </>
+          );
+        })()}
         {/* The copy's own last-updated date, where the visitor can see it. */}
         {content.lastUpdated ? (
           <Container>
