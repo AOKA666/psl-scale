@@ -78,7 +78,7 @@
     {
       "id": "read-your-own-score",
       "title": "Read your own score with this chart",
-      "body": "The chart only becomes personal once a photo sits on it. [Rate your face now](/#tool): the browser scorer at the top of this page takes one front-facing photo and returns the 0–8 total, the tier name from the table, your estimated percentile and a per-feature breakdown of where the score came from."
+      "body": "The chart only becomes personal once a photo sits on it. [Rate your face now](/#tool): the browser scorer at the top of this page reads one front-facing photo and places it on the ladder above, at the same half-step grain the table shows."
     },
     {
       "id": "what-this-chart-does-not-tell-you",
@@ -98,7 +98,7 @@
     {
       "id": "run-your-own-photo",
       "title": "Run your own photo through the same scorer",
-      "body": "Once you have read the example, upload your own front-facing photo to the same scorer right on this page and get your 0–8 total, tier name, percentile and per-feature breakdown in the browser; the photo is never stored on a server. The same scorer also runs on its own [psl scale test](/psl-scale-test/) page.",
+      "body": "Once you have read the example, upload your own front-facing photo to the same scorer right on this page; the photo is never stored on a server. The same scorer also runs on its own [psl scale test](/psl-scale-test/) page.",
       "image": {
         "src": "/images/selfie-moment.png",
         "alt": "A hand holding up a smartphone with a photo on its screen",
