@@ -12,6 +12,11 @@
   ],
   "sections": [
     {
+      "id": "rating-today",
+      "title": "What a PSL rating looks like today",
+      "body": "Today a PSL rating is one number from 0 to 8 in half-point steps, written beside a tier name and a percentile, and read from a single front-facing photo."
+    },
+    {
       "body": "In looksmaxxing forums, people rated the same face against a tier chart and posted their scores from 0 to 8. Readers came to call that chart the [psl scale](/). It came from those discussions, not a laboratory study or a research paper. What follows is the history of PSL scale conventions traced through those threads: where the chart came from, and why it looks the way it does.",
       "id": "origin-forum",
       "title": "Where PSL began: forum threads, not a lab"
@@ -132,6 +137,121 @@
           "body": "You get your PSL score out of 8, your tier name, your percentile, and a per-feature explanation of where the score came from."
         }
       ]
+    },
+    {
+      "id": "era-1-10",
+      "title": "The 1–10 era",
+      "body": "Long before the 0–8 chart, rating threads worked on a ten-point ladder — the one searchers still type as the “psl 1 to 10 scale”: a whole number out of ten, written under the photo and argued over in the replies. The history of PSL scale writing starts there, with numbers that carried no name beside them.",
+      "items": [
+        {
+          "title": "A whole number out of ten",
+          "body": "A rater wrote “6/10”, or simply “6”. With no half point to write, a face that sat between two numbers was rounded to the nearer one."
+        },
+        {
+          "title": "The decile reading",
+          "body": "The same ten steps were also read as deciles — one slice of the population per number, the middle slice at 5 — so the ladder ranked people instead of naming bands."
+        },
+        {
+          "title": "The number travelled alone",
+          "body": "No tier name or percentile sat beside it, so a score meant whatever the thread had decided. The same face could collect a 6 in one thread and an 8 in another."
+        },
+        {
+          "title": "What a reader could not do",
+          "body": "Compare two scores from two threads, or tell a small difference from a large one: one whole point was the only step there was."
+        }
+      ]
+    },
+    {
+      "id": "era-0-8",
+      "title": "The 0–8 era",
+      "body": "The chart that replaced it came with something the 1–10 ladder never had: a half point. Cutting 0 to 8 into half steps gives 17 positions instead of 10, and each half step sits inside a band instead of falling between two numbers.",
+      "items": [
+        {
+          "title": "More positions on the same ladder",
+          "body": "Seventeen steps from 0 to 8, against ten whole numbers from 1 to 10. The extra positions let a rater put two faces of the same band in order."
+        },
+        {
+          "title": "A half step stays inside its tier",
+          "body": "Tier names were tied to bands, not to single numbers, so a half point refined the position without changing the label: 4.5 is still read in the band of 4."
+        },
+        {
+          "title": "A middle that could not move",
+          "body": "The chart fixed the midpoint at 4, so no thread could quietly raise the average the way a 1–10 thread could."
+        },
+        {
+          "title": "A score that travelled",
+          "body": "With the band chart beside it, the same number meant the same thing in every thread that used the table — which is what turned a forum habit into the scale people search for."
+        }
+      ]
+    },
+    {
+      "id": "eras-side-by-side",
+      "title": "The two eras side by side",
+      "body": "The two ladders answered the same question — how does this face compare — with different tools. Read them side by side and the change is plain: more positions, a fixed middle, and a name for every band.",
+      "table": {
+        "caption": "The 1–10 era and the 0–8 era compared",
+        "columns": [
+          "What to compare",
+          "The 1–10 era",
+          "The 0–8 era"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Range",
+              "1 to 10, whole numbers",
+              "0 to 8, in half points"
+            ]
+          },
+          {
+            "cells": [
+              "Positions on the ladder",
+              "10",
+              "17"
+            ]
+          },
+          {
+            "cells": [
+              "Where the middle sat",
+              "5 on paper; the polite middle drifted higher",
+              "4, fixed by the chart"
+            ]
+          },
+          {
+            "cells": [
+              "How a score was written",
+              "A number out of ten, on its own",
+              "A number, a tier name and a percentile"
+            ]
+          },
+          {
+            "cells": [
+              "Smallest step a rater could take",
+              "One whole point",
+              "Half a point, inside the same tier"
+            ]
+          },
+          {
+            "cells": [
+              "Tier names",
+              "None that travelled between threads",
+              "A shared chart of band names"
+            ]
+          },
+          {
+            "cells": [
+              "Same score, same meaning everywhere?",
+              "No — each thread set its own habits",
+              "Yes, wherever the table was used"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "read-a-score-today",
+      "title": "How to read a score today",
+      "body": "To see the 0–8 ladder a score is read on, run [the PSL scale test](/psl-scale-test/): it puts one front-facing photo on the same half-point steps and shows the number, the tier name and the percentile together."
     },
     {
       "body": "Choose a front-facing photo to see a 0–8 score, tier name, percentile and breakdown by feature. Your browser processes the photo on your device without uploading it. It is the newest stop in the history of PSL scale readings: the chart the threads built, now checked by running one photo of your own.",
