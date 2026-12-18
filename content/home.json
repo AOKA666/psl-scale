@@ -20,7 +20,7 @@
       "action": "link"
     }
   ],
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-18",
   "sections": [
     {
       "id": "what-a-real-measurement-looks-like",
@@ -31,6 +31,59 @@
       "id": "a-4-5-face-feature-by-feature",
       "title": "A 4.5 face, feature by feature",
       "body": "Take a photo scoring 4.5 overall: lower third 4.0, midface 4.5, eye area 5.0, nose 4.0, jaw 4.5, skin and hair 5.0. Each per-feature score is converted against the tier table and averaged, giving 4.5 — the \"high-tier\" band, around the 65–70 percentile. Each feature's deductions are listed one by one on the result page, so you can check them against your own photo."
+    },
+    {
+      "id": "one-line-answer",
+      "title": "One-line answer: what this table is and how this page measures",
+      "body": "A psl scale online search is usually after exactly this: the community's face-rating table plus a way to read a photo against it, and this page is both. The chart in the next section is the PSL scale rating ladder — every half-step band from 0 to 8 with its tier name and percentile — and the scorer at the top of this page measures one front-facing photo in your browser and places it on that same 0–8 PSL scale. Nothing is uploaded and no account is needed."
+    },
+    {
+      "id": "the-0-8-chart",
+      "title": "The 0–8 chart: score bands, tier names, percentiles",
+      "body": "The PSL scale tiers run from 0 to 8 in half-point steps, so the chart has seventeen bands. 4 is the median — an ordinary face — and each half step away from it moves the band one rung along the curve. The percentile column is read on the same curve the tool uses, where 4 sits at the 50th and one PSL point is about 1.1 standard deviations; community tables often quote whole-step figures (5 around the 70th, 6 around the 85th), while this chart reads each half step so the number in your result is the number on the chart.",
+      "table": {
+        "caption": "The 0–8 PSL chart: every half-step band with its tier name and percentile",
+        "columns": [
+          "PSL\u00a0score",
+          "Tier",
+          "Around percentile"
+        ],
+        "rows": [
+          { "cells": ["0", "Bottom of scale", "below the 1st"] },
+          { "cells": ["0.5", "Bottom of scale", "below the 1st"] },
+          { "cells": ["1", "Very low", "around the 1st"] },
+          { "cells": ["1.5", "Very low", "around the 1st"] },
+          { "cells": ["2", "Low", "around the 3rd"] },
+          { "cells": ["2.5", "Low", "around the 9th"] },
+          { "cells": ["3", "Below median", "around the 18th"] },
+          { "cells": ["3.5", "Below median", "around the 32nd"] },
+          { "cells": ["4", "Median", "50th"] },
+          { "cells": ["4.5", "Median", "around the 68th"] },
+          { "cells": ["5", "Above median", "around the 82nd"] },
+          { "cells": ["5.5", "Above median", "around the 91st"] },
+          { "cells": ["6", "High", "around the 97th"] },
+          { "cells": ["6.5", "High", "around the 99th"] },
+          { "cells": ["7", "Elite", "around the 99.7th"] },
+          { "cells": ["7.5", "Elite", "around the 99.9th"] },
+          { "cells": ["8", "Perfect", "99.9th or higher"] }
+        ],
+        "lastCheckedAt": "2026-12-18"
+      }
+    },
+    {
+      "id": "how-half-steps-land",
+      "title": "How half steps land: there is no finer tier between 4.5 and 5.0",
+      "body": "The chart's finest grain is the half step — there is no band between 4.5 and 5.0, so a psl scale rating is never written as 4.7. The scorer weights its five feature measurements into one number and snaps it to the nearest half point: 4.70 reads as 4.5, 4.80 reads as 5.0, and the percentile steps with it because it is read off the same snapped score. Which side a photo lands on can flip with lighting or angle — that is the table's granularity talking, not an unstable measurement. One end note: the scorer clamps at 7.5, so 8 stays the chart's ceiling band, defined on the table but not returned by photos."
+    },
+    {
+      "id": "read-your-own-score",
+      "title": "Read your own score with this chart",
+      "body": "The chart only becomes personal once a photo sits on it. [Rate your face now](/#tool): the browser scorer at the top of this page takes one front-facing photo and returns the 0–8 total, the tier name from the table, your estimated percentile and a per-feature breakdown of where the score came from. The photo is measured on your own device — never uploaded, nothing stored, and closing the tab erases it."
+    },
+    {
+      "id": "what-this-chart-does-not-tell-you",
+      "title": "What this chart does not tell you",
+      "body": "A position on the 0–8 chart is not a scientific measurement and says nothing about your worth. The percentile is an estimate read on an assumed curve, not a census of faces: [attractiveness research treats beauty standards as partly sociocultural](https://en.wikipedia.org/wiki/Physical_attractiveness), so no table can say where someone truly ranks in the population. The chart cannot see past the photo either — harsh lighting, a tilted head or a wide lens moves measured proportions, so the same face can land half a band higher under a better photo. Use it as the community's shared vocabulary, nothing more; the [limitations section](/#limitations) on this page says the same in the tool's own words."
     },
     {
       "id": "why-half-step-apart",
@@ -103,7 +156,7 @@
       "table": {
         "caption": "PSL scale tiers, per the community reference",
         "columns": [
-          "PSL score",
+          "PSL\u00a0score",
           "Tier",
           "What it means"
         ],
