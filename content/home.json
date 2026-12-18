@@ -78,7 +78,7 @@
     {
       "id": "read-your-own-score",
       "title": "Read your own score with this chart",
-      "body": "The chart only becomes personal once a photo sits on it. [Rate your face now](/#tool): the browser scorer at the top of this page takes one front-facing photo and returns the 0–8 total, the tier name from the table, your estimated percentile and a per-feature breakdown of where the score came from. The photo is measured on your own device — never uploaded, nothing stored, and closing the tab erases it."
+      "body": "The chart only becomes personal once a photo sits on it. [Rate your face now](/#tool): the browser scorer at the top of this page takes one front-facing photo and returns the 0–8 total, the tier name from the table, your estimated percentile and a per-feature breakdown of where the score came from."
     },
     {
       "id": "what-this-chart-does-not-tell-you",
@@ -287,8 +287,7 @@
             "observedAt": "2026-12-08",
             "sourceUrl": "https://incels.wiki/w/PSL_rating"
           }
-        ],
-        "lastCheckedAt": "2026-12-08"
+        ]
       },
       "items": [
         {
