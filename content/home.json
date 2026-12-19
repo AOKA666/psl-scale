@@ -101,7 +101,21 @@
     {
       "id": "what-this-chart-does-not-tell-you",
       "title": "What this chart does not tell you",
-      "body": "A position on the 0–8 chart is not a scientific measurement and says nothing about your worth. The percentile is an estimate read on an assumed curve, not a census of faces: [attractiveness research treats beauty standards as partly sociocultural](https://en.wikipedia.org/wiki/Physical_attractiveness), so no table can say where someone truly ranks in the population. It never compares you with anyone else, either: every photo is scored alone against the same fixed ladder, not against other visitors' photos. Use it as the community's shared vocabulary, nothing more; the [limitations section](/#limitations) on this page says the same in the tool's own words."
+      "body": "Three things a position on the 0–8 chart is not:",
+      "items": [
+        {
+          "title": "Not a scientific measurement",
+          "body": "It says nothing about your worth. The percentile is an estimate read on an assumed curve, not a census of faces: [attractiveness research treats beauty standards as partly sociocultural](https://en.wikipedia.org/wiki/Physical_attractiveness), so no table can say where someone truly ranks in the population."
+        },
+        {
+          "title": "Not a comparison with anyone else",
+          "body": "Every photo is scored alone against the same fixed ladder, not against other visitors' photos."
+        },
+        {
+          "title": "Not more than a shared vocabulary",
+          "body": "Use it as the community's shared vocabulary, nothing more; the [limitations section](/#limitations) on this page says the same in the tool's own words."
+        }
+      ]
     },
     {
       "id": "why-half-step-apart",

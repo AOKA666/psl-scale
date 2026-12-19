@@ -376,7 +376,21 @@
     {
       "id": "full-0-8-table",
       "title": "The full 0–8 table lives on the home page",
-      "body": "The table is the scale's whole vocabulary: nine tier names across seventeen half-step bands, each anchored to a rough percentile of the population and a one-line read. A band is a place on the community's table, not a judgment about a person. Each band maps to a definite combination of features: bone structure (jaw, cheekbones, brow ridge), soft features (skin, hair) and proportions (facial thirds, eye spacing) are scored separately, then converted into the band — and the half steps between bands — on [the home page's full 0–8 chart](/#the-0-8-chart). Reading a PSL scale rating is finding a photo's band on that one table; this page keeps only the worked example's own band read above."
+      "body": "The table is the scale's whole vocabulary: nine tier names across seventeen half-step bands. Three things each band carries:",
+      "items": [
+        {
+          "title": "A rough percentile and a one-line read",
+          "body": "Each band is anchored to a rough percentile of the population and a one-line read. A band is a place on the community's table, not a judgment about a person."
+        },
+        {
+          "title": "A definite combination of features",
+          "body": "Bone structure (jaw, cheekbones, brow ridge), soft features (skin, hair) and proportions (facial thirds, eye spacing) are scored separately, then converted into the band — and the half steps between bands — on [the home page's full 0–8 chart](/#the-0-8-chart)."
+        },
+        {
+          "title": "One place to read a rating against",
+          "body": "Reading a PSL scale rating is finding a photo's band on that one table; this page keeps only the worked example's own band read above."
+        }
+      ]
     },
     {
       "id": "half-steps-and-tier-names",
