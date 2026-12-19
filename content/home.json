@@ -73,7 +73,25 @@
     {
       "id": "how-half-steps-land",
       "title": "How half steps land: there is no finer tier between 4.5 and 5.0",
-      "body": "The chart's finest grain is the half step — there is no band between 4.5 and 5.0, so a psl scale rating is never written as 4.7. The scorer weights its five feature measurements into one number and snaps it to the nearest half point: 4.70 reads as 4.5, 4.80 reads as 5.0, and the percentile steps with it because it is read off the same snapped score. Which side a photo lands on can flip with lighting or angle — that is the table's granularity talking, not an unstable measurement. One end note: the scorer clamps at 7.5, so 8 stays the chart's ceiling band, defined on the table but not returned by photos."
+      "body": "The chart's finest grain is the half step — there is no band between 4.5 and 5.0, so a psl scale rating is never written as 4.7.",
+      "items": [
+        {
+          "title": "How a score snaps",
+          "body": "The scorer weights its five feature measurements into one number and snaps it to the nearest half point: 4.70 reads as 4.5, 4.80 reads as 5.0."
+        },
+        {
+          "title": "The percentile moves with it",
+          "body": "The percentile steps with the snapped score, because it is read off the same snapped score."
+        },
+        {
+          "title": "A flip is granularity, not instability",
+          "body": "Which side a photo lands on can flip with lighting or angle — that is the table's granularity talking, not an unstable measurement."
+        },
+        {
+          "title": "The ceiling stays at 8",
+          "body": "The scorer clamps at 7.5, so 8 stays the chart's ceiling band, defined on the table but not returned by photos."
+        }
+      ]
     },
     {
       "id": "read-your-own-score",
@@ -83,7 +101,7 @@
     {
       "id": "what-this-chart-does-not-tell-you",
       "title": "What this chart does not tell you",
-      "body": "A position on the 0–8 chart is not a scientific measurement and says nothing about your worth. The percentile is an estimate read on an assumed curve, not a census of faces: [attractiveness research treats beauty standards as partly sociocultural](https://en.wikipedia.org/wiki/Physical_attractiveness), so no table can say where someone truly ranks in the population. The chart cannot see past the photo either — harsh lighting, a tilted head or a wide lens moves measured proportions, so the same face can land half a band higher under a better photo. Use it as the community's shared vocabulary, nothing more; the [limitations section](/#limitations) on this page says the same in the tool's own words."
+      "body": "A position on the 0–8 chart is not a scientific measurement and says nothing about your worth. The percentile is an estimate read on an assumed curve, not a census of faces: [attractiveness research treats beauty standards as partly sociocultural](https://en.wikipedia.org/wiki/Physical_attractiveness), so no table can say where someone truly ranks in the population. It never compares you with anyone else, either: every photo is scored alone against the same fixed ladder, not against other visitors' photos. Use it as the community's shared vocabulary, nothing more; the [limitations section](/#limitations) on this page says the same in the tool's own words."
     },
     {
       "id": "why-half-step-apart",
