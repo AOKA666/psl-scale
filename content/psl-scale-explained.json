@@ -13,12 +13,21 @@
   "sections": [
     {
       "id": "direct-answer-what-is-psl-scale",
-      "title": "Direct answer: what the PSL scale is",
+      "title": "What is the PSL scale? One sentence: 0–8, half-point steps, and 4 is the midpoint",
       "body": "The [psl scale](/) is the looksmaxxing community's face-rating table: one front-facing photo is read as a score from 0 to 8 in half-point steps, where 4 is the midpoint of an ordinary face and 8 is the practical ceiling.",
       "items": [
-        { "title": "What each band means", "body": "Each band on the table carries a community tier name and a [rough percentile](https://incels.wiki/w/PSL_rating) — 4 sits on 'Median', the midpoint of the population — and a photo's score is read as a place on that table, not as a scientific measurement." },
-        { "title": "Where a score comes from", "body": "The name is forum shorthand (Puahate, Sluthate, Lookism), and a PSL scale score today usually comes from a browser scorer: five facial measurements, one weighted blend, one band." },
-        { "title": "Try it on your own photo", "body": "Run one on your own photo with the [psl scale test](/psl-scale-test/)." }
+        {
+          "title": "What each band means",
+          "body": "Each band on the PSL rating scale's table carries a community tier name and a [rough percentile](https://incels.wiki/w/PSL_rating) — 4 sits on 'Median', the midpoint of the population — and a photo's score is read as a place on that table, not as a scientific measurement."
+        },
+        {
+          "title": "Where a score comes from",
+          "body": "The name is forum shorthand (Puahate, Sluthate, Lookism), and a PSL scale score today usually comes from a browser scorer: five facial measurements, one weighted blend, one band."
+        },
+        {
+          "title": "Try it on your own photo",
+          "body": "Run one on your own photo with the [psl scale test](/psl-scale-test/)."
+        }
       ]
     },
     {
@@ -105,8 +114,8 @@
     },
     {
       "id": "example-against-the-bands",
-      "title": "The same 4.5 read against the 0–8 table, band by band",
-      "body": "A total only means something against the table. Walked band by band, the example's 4.5 — half a step above the midpoint — clears the four bands below it, lands on the Median band for its floor, and falls short of every band above it for reasons the feature list names: the narrow jaw (0.62 against the 0.75 ideal) and the wide-set eyes (0.61 against 0.46) are what keep it out of 'Above median'.",
+      "title": "Where this 4.5 lands on the PSL rating scale (the full table is on the home page)",
+      "body": "A total only means something against the table. The example's 4.5 — half a step above the midpoint — lands on the Median band for its floor, half a step short of 'Above median', and the feature list names why: the narrow jaw (0.62 against the 0.75 ideal) and the wide-set eyes (0.61 against 0.46) are the two costs standing in the way.",
       "table": {
         "caption": "The example's 4.5 against every band on the table — tier names as the scorer prints them; the community's own shorthand sits in the full table below",
         "columns": [
@@ -264,6 +273,84 @@
       }
     },
     {
+      "id": "what-the-score-is-built-from",
+      "title": "What the PSL score is built from",
+      "body": "The scorer does not produce a number from nothing. It reports the measurements behind the score in the same terms the browser tool uses, so the numbers on a result page have a referent:",
+      "items": [
+        {
+          "title": "Facial thirds and proportions",
+          "body": "How the forehead, midface and lower face divide vertically, and how the midface ratio reads. The tool reports these as measured proportions."
+        },
+        {
+          "title": "Symmetry",
+          "body": "Left–right agreement in the landmark positions. The tool flags deviations as small deductions rather than pass/fail judgments."
+        },
+        {
+          "title": "Overall harmony",
+          "body": "How the measured proportions combine into the face's overall read — the summary line the tool shows alongside the individual features."
+        },
+        {
+          "title": "Canthal tilt",
+          "body": "The angle between the eye corners. The tool reports the tilt as a measured angle."
+        },
+        {
+          "title": "Jawline",
+          "body": "Jaw definition and contour read from the landmarks; the tool names it as one of the factors behind the score."
+        },
+        {
+          "title": "On a result page",
+          "body": "A score of 4.5 in the Average band is explained by the features above: a midface ratio inside the neutral band, a small asymmetry deduction, and jaw definition named as the largest single factor. The number has a referent; the result page is an audit trail, not a bare score."
+        }
+      ]
+    },
+    {
+      "id": "rating-men-and-women",
+      "title": "Rating men and women: what shifts",
+      "body": "The same 0–8 table applies to men and women, but each feature's weight shifts: rating a man leans harder on the lower third and jaw bone structure, while rating a woman puts more weight on midface proportions, skin and the eye area. The same percentile does not always sit at the same absolute score in the male and female distributions — a man's 5 and a woman's 5 sit near the same percentile, but they are built from a different feature mix.",
+      "items": [
+        {
+          "title": "Lower third and jaw carry more weight for men",
+          "body": "A male rating leans hardest on the lower third: jaw width and definition, chin projection and the brow ridge above it."
+        },
+        {
+          "title": "Midface, skin and the eye area carry more weight for women",
+          "body": "A female rating puts more weight on midface proportions, skin quality, eye shape and spacing than on raw lower-third bone structure."
+        },
+        {
+          "title": "The same percentile is not the same absolute score",
+          "body": "A man's 5 and a woman's 5 sit near the same percentile of their own distributions, so compare faces by percentile first and by band second."
+        }
+      ]
+    },
+    {
+      "id": "misreadings",
+      "title": "Common misreadings to clear up",
+      "body": "A few assumptions travel with the scale and are worth separating from what it actually says.",
+      "image": {
+        "src": "/images/mirror-photo.jpg",
+        "alt": "A woman photographing herself in a bathroom mirror with her phone",
+        "caption": "The mirror selfie: the kind of photo the tier threads were argued over, read exactly as it was given."
+      },
+      "items": [
+        {
+          "title": "A score is not an aesthetic verdict",
+          "body": "It is a convention's shorthand, not a judgment on whether a face is good or bad. The scale reads proportions; it does not settle beauty."
+        },
+        {
+          "title": "Average is not bad",
+          "body": "A 4 is the midpoint of an ordinary face. Most faces sit around the middle by definition; average is the middle of the range, not a failing grade."
+        },
+        {
+          "title": "Camera angle and lens distort a reading",
+          "body": "A tilted phone, a close lens or bad light can move a measurement. The scorer reads the photo it is given, so a distorted photo gives a distorted reading."
+        },
+        {
+          "title": "Two people can sit half a point apart and look nothing alike",
+          "body": "A half step is a small difference in the measured features, not a claim that two faces are interchangeable. Faces can land near each other on the table and still read completely differently."
+        }
+      ]
+    },
+    {
       "id": "run-your-own-photo",
       "title": "Next: run your own photo through the browser scorer",
       "body": "The calculation above is not a description of a method somewhere else — it is the code this site's own browser scorer runs.",
@@ -288,115 +375,13 @@
     },
     {
       "id": "full-0-8-table",
-      "title": "The full 0–8 table, band by band",
-      "body": "The table is the scale's whole vocabulary: nine bands, each anchored to a rough percentile of the population and a one-line read. A band is a place on the community's table, not a judgment about a person. Each band maps to a definite combination of features: bone structure (jaw, cheekbones, brow ridge), soft features (skin, hair) and proportions (facial thirds, eye spacing) are scored separately, then converted into the band — and the half steps between bands — on this table.",
-      "table": {
-        "caption": "The PSL scale, 0–8: band, percentile and one-line read",
-        "columns": [
-          "Score",
-          "Community tier",
-          "Around percentile",
-          "One-line read"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "0",
-              "Very low",
-              "1st or below",
-              "Severe deviations across almost every measured feature; the band the table starts from, rarely claimed in practice."
-            ]
-          },
-          {
-            "cells": [
-              "1",
-              "Low",
-              "5th",
-              "Strong negative deviations on several features at once; the face reads far outside the ordinary range."
-            ]
-          },
-          {
-            "cells": [
-              "2",
-              "Low-tier",
-              "15th",
-              "Clear shortfalls in bone structure or proportions that ordinary grooming cannot cover."
-            ]
-          },
-          {
-            "cells": [
-              "3",
-              "Low-tier",
-              "30th",
-              "Noticeable feature shortfalls, yet still inside the range an ordinary observer reads as unremarkable."
-            ]
-          },
-          {
-            "cells": [
-              "4",
-              "Normie",
-              "50th",
-              "The midpoint: an ordinary face with no strong positive or negative deviation — the scale's anchor."
-            ]
-          },
-          {
-            "cells": [
-              "5",
-              "High-tier",
-              "70th",
-              "A few features measure above the midpoint; the face reads comfortably above ordinary."
-            ]
-          },
-          {
-            "cells": [
-              "6",
-              "High-tier",
-              "85th",
-              "Several strong positive deviations; the face stands out in a crowd."
-            ]
-          },
-          {
-            "cells": [
-              "7",
-              "Chad / Chadlite",
-              "95th",
-              "Near-ceiling bone structure with good soft features on top; the top of the practical range."
-            ]
-          },
-          {
-            "cells": [
-              "8",
-              "Extreme",
-              "99th+",
-              "The table's last band: every measured feature at or near the top of its range — the practical ceiling, not an absolute top."
-            ]
-          }
-        ]
-      }
+      "title": "The full 0–8 table lives on the home page",
+      "body": "The table is the scale's whole vocabulary: nine bands, each anchored to a rough percentile of the population and a one-line read. A band is a place on the community's table, not a judgment about a person. Each band maps to a definite combination of features: bone structure (jaw, cheekbones, brow ridge), soft features (skin, hair) and proportions (facial thirds, eye spacing) are scored separately, then converted into the band — and the half steps between bands — on [the home page's full 0–8 chart](/#the-0-8-chart). Reading a PSL scale rating is finding a photo's band on that one table; this page keeps only the worked example's own band read above."
     },
     {
       "id": "half-steps-and-tier-names",
       "title": "Half steps and tier names on the table",
       "body": "The community commonly uses half steps (like 4.5, 5.5) for scores that fall between two bands: when the per-feature average carries a decimal, the half step is kept; when it is a whole number, the whole band stands. How the community's slang maps onto the table: \"low-tier\" around 2–3, \"normie\" around 4, \"high-tier\" around 5–6, \"chadlite\" around 6.5, \"chad\" around 7+."
-    },
-    {
-      "id": "rating-men-and-women",
-      "title": "Rating men and women: what shifts",
-      "body": "The same 0–8 table applies to men and women, but each feature's weight shifts: rating a man leans harder on the lower third and jaw bone structure, while rating a woman puts more weight on midface proportions, skin and the eye area. The same percentile does not always sit at the same absolute score in the male and female distributions — a man's 5 and a woman's 5 sit near the same percentile, but they are built from a different feature mix.",
-      "items": [
-        {
-          "title": "Lower third and jaw carry more weight for men",
-          "body": "A male rating leans hardest on the lower third: jaw width and definition, chin projection and the brow ridge above it."
-        },
-        {
-          "title": "Midface, skin and the eye area carry more weight for women",
-          "body": "A female rating puts more weight on midface proportions, skin quality, eye shape and spacing than on raw lower-third bone structure."
-        },
-        {
-          "title": "The same percentile is not the same absolute score",
-          "body": "A man's 5 and a woman's 5 sit near the same percentile of their own distributions, so compare faces by percentile first and by band second."
-        }
-      ]
     },
     {
       "id": "looksmaxxing-threads",
@@ -439,8 +424,8 @@
     },
     {
       "id": "what-the-scale-is",
-      "title": "What the PSL scale is",
-      "body": "The PSL scale is a community face-rating convention: a score from 0 to 8, awarded in half-point steps, with a band and a percentile attached.",
+      "title": "What the letters PSL stand for",
+      "body": "The one-sentence definition sits at the top of this page; the range — 0–8, half steps, community-run — is all a reader needs to decode any quoted score. The name itself is the forums' initials:",
       "items": [
         {
           "title": "Where the letters come from",
@@ -495,65 +480,6 @@
       ]
     },
     {
-      "id": "what-the-score-is-built-from",
-      "title": "What the score is built from",
-      "body": "The scorer does not produce a number from nothing. It reports the measurements behind the score in the same terms the browser tool uses, so the numbers on a result page have a referent:",
-      "items": [
-        {
-          "title": "Facial thirds and proportions",
-          "body": "How the forehead, midface and lower face divide vertically, and how the midface ratio reads. The tool reports these as measured proportions."
-        },
-        {
-          "title": "Symmetry",
-          "body": "Left–right agreement in the landmark positions. The tool flags deviations as small deductions rather than pass/fail judgments."
-        },
-        {
-          "title": "Overall harmony",
-          "body": "How the measured proportions combine into the face's overall read — the summary line the tool shows alongside the individual features."
-        },
-        {
-          "title": "Canthal tilt",
-          "body": "The angle between the eye corners. The tool reports the tilt as a measured angle."
-        },
-        {
-          "title": "Jawline",
-          "body": "Jaw definition and contour read from the landmarks; the tool names it as one of the factors behind the score."
-        },
-        {
-          "title": "On a result page",
-          "body": "A score of 4.5 in the Average band is explained by the features above: a midface ratio inside the neutral band, a small asymmetry deduction, and jaw definition named as the largest single factor. The number has a referent; the result page is an audit trail, not a bare score."
-        }
-      ]
-    },
-    {
-      "id": "misreadings",
-      "title": "Common misreadings to clear up",
-      "body": "A few assumptions travel with the scale and are worth separating from what it actually says.",
-      "image": {
-        "src": "/images/mirror-photo.jpg",
-        "alt": "A woman photographing herself in a bathroom mirror with her phone",
-        "caption": "The mirror selfie: the kind of photo the tier threads were argued over, read exactly as it was given."
-      },
-      "items": [
-        {
-          "title": "A score is not an aesthetic verdict",
-          "body": "It is a convention's shorthand, not a judgment on whether a face is good or bad. The scale reads proportions; it does not settle beauty."
-        },
-        {
-          "title": "Average is not bad",
-          "body": "A 4 is the midpoint of an ordinary face. Most faces sit around the middle by definition; average is the middle of the range, not a failing grade."
-        },
-        {
-          "title": "Camera angle and lens distort a reading",
-          "body": "A tilted phone, a close lens or bad light can move a measurement. The scorer reads the photo it is given, so a distorted photo gives a distorted reading."
-        },
-        {
-          "title": "Two people can sit half a point apart and look nothing alike",
-          "body": "A half step is a small difference in the measured features, not a claim that two faces are interchangeable. Faces can land near each other on the table and still read completely differently."
-        }
-      ]
-    },
-    {
       "id": "run-the-self-check",
       "title": "Run the self-check in one step",
       "body": "The self-check takes one front-facing photo and four moves, none of which sends the photo anywhere.",
@@ -575,12 +501,17 @@
           "body": "Closing the tab erases the photo. Nothing is kept after you leave."
         }
       ]
+    },
+    {
+      "id": "score-in-browser",
+      "title": "Score one photo in this page's browser scorer",
+      "body": "One front-facing photo in, one 0–8 score out: the card above measures the photo on your device — five features, one weighted blend, snapped to half points — and returns the score, the band name and the percentile, with nothing uploaded and nothing stored."
     }
   ],
   "faq": [
     {
       "question": "What does PSL stand for?",
-      "answer": "The letters are usually expanded as Puahate, Sluthate and Lookism — the forums where the convention took shape. The full story is on [History of the PSL scale](/history-of-psl/)."
+      "answer": "PSL is the rating's forum shorthand — the three forums it stands for are named in [What the letters PSL stand for](#what-the-scale-is) above, and the full origin story is on [History of the PSL scale](/history-of-psl/)."
     },
     {
       "question": "Is 5 a good score?",
