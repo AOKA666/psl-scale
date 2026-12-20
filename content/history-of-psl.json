@@ -12,6 +12,11 @@
   ],
   "sections": [
     {
+      "id": "one-line-answer",
+      "title": "One-sentence answer: how the PSL scale came about",
+      "body": "The PSL scale came out of forum rating threads — anonymous boards first scored faces 1–10, then the Puahate, Sluthate and Lookism forums replaced the drifting 1–10 numbers with a shared 0–8 half-step chart that gives every score a tier name and a percentile ([what each band means](/psl-scale-explained/)) — and today you can read one photo against that same chart in your browser with [the scorer on the home page](/#tool)."
+    },
+    {
       "id": "rating-today",
       "title": "What a PSL rating looks like today",
       "body": "Today a PSL rating is one number from 0 to 8 in half-point steps, written beside a tier name and a percentile, and read from a single front-facing photo."
@@ -144,6 +149,10 @@
       "body": "Long before the 0–8 chart, rating threads worked on a ten-point ladder — the one searchers still type as the “psl 1 to 10 scale”: a whole number out of ten, written under the photo and argued over in the replies. The history of PSL scale writing starts there, with numbers that carried no name beside them.",
       "items": [
         {
+          "title": "The 4chan /adv/ era",
+          "body": "Community histories put the earliest wave of these threads on anonymous boards such as 4chan's /adv/ (advice) board: a poster dropped a photo and collected blunt “x/10” replies in the thread. The habit — one whole number, no chart, every score argued over in the replies — is what the later PSL forums inherited."
+        },
+        {
           "title": "A whole number out of ten",
           "body": "A rater wrote “6/10”, or simply “6”. With no half point to write, a face that sat between two numbers was rounded to the nearer one."
         },
@@ -257,6 +266,11 @@
       "body": "Choose a front-facing photo to see a 0–8 score, tier name, percentile and breakdown by feature. Your browser processes the photo on your device without uploading it. It is the newest stop in the history of PSL scale readings: the chart the threads built, now checked by running one photo of your own.",
       "id": "try-tool",
       "title": "Try the scale with your own photo"
+    },
+    {
+      "id": "rate-your-own-photo",
+      "title": "Test it with your own photo: back to the home scorer",
+      "body": "Reading the history is one half; the other half is running one photo of your own. Take a front-facing photo back to [the scorer on the home page](/#tool): your browser measures it locally — the image never leaves your device, nothing is uploaded and no account is needed — and returns a 0–8 PSL score, its tier name and a percentile, read on the same half-step chart this history traces."
     }
   ],
   "faq": [
