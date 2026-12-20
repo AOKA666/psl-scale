@@ -6,11 +6,7 @@ import { renderCopy } from "@/lib/render-copy";
 import type { NativeRouteProps } from "./registry";
 import RatingTool from "./RatingTool";
 
-// The PSL scale guide: the copy's sections in their stored order inside the
-// reading system's indexed-page container, its questions answered once, and
-// the browser scorer itself last on the page — the copy reserves its final
-// section for the tool, so the section's text sits below the card. Same
-// family as the history guide beside it.
+// Keep the scorer directly after the headline, with the guide copy in its stored order.
 export default function PslScaleExplainedPage({ content, config }: NativeRouteProps) {
   const cta = content.ctas?.[0];
   const t = uiStringsFor(config.language);
@@ -24,6 +20,13 @@ export default function PslScaleExplainedPage({ content, config }: NativeRoutePr
       <main id="main">
         <Container className="ss-hero">
           <h1>{content.h1}</h1>
+        </Container>
+        <div className="tool-holder">
+          <Container>
+            <RatingTool t={t} />
+          </Container>
+        </div>
+        <Container className="ss-hero">
           <div className="lede">{renderCopy(content.heroText)}</div>
           {cta ? (
             <p className="policy-cta">
@@ -37,7 +40,6 @@ export default function PslScaleExplainedPage({ content, config }: NativeRoutePr
           <PageFaq faq={content.faq} />
           {toolSection ? (
             <Section id={toolSection.id} title={toolSection.title}>
-              <RatingTool t={t} />
               <div className="ss-flow">{toolSection.body ? renderCopy(toolSection.body) : null}</div>
             </Section>
           ) : null}
