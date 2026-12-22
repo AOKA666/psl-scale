@@ -165,15 +165,24 @@ function sanitizeProse(value: string): string {
   // The copy's paragraph breaks (blank lines) are structure, not noise: clean
   // sentences inside each paragraph, then rejoin the paragraphs with their
   // blank line so renderCopy renders one <p> per paragraph of approved copy.
+  // A paragraph's own line breaks are structure too ("- " list lines): the
+  // sentence pass runs per line and lines rejoin with their newline, so a
+  // "- " line stays its own line and renderCopy renders one <li> per line.
   return normalized
     .split(/\n{2,}/)
     .map((paragraph) =>
-      (paragraph.match(/[\s\S]*?(?:[.!?。！？]+(?=\s|$)|$)/g) ?? [])
-        .map((sentence) => sentence.trim())
+      paragraph
+        .split("\n")
+        .map((line) =>
+          (line.match(/[\s\S]*?(?:[.!?。！？]+(?=\s|$)|$)/g) ?? [])
+            .map((sentence) => sentence.trim())
+            .filter(Boolean)
+            .filter((sentence) => !VISITOR_PIPELINE_SENTENCE.test(sentence))
+            .join(" ")
+            .trim(),
+        )
         .filter(Boolean)
-        .filter((sentence) => !VISITOR_PIPELINE_SENTENCE.test(sentence))
-        .join(" ")
-        .trim(),
+        .join("\n"),
     )
     .filter(Boolean)
     .join("\n\n");
