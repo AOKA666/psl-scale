@@ -1,6 +1,6 @@
 {
   "title": "PSL Rating Scale Explained: 0–8 in Looksmaxxing",
-  "description": "What the PSL rating scale means, how the 0–8 tiers read, and which facial proportions the score reflects — then score one photo in your browser, no upload.",
+  "description": "What the PSL rating scale means, how the 0–8 tiers read, and which facial proportions the score reflects: then score one photo in your browser, no upload.",
   "h1": "The PSL Rating Scale Explained: How to Read 0–8",
   "heroText": "One front-facing photo in, one place on the community's table out: this page works one photo's score item by item so every number in it is checkable by hand, names the five facial proportions the score is built from, and shows how to run your own photo through the browser scorer without it leaving your device. It is a subculture shorthand, not a scientific measurement.",
   "ctas": [
@@ -18,7 +18,7 @@
       "items": [
         {
           "title": "What each band means",
-          "body": "Each band on the PSL rating scale's table carries a community tier name and a [rough percentile](https://incels.wiki/w/PSL_rating) — 4 sits on 'Median', the midpoint of the population — and a photo's score is read as a place on that table, not as a scientific measurement."
+          "body": "Each band on the PSL rating scale's table carries a community tier name and a [rough percentile](https://incels.wiki/w/PSL_rating), 4 sits on 'Median', the midpoint of the population, and a photo's score is read as a place on that table, not as a scientific measurement."
         },
         {
           "title": "Where a score comes from",
@@ -45,7 +45,7 @@
         },
         {
           "title": "What this photo earns",
-          "body": "The contributions add to 4.70; snapped to the nearest half point the photo earns **4.5 — tier 'Median', around the 68th percentile** — and the band-by-band read of that 4.5 is the section after this one."
+          "body": "The contributions add to 4.70; snapped to the nearest half point the photo earns **4.5, tier 'Median', around the 68th percentile**, and the band-by-band read of that 4.5 is the section after this one."
         }
       ],
       "table": {
@@ -115,9 +115,9 @@
     {
       "id": "example-against-the-bands",
       "title": "Where this 4.5 lands on the PSL rating scale (the full table is on the home page)",
-      "body": "A total only means something against the table. The example's 4.5 — half a step above the midpoint — lands on the Median band for its floor, half a step short of 'Above median', and the feature list names why: the narrow jaw (0.62 against the 0.75 ideal) and the wide-set eyes (0.61 against 0.46) are the two costs standing in the way.",
+      "body": "A total only means something against the table. The example's 4.5, half a step above the midpoint, lands on the Median band for its floor, half a step short of 'Above median', and the feature list names why: the narrow jaw (0.62 against the 0.75 ideal) and the wide-set eyes (0.61 against 0.46) are the two costs standing in the way.",
       "table": {
-        "caption": "The example's 4.5 against every band on the table — tier names as the scorer prints them; the community's own shorthand sits in the full table below",
+        "caption": "The example's 4.5 against every band on the table, tier names as the scorer prints them; the community's own shorthand sits in the full table below",
         "columns": [
           "Band",
           "Tier",
@@ -287,7 +287,7 @@
         },
         {
           "title": "Overall harmony",
-          "body": "How the measured proportions combine into the face's overall read — the summary line the tool shows alongside the individual features."
+          "body": "How the measured proportions combine into the face's overall read, the summary line the tool shows alongside the individual features."
         },
         {
           "title": "Canthal tilt",
@@ -306,7 +306,7 @@
     {
       "id": "rating-men-and-women",
       "title": "Rating men and women: what shifts",
-      "body": "The same 0–8 table applies to men and women, but each feature's weight shifts: rating a man leans harder on the lower third and jaw bone structure, while rating a woman puts more weight on midface proportions, skin and the eye area. The same percentile does not always sit at the same absolute score in the male and female distributions — a man's 5 and a woman's 5 sit near the same percentile, but they are built from a different feature mix.",
+      "body": "The same 0–8 table applies to men and women, but each feature's weight shifts: rating a man leans harder on the lower third and jaw bone structure, while rating a woman puts more weight on midface proportions, skin and the eye area. The same percentile does not always sit at the same absolute score in the male and female distributions, a man's 5 and a woman's 5 sit near the same percentile, but they are built from a different feature mix.",
       "items": [
         {
           "title": "Lower third and jaw carry more weight for men",
@@ -353,11 +353,11 @@
     {
       "id": "run-your-own-photo",
       "title": "Next: run your own photo through the browser scorer",
-      "body": "The calculation above is not a description of a method somewhere else — it is the code this site's own browser scorer runs.",
+      "body": "The calculation above is not a description of a method somewhere else, it is the code this site's own browser scorer runs.",
       "items": [
         {
           "title": "What it takes",
-          "body": "One front-facing photo — nothing else."
+          "body": "One front-facing photo, nothing else."
         },
         {
           "title": "What it returns",
@@ -384,7 +384,7 @@
         },
         {
           "title": "A definite combination of features",
-          "body": "Bone structure (jaw, cheekbones, brow ridge), soft features (skin, hair) and proportions (facial thirds, eye spacing) are scored separately, then converted into the band — and the half steps between bands — on [the home page's full 0–8 chart](/#the-0-8-chart)."
+          "body": "Bone structure (jaw, cheekbones, brow ridge), soft features (skin, hair) and proportions (facial thirds, eye spacing) are scored separately, then converted into the band, and the half steps between bands, on [the home page's full 0–8 chart](/#the-0-8-chart)."
         },
         {
           "title": "One place to read a rating against",
@@ -400,7 +400,7 @@
     {
       "id": "looksmaxxing-threads",
       "title": "How looksmaxxing threads use the table",
-      "body": "Looksmaxxing threads use this table to fix a starting point and a goal: score your current state first, then order the work by \"the feature with the most room to improve comes first\" — bone structure cannot be changed, soft features and hair can, and proportions can be nudged with hairstyle and body fat. Re-score after a change to see whether your total and percentile moved half a band or a full one.",
+      "body": "Looksmaxxing threads use this table to fix a starting point and a goal: score your current state first, then order the work by \"the feature with the most room to improve comes first\", bone structure cannot be changed, soft features and hair can, and proportions can be nudged with hairstyle and body fat. Re-score after a change to see whether your total and percentile moved half a band or a full one.",
       "steps": [
         {
           "title": "Score the current state first",
@@ -419,7 +419,7 @@
     {
       "id": "psl-scale-looksmax",
       "title": "PSL scale looksmax: how the rating is used",
-      "body": "When a looksmax user quotes a “PSL” number — “he’s a 4.5”, “you need to be PSL 6+” — the figure is a point on the same 0–8 table above, read in half-point steps: 4 is an ordinary face, 5–6 is high-tier, and 7 and up is the chad range.",
+      "body": "When a looksmax user quotes a “PSL” number, “he’s a 4.5”, “you need to be PSL 6+”, the figure is a point on the same 0–8 table above, read in half-point steps: 4 is an ordinary face, 5–6 is high-tier, and 7 and up is the chad range.",
       "items": [
         {
           "title": "A band, not a separate system",
@@ -439,11 +439,11 @@
     {
       "id": "what-the-scale-is",
       "title": "What the letters PSL stand for",
-      "body": "The one-sentence definition sits at the top of this page; the range — 0–8, half steps, community-run — is all a reader needs to decode any quoted score. The name itself is the forums' initials:",
+      "body": "The one-sentence definition sits at the top of this page; the range, 0–8, half steps, community-run, is all a reader needs to decode any quoted score. The name itself is the forums' initials:",
       "items": [
         {
           "title": "Where the letters come from",
-          "body": "The letters are an acronym from the forums where the convention took shape — Puahate, Sluthate and Lookism."
+          "body": "The letters are an acronym from the forums where the convention took shape, Puahate, Sluthate and Lookism."
         },
         {
           "title": "Where the origin story lives",
@@ -462,7 +462,7 @@
     {
       "id": "reading-the-bands",
       "title": "Reading the bands: 4 is the middle, 8 is the ceiling",
-      "body": "The scale's anchor is 4: the midpoint, an ordinary face. Not a bad face — the middle of the range.",
+      "body": "The scale's anchor is 4: the midpoint, an ordinary face. Not a bad face, the middle of the range.",
       "items": [
         {
           "title": "8 is the practical ceiling",
@@ -470,7 +470,7 @@
         },
         {
           "title": "Half steps mark degree, not kind",
-          "body": "Between neighbouring bands the difference is one of degree. A half step marks a small but visible shift in the face's overall read — it does not turn one face into a different kind of face."
+          "body": "Between neighbouring bands the difference is one of degree. A half step marks a small but visible shift in the face's overall read, it does not turn one face into a different kind of face."
         },
         {
           "title": "Why half steps exist",
@@ -485,7 +485,7 @@
       "items": [
         {
           "title": "A convention, publicly labelled pseudoscience",
-          "body": "It is a subculture convention with a pseudoscience caveat attached — publicly labelled pseudoscience, not a validated scientific measure — and it is not a measurement of a person's worth."
+          "body": "It is a subculture convention with a pseudoscience caveat attached, publicly labelled pseudoscience, not a validated scientific measure, and it is not a measurement of a person's worth."
         },
         {
           "title": "A reference point, not a verdict",
@@ -500,7 +500,7 @@
       "steps": [
         {
           "title": "Pick one straight-on photo",
-          "body": "Well lit and front-facing — a recent phone selfie taken at eye level is enough."
+          "body": "Well lit and front-facing, a recent phone selfie taken at eye level is enough."
         },
         {
           "title": "Open the scorer",
@@ -519,17 +519,17 @@
     {
       "id": "score-in-browser",
       "title": "Score one photo in this page's browser scorer",
-      "body": "One front-facing photo in, one 0–8 score out: the card above measures the photo on your device — five features, one weighted blend, snapped to half points — and returns the score, the band name and the percentile, with nothing uploaded and nothing stored."
+      "body": "One front-facing photo in, one 0–8 score out: the card above measures the photo on your device, five features, one weighted blend, snapped to half points, and returns the score, the band name and the percentile, with nothing uploaded and nothing stored."
     }
   ],
   "faq": [
     {
       "question": "What does PSL stand for?",
-      "answer": "PSL is the rating's forum shorthand — the three forums it stands for are named in [What the letters PSL stand for](#what-the-scale-is) above, and the full origin story is on [History of the PSL scale](/history-of-psl/)."
+      "answer": "PSL is the rating's forum shorthand, the three forums it stands for are named in [What the letters PSL stand for](#what-the-scale-is) above, and the full origin story is on [History of the PSL scale](/history-of-psl/)."
     },
     {
       "question": "Is 5 a good score?",
-      "answer": "On a 0–8 scale with 4 as the midpoint, 5 sits a half step above ordinary. It is an above-middle score, not a top-tier one. Whether that counts as 'good' depends on what you are comparing — and the scale is a community convention, not a verdict."
+      "answer": "On a 0–8 scale with 4 as the midpoint, 5 sits a half step above ordinary. It is an above-middle score, not a top-tier one. Whether that counts as 'good' depends on what you are comparing, and the scale is a community convention, not a verdict."
     },
     {
       "question": "How does the 0–8 scale differ from a 1–10 scale?",

@@ -16,7 +16,7 @@ export function SiteHeader({ config, currentPath }: { config: SiteConfig; curren
   return (
     <Header
       brand={
-        <a className="brand" href="/" aria-label={`${config.brandName} — home`}>
+        <a className="brand" href="/" aria-label={`${config.brandName}: home`}>
           {brandLogo ? (
             <img className="brand-logo" src={brandLogo} alt="" />
           ) : (

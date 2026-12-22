@@ -14,7 +14,7 @@
     {
       "id": "one-line-answer",
       "title": "One-sentence answer: how the PSL scale came about",
-      "body": "The PSL scale came out of forum rating threads — anonymous boards first scored faces 1–10, then the Puahate, Sluthate and Lookism forums replaced the drifting 1–10 numbers with a shared 0–8 half-step chart that gives every score a tier name and a percentile ([what each band means](/psl-scale-explained/)) — and today you can read one photo against that same chart in your browser with [the scorer on the home page](/#tool)."
+      "body": "The PSL scale came out of forum rating threads, anonymous boards first scored faces 1–10, then the Puahate, Sluthate and Lookism forums replaced the drifting 1–10 numbers with a shared 0–8 half-step chart that gives every score a tier name and a percentile ([what each band means](/psl-scale-explained/)), and today you can read one photo against that same chart in your browser with [the scorer on the home page](/#tool)."
     },
     {
       "id": "rating-today",
@@ -27,7 +27,7 @@
       "title": "Where PSL began: forum threads, not a lab"
     },
     {
-      "body": "The letters stand for Puahate, Sluthate and Lookism — the three rating forums where the convention took shape, which [Wikipedia's article on looksmaxxing](https://en.wikipedia.org/wiki/Looksmaxxing) records as the origin of PSL-style face ratings. Unlike most acronyms, PSL was never one site or one organisation; it is shorthand for the community lineage that produced the shared tier chart readers still use today.",
+      "body": "The letters stand for Puahate, Sluthate and Lookism, the three rating forums where the convention took shape, which [Wikipedia's article on looksmaxxing](https://en.wikipedia.org/wiki/Looksmaxxing) records as the origin of PSL-style face ratings. Unlike most acronyms, PSL was never one site or one organisation; it is shorthand for the community lineage that produced the shared tier chart readers still use today.",
       "id": "acronym-origin",
       "title": "What the three letters PSL stand for"
     },
@@ -38,7 +38,7 @@
       "items": [
         {
           "title": "Loose rating threads",
-          "body": "Users posted their faces and rated each other harshly in threads, with every score argued over in replies. There was no fixed standard — just a shared expectation that scores would be tougher than mainstream sites gave."
+          "body": "Users posted their faces and rated each other harshly in threads, with every score argued over in replies. There was no fixed standard, just a shared expectation that scores would be tougher than mainstream sites gave."
         },
         {
           "title": "A shared tier table",
@@ -46,7 +46,7 @@
         },
         {
           "title": "Tier names and percentile talk",
-          "body": "The tiers acquired names and percentile ranges, which became the community's shorthand. Saying a score meant placing someone on the table — a tier, and roughly where they stood against everyone else."
+          "body": "The tiers acquired names and percentile ranges, which became the community's shorthand. Saying a score meant placing someone on the table, a tier, and roughly where they stood against everyone else."
         },
         {
           "title": "Spread into looksmaxxing vocabulary",
@@ -65,7 +65,7 @@
       "title": "From forum slang to the name everyone uses"
     },
     {
-      "body": "On 1–10, scores drifted upward: every community inflated its numbers until “7” meant average, and half-step distinctions like the difference between a strong 6 and a weak 7 were impossible. The 0–8 ladder with half-point steps fixed both problems — it anchors average lower on the ladder, makes each step a defined band with a tier name and percentile, and keeps ratings comparable across threads.",
+      "body": "On 1–10, scores drifted upward: every community inflated its numbers until “7” meant average, and half-step distinctions like the difference between a strong 6 and a weak 7 were impossible. The 0–8 ladder with half-point steps fixed both problems, it anchors average lower on the ladder, makes each step a defined band with a tier name and percentile, and keeps ratings comparable across threads.",
       "id": "why-0-8",
       "title": "Why forums dropped 1–10 for 0–8"
     },
@@ -74,10 +74,22 @@
       "title": "Why the community left 1–10 for 0–8",
       "body": "The familiar 1–10 scale gave users ten whole numbers, and forum raters felt it got inflated: most faces crowded into a polite middle band, and the decimals meant nothing agreed on.",
       "items": [
-        { "title": "The fix: 0–8 in half steps", "body": "The community's fix was to recalibrate to a 0–8 range with half-step tiers — a chart where each step marks a position on the scale, and percentile ranges attach to each tier." },
-        { "title": "Same instinct, one readable table", "body": "Same instinct as the old threads (score harshly, place people precisely), but with a table everyone could read the same way." },
-        { "title": "How our scorer follows it", "body": "Our own tool follows that convention: it scores 0–8 in half steps, names the tier using community-style naming, and gives a percentile, with the mapping rules written out on [our PSL scale chart](/#tool) so any result can be checked against the table." },
-        { "title": "Where each step is explained", "body": "What each step of that 0-8 range means today is read out on [the PSL scale explained](/psl-scale-explained/) page." }
+        {
+          "title": "The fix: 0–8 in half steps",
+          "body": "The community's fix was to recalibrate to a 0–8 range with half-step tiers, a chart where each step marks a position on the scale, and percentile ranges attach to each tier."
+        },
+        {
+          "title": "Same instinct, one readable table",
+          "body": "Same instinct as the old threads (score harshly, place people precisely), but with a table everyone could read the same way."
+        },
+        {
+          "title": "How our scorer follows it",
+          "body": "Our own tool follows that convention: it scores 0–8 in half steps, names the tier using community-style naming, and gives a percentile, with the mapping rules written out on [our PSL scale chart](/#tool) so any result can be checked against the table."
+        },
+        {
+          "title": "Where each step is explained",
+          "body": "What each step of that 0-8 range means today is read out on [the PSL scale explained](/psl-scale-explained/) page."
+        }
       ]
     },
     {
@@ -86,12 +98,12 @@
       "title": "How tier names became forum slang"
     },
     {
-      "body": "A quick reference for the community shorthand, mapped to the 0–8 ladder: sub5 covers the lowest scores, average sits around the middle bands, htn (high-tier normie) marks the upper-middle, and chadlite and chad name the top bands. Each tier has exact score boundaries and percentiles — see [the PSL scale explained](/psl-scale-explained/) for the full band-by-band table.",
+      "body": "A quick reference for the community shorthand, mapped to the 0–8 ladder: sub5 covers the lowest scores, average sits around the middle bands, htn (high-tier normie) marks the upper-middle, and chadlite and chad name the top bands. Each tier has exact score boundaries and percentiles, see [the PSL scale explained](/psl-scale-explained/) for the full band-by-band table.",
       "id": "tier-names-quick",
       "title": "Tier names at a glance"
     },
     {
-      "body": "People who post photos for ratings choose to take part. They aren’t a random sample, and the standards people use to judge faces are subjective — [attractiveness research treats beauty standards as a mix of universal signals such as facial symmetry and socioculturally dependent, personal preferences](https://en.wikipedia.org/wiki/Physical_attractiveness). A percentile on the chart therefore can’t tell you where someone ranks in the general population.",
+      "body": "People who post photos for ratings choose to take part. They aren’t a random sample, and the standards people use to judge faces are subjective, [attractiveness research treats beauty standards as a mix of universal signals such as facial symmetry and socioculturally dependent, personal preferences](https://en.wikipedia.org/wiki/Physical_attractiveness). A percentile on the chart therefore can’t tell you where someone ranks in the general population.",
       "id": "pseudoscience",
       "title": "Why critics call PSL pseudoscience"
     },
@@ -108,7 +120,7 @@
     {
       "id": "real-output",
       "title": "What a result looks like today",
-      "body": "Charts and history pages tell you what the scale is; a real run of the tool shows what it does. Here is an example of how to read the score, tier, percentile and per-feature explanation together — and you can produce one yourself with the [psl scale test](/psl-scale-test/).",
+      "body": "Charts and history pages tell you what the scale is; a real run of the tool shows what it does. Here is an example of how to read the score, tier, percentile and per-feature explanation together, and you can produce one yourself with the [psl scale test](/psl-scale-test/).",
       "items": [
         {
           "title": "Score and tier",
@@ -120,7 +132,7 @@
         },
         {
           "title": "Why this matters",
-          "body": "This is the 0–8 convention doing its job — a tier you can look up on the chart, a percentile you can argue with, and a reason for every decimal instead of a bare number. That audit trail is what the original forum tables promised and what [our methodology](/#how-it-works) keeps to."
+          "body": "This is the 0–8 convention doing its job, a tier you can look up on the chart, a percentile you can argue with, and a reason for every decimal instead of a bare number. That audit trail is what the original forum tables promised and what [our methodology](/#how-it-works) keeps to."
         }
       ]
     },
@@ -131,11 +143,11 @@
       "items": [
         {
           "title": "1. Open the tool",
-          "body": "Open the PSL Scale scorer on the home page. There is no account to create and nothing to install — it runs in your browser."
+          "body": "Open the PSL Scale scorer on the home page. There is no account to create and nothing to install, it runs in your browser."
         },
         {
           "title": "2. Upload a front-facing photo",
-          "body": "Upload a straight-on, well-lit photo. The photo is measured entirely on your own device and never leaves the browser — nothing is uploaded or stored."
+          "body": "Upload a straight-on, well-lit photo. The photo is measured entirely on your own device and never leaves the browser, nothing is uploaded or stored."
         },
         {
           "title": "3. Read your result",
@@ -146,11 +158,11 @@
     {
       "id": "era-1-10",
       "title": "The 1–10 era",
-      "body": "Long before the 0–8 chart, rating threads worked on a ten-point ladder — the one searchers still type as the “psl 1 to 10 scale”: a whole number out of ten, written under the photo and argued over in the replies. The history of PSL scale writing starts there, with numbers that carried no name beside them.",
+      "body": "Long before the 0–8 chart, rating threads worked on a ten-point ladder, the one searchers still type as the “psl 1 to 10 scale”: a whole number out of ten, written under the photo and argued over in the replies. The history of PSL scale writing starts there, with numbers that carried no name beside them.",
       "items": [
         {
           "title": "The 4chan /adv/ era",
-          "body": "Community histories put the earliest wave of these threads on anonymous boards such as 4chan's /adv/ (advice) board: a poster dropped a photo and collected blunt “x/10” replies in the thread. The habit — one whole number, no chart, every score argued over in the replies — is what the later PSL forums inherited."
+          "body": "Community histories put the earliest wave of these threads on anonymous boards such as 4chan's /adv/ (advice) board: a poster dropped a photo and collected blunt “x/10” replies in the thread. The habit, one whole number, no chart, every score argued over in the replies, is what the later PSL forums inherited."
         },
         {
           "title": "A whole number out of ten",
@@ -158,7 +170,7 @@
         },
         {
           "title": "The decile reading",
-          "body": "The same ten steps were also read as deciles — one slice of the population per number, the middle slice at 5 — so the ladder ranked people instead of naming bands."
+          "body": "The same ten steps were also read as deciles, one slice of the population per number, the middle slice at 5, so the ladder ranked people instead of naming bands."
         },
         {
           "title": "The number travelled alone",
@@ -189,14 +201,14 @@
         },
         {
           "title": "A score that travelled",
-          "body": "With the band chart beside it, the same number meant the same thing in every thread that used the table — which is what turned a forum habit into the scale people search for."
+          "body": "With the band chart beside it, the same number meant the same thing in every thread that used the table, which is what turned a forum habit into the scale people search for."
         }
       ]
     },
     {
       "id": "eras-side-by-side",
       "title": "The two eras side by side",
-      "body": "The two ladders answered the same question — how does this face compare — with different tools. Read them side by side and the change is plain: more positions, a fixed middle, and a name for every band.",
+      "body": "The two ladders answered the same question, how does this face compare, with different tools. Read them side by side and the change is plain: more positions, a fixed middle, and a name for every band.",
       "table": {
         "caption": "The 1–10 era and the 0–8 era compared",
         "columns": [
@@ -250,7 +262,7 @@
           {
             "cells": [
               "Same score, same meaning everywhere?",
-              "No — each thread set its own habits",
+              "No, each thread set its own habits",
               "Yes, wherever the table was used"
             ]
           }
@@ -280,7 +292,7 @@
     {
       "id": "rate-your-own-photo",
       "title": "Test it with your own photo: back to the home scorer",
-      "body": "Reading the history is one half; the other half is running one photo of your own. Take a front-facing photo back to [the scorer on the home page](/#tool): your browser measures it locally — the image never leaves your device, nothing is uploaded and no account is needed — and returns a 0–8 PSL score, its tier name and a percentile, read on the same half-step chart this history traces."
+      "body": "Reading the history is one half; the other half is running one photo of your own. Take a front-facing photo back to [the scorer on the home page](/#tool): your browser measures it locally, the image never leaves your device, nothing is uploaded and no account is needed, and returns a 0–8 PSL score, its tier name and a percentile, read on the same half-step chart this history traces."
     }
   ],
   "faq": [

@@ -25,7 +25,7 @@ export default function ContactForm() {
       });
       const body = (await response.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
       if (response.ok && body?.ok) {
-        setStatus("Message received. Thank you — it will be read.");
+        setStatus("Message received. Thank you, it will be read.");
         form.reset();
       } else if (response.status === 429) {
         setStatus("Too many messages from here just now. Please wait a little and try again.");
@@ -33,7 +33,7 @@ export default function ContactForm() {
         setStatus(body?.error ? `Could not send: ${body.error}` : "Could not send. Please try again in a moment.");
       }
     } catch {
-      setStatus("Could not send — check your connection and try again.");
+      setStatus("Could not send, check your connection and try again.");
     } finally {
       setSending(false);
     }

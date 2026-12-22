@@ -2,7 +2,7 @@
   "path": "/",
   "index": true,
   "primary_keyword": "psl scale",
-  "title": "Psl Scale — Rate Your Face 0–8 in Your Browser",
+  "title": "Psl Scale: Rate Your Face 0–8 in Your Browser",
   "description": "Free PSL scale test: one front-facing photo, measured in your browser. Get a 0–8 score, tier name, percentile and a per-feature breakdown. The image is never uploaded, nothing is stored, and closing the tab erases it.",
   "h1": "PSL Scale: Rate Your Face 0–8",
   "heroText": "Upload one straight-on photo. Your browser measures it and returns a 0–8 PSL score, tier name and percentile.",
@@ -30,42 +30,144 @@
     {
       "id": "a-4-5-face-feature-by-feature",
       "title": "A 4.5 face, feature by feature",
-      "body": "Take a photo scoring 4.5 overall: lower third 4.0, midface 4.5, eye area 5.0, nose 4.0, jaw 4.5, skin and hair 5.0. Each per-feature score is converted against the tier table and averaged, giving 4.5 — the \"high-tier\" band, around the 65–70 percentile. Each feature's deductions are listed one by one on the result page, so you can check them against your own photo."
+      "body": "Take a photo scoring 4.5 overall: lower third 4.0, midface 4.5, eye area 5.0, nose 4.0, jaw 4.5, skin and hair 5.0. Each per-feature score is converted against the tier table and averaged, giving 4.5, the \"high-tier\" band, around the 65–70 percentile. Each feature's deductions are listed one by one on the result page, so you can check them against your own photo."
     },
     {
       "id": "one-line-answer",
       "title": "One-line answer: what this table is and how this page measures",
-      "body": "A psl scale online search is usually after exactly this: the community's face-rating table plus a way to read a photo against it, and this page is both. The chart in the next section is the PSL scale rating ladder — every half-step band from 0 to 8 with its tier name and percentile — and the scorer at the top of this page measures one front-facing photo in your browser and places it on that same 0–8 PSL scale. Nothing is uploaded and no account is needed."
+      "body": "A psl scale online search is usually after exactly this: the community's face-rating table plus a way to read a photo against it, and this page is both. The chart in the next section is the PSL scale rating ladder, every half-step band from 0 to 8 with its tier name and percentile, and the scorer at the top of this page measures one front-facing photo in your browser and places it on that same 0–8 PSL scale. Nothing is uploaded and no account is needed."
     },
     {
       "id": "the-0-8-chart",
       "title": "The 0–8 chart: score bands, tier names, percentiles",
-      "body": "The PSL scale tiers run from 0 to 8 in half-point steps, so the chart has seventeen bands. 4 is the median — an ordinary face — and each half step away from it moves the band one rung along the curve. The percentile column is read on the same curve the tool uses, where 4 sits at the 50th and one PSL point is about 1.1 standard deviations; community tables often quote whole-step figures (5 around the 70th, 6 around the 85th), while this chart reads each half step so the number in your result is the number on the chart.",
+      "body": "The PSL scale tiers run from 0 to 8 in half-point steps, so the chart has seventeen bands. 4 is the median, an ordinary face, and each half step away from it moves the band one rung along the curve. The percentile column is read on the same curve the tool uses, where 4 sits at the 50th and one PSL point is about 1.1 standard deviations; community tables often quote whole-step figures (5 around the 70th, 6 around the 85th), while this chart reads each half step so the number in your result is the number on the chart.",
       "table": {
         "caption": "The 0–8 PSL chart: every half-step band with its tier name and percentile",
         "columns": [
-          "PSL\u00a0score",
+          "PSL score",
           "Tier",
           "Around percentile"
         ],
         "rows": [
-          { "cells": ["0", "Bottom of scale", "below the 1st"] },
-          { "cells": ["0.5", "Bottom of scale", "below the 1st"] },
-          { "cells": ["1", "Very low", "around the 1st"] },
-          { "cells": ["1.5", "Very low", "around the 1st"] },
-          { "cells": ["2", "Low", "around the 3rd"] },
-          { "cells": ["2.5", "Low", "around the 9th"] },
-          { "cells": ["3", "Below median", "around the 18th"] },
-          { "cells": ["3.5", "Below median", "around the 32nd"] },
-          { "cells": ["4", "Median", "50th"] },
-          { "cells": ["4.5", "Median", "around the 68th"] },
-          { "cells": ["5", "Above median", "around the 82nd"] },
-          { "cells": ["5.5", "Above median", "around the 91st"] },
-          { "cells": ["6", "High", "around the 97th"] },
-          { "cells": ["6.5", "High", "around the 99th"] },
-          { "cells": ["7", "Elite", "around the 99.7th"] },
-          { "cells": ["7.5", "Elite", "around the 99.9th"] },
-          { "cells": ["8", "Perfect", "99.9th or higher"] }
+          {
+            "cells": [
+              "0",
+              "Bottom of scale",
+              "below the 1st"
+            ]
+          },
+          {
+            "cells": [
+              "0.5",
+              "Bottom of scale",
+              "below the 1st"
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "Very low",
+              "around the 1st"
+            ]
+          },
+          {
+            "cells": [
+              "1.5",
+              "Very low",
+              "around the 1st"
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "Low",
+              "around the 3rd"
+            ]
+          },
+          {
+            "cells": [
+              "2.5",
+              "Low",
+              "around the 9th"
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "Below median",
+              "around the 18th"
+            ]
+          },
+          {
+            "cells": [
+              "3.5",
+              "Below median",
+              "around the 32nd"
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "Median",
+              "50th"
+            ]
+          },
+          {
+            "cells": [
+              "4.5",
+              "Median",
+              "around the 68th"
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "Above median",
+              "around the 82nd"
+            ]
+          },
+          {
+            "cells": [
+              "5.5",
+              "Above median",
+              "around the 91st"
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "High",
+              "around the 97th"
+            ]
+          },
+          {
+            "cells": [
+              "6.5",
+              "High",
+              "around the 99th"
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "Elite",
+              "around the 99.7th"
+            ]
+          },
+          {
+            "cells": [
+              "7.5",
+              "Elite",
+              "around the 99.9th"
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "Perfect",
+              "99.9th or higher"
+            ]
+          }
         ],
         "lastCheckedAt": "2026-12-18"
       }
@@ -73,7 +175,7 @@
     {
       "id": "how-half-steps-land",
       "title": "How half steps land: there is no finer tier between 4.5 and 5.0",
-      "body": "The chart's finest grain is the half step — there is no band between 4.5 and 5.0, so a psl scale rating is never written as 4.7.",
+      "body": "The chart's finest grain is the half step, there is no band between 4.5 and 5.0, so a psl scale rating is never written as 4.7.",
       "items": [
         {
           "title": "How a score snaps",
@@ -85,7 +187,7 @@
         },
         {
           "title": "A flip is granularity, not instability",
-          "body": "Which side a photo lands on can flip with lighting or angle — that is the table's granularity talking, not an unstable measurement."
+          "body": "Which side a photo lands on can flip with lighting or angle, that is the table's granularity talking, not an unstable measurement."
         },
         {
           "title": "The ceiling stays at 8",
@@ -120,11 +222,11 @@
     {
       "id": "why-half-step-apart",
       "title": "Why the same photo can score a half step apart",
-      "body": "The PSL tier table moves in half steps, so when lighting, angle or expression shifts a photo by half a step, the total can move half a band up or down. That is not the tool being unstable — it is the granularity of the table itself: there is no finer official scale between 4.5 and 5.0, and the rounding of the per-feature average decides which side it lands on.",
+      "body": "The PSL tier table moves in half steps, so when lighting, angle or expression shifts a photo by half a step, the total can move half a band up or down. That is not the tool being unstable, it is the granularity of the table itself: there is no finer official scale between 4.5 and 5.0, and the rounding of the per-feature average decides which side it lands on.",
       "image": {
         "src": "/images/window-light.jpg",
         "alt": "A close-up of a face lit by a hard beam of light from one side, the other half in deep shadow",
-        "caption": "Lighting alone can move what the model reads — about half a step of the table."
+        "caption": "Lighting alone can move what the model reads, about half a step of the table."
       }
     },
     {
@@ -161,7 +263,7 @@
     {
       "id": "how-it-works",
       "title": "How the PSL score works",
-      "body": "The PSL scale is a community rating system that scores facial attractiveness from 0 to 8, where 4 is the population median and 8 is practical perfection. [Incel Wiki's PSL rating reference](https://incels.wiki/w/PSL_rating) defines the full ladder. This tool measures the features that feed it — here is what a score means.",
+      "body": "The PSL scale is a community rating system that scores facial attractiveness from 0 to 8, where 4 is the population median and 8 is practical perfection. [Incel Wiki's PSL rating reference](https://incels.wiki/w/PSL_rating) defines the full ladder. This tool measures the features that feed it, here is what a score means.",
       "image": {
         "src": "/images/browser-device.jpg",
         "alt": "An open laptop on a wooden desk beside a notebook, phone and headphones",
@@ -170,11 +272,11 @@
       "steps": [
         {
           "title": "1. You add a photo",
-          "body": "One front-facing photo — a recent phone selfie taken at eye level is enough. Group shots, heavy filters or sunglasses leave the landmarker with nothing reliable to measure."
+          "body": "One front-facing photo, a recent phone selfie taken at eye level is enough. Group shots, heavy filters or sunglasses leave the landmarker with nothing reliable to measure."
         },
         {
           "title": "2. Your browser measures features",
-          "body": "The page locates facial landmarks on your device and measures proportions such as facial thirds, jawline shape and canthal tilt — the vertical balance of your face in three equal bands, the definition of your jaw, and the angle of your eye line."
+          "body": "The page locates facial landmarks on your device and measures proportions such as facial thirds, jawline shape and canthal tilt, the vertical balance of your face in three equal bands, the definition of your jaw, and the angle of your eye line."
         },
         {
           "title": "3. Measurements map to a score",
@@ -182,13 +284,13 @@
         },
         {
           "title": "4. You get score, tier and percentile",
-          "body": "Alongside the score you see an estimated percentile — roughly where the result falls in the population — and a per-feature breakdown you can act on or simply understand."
+          "body": "Alongside the score you see an estimated percentile, roughly where the result falls in the population, and a per-feature breakdown you can act on or simply understand."
         }
       ],
       "table": {
         "caption": "PSL scale tiers, per the community reference",
         "columns": [
-          "PSL\u00a0score",
+          "PSL score",
           "Tier",
           "What it means"
         ],
@@ -330,7 +432,7 @@
     },
     {
       "id": "limitations",
-      "title": "What this score is — and is not",
+      "title": "What this score is: and is not",
       "body": "Treat the result as a community-standard estimate, not a scientific or medical assessment. PSL comes from internet forums, and its tiers are community conventions, not clinical categories. A photo can also move your score: harsh lighting, a tilted head or a wide lens changes measured proportions, so the same face under a better photo can land half a point higher.\n\nThe forum rating threads it grew out of are told in the [history of the psl scale](/history-of-psl/).",
       "items": [
         {
@@ -356,11 +458,11 @@
     },
     {
       "question": "How does the PSL scale compare to the 1–10 scale?",
-      "answer": "Communities rated faces on a 1–10 scale first, then on the decile scale, before settling on PSL, which the community reference describes as measuring attractiveness on a more normal distribution: a 0–8 ladder in half-point steps instead of one number per decile. PSL 4 is the population midpoint on the 0–8 PSL ladder; on the older 1–10 decile ladder the midpoint is decile 5, not 4. Higher scores climb the same ladder in finer steps. Where that switch came from — the forums that ran each scale and why the top of the range was recalibrated — is the story our [history of the PSL scale](/history-of-psl/) page tells."
+      "answer": "Communities rated faces on a 1–10 scale first, then on the decile scale, before settling on PSL, which the community reference describes as measuring attractiveness on a more normal distribution: a 0–8 ladder in half-point steps instead of one number per decile. PSL 4 is the population midpoint on the 0–8 PSL ladder; on the older 1–10 decile ladder the midpoint is decile 5, not 4. Higher scores climb the same ladder in finer steps. Where that switch came from, the forums that ran each scale and why the top of the range was recalibrated, is the story our [history of the PSL scale](/history-of-psl/) page tells."
     },
     {
       "question": "What PSL score is a gigachad?",
-      "answer": "The community's modern recalibration puts gigachad-range looks around 6.5 PSL — roughly the top few percent of faces — with a 7 or higher reserved for modeled-level looks and 8 a theoretical ceiling."
+      "answer": "The community's modern recalibration puts gigachad-range looks around 6.5 PSL, roughly the top few percent of faces, with a 7 or higher reserved for modeled-level looks and 8 a theoretical ceiling."
     },
     {
       "question": "Does my photo get uploaded or saved?",
@@ -385,7 +487,7 @@
     "citation": [
       {
         "@type": "CreativeWork",
-        "name": "PSL rating — Incel Wiki",
+        "name": "PSL rating, Incel Wiki",
         "url": "https://incels.wiki/w/PSL_rating"
       }
     ]

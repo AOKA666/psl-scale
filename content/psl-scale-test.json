@@ -2,7 +2,7 @@
   "title": "PSL Scale Test: Score Your Face Free, Right in Your Browser",
   "description": "Take a free PSL scale test in your browser: upload one straight-on photo and get your 0–8 score, tier name and percentile on the page. Nothing is uploaded, nothing is stored.",
   "h1": "PSL Scale Test",
-  "heroText": "Run the PSL scale test right here: drop in one straight-on photo and the page scores it on the community's 0–8 ladder in half-point steps — the number, the tier name and the percentile, all on screen in a second. The measurement runs entirely in your browser, so your picture is never uploaded, never stored, and gone the moment you close the tab. Below the tool is a short guide: how to take the photo so the number means something, what each band on the ladder stands for, and how far a single score should be pushed.",
+  "heroText": "Run the PSL scale test right here: drop in one straight-on photo and the page scores it on the community's 0–8 ladder in half-point steps: the number, the tier name and the percentile, all on screen in a second. The measurement runs entirely in your browser, so your picture is never uploaded, never stored, and gone the moment you close the tab. Below the tool is a short guide: how to take the photo so the number means something, what each band on the ladder stands for, and how far a single score should be pushed.",
   "ctas": [
     {
       "label": "Rate my face now",
@@ -14,7 +14,7 @@
     {
       "id": "what-the-test-measures",
       "title": "What a PSL scale test measures",
-      "body": "The [psl scale](/) is a community rating standard, not a clinical measurement. A test on it returns a score between 0 and 8 in half-point steps, where 4 is the population midpoint and most faces land within a band of it. The community writes the result as a tier plus a decimal — a \"4.5\" — and often adds a percentile to say where that sits among everyone else. Our tool reads the geometry of the face in your photo: proportions, symmetry, and how the features sit relative to each other, then places the result on that same 0–8 ladder.",
+      "body": "The [psl scale](/) is a community rating standard, not a clinical measurement. A test on it returns a score between 0 and 8 in half-point steps, where 4 is the population midpoint and most faces land within a band of it. The community writes the result as a tier plus a decimal, a \"4.5\", and often adds a percentile to say where that sits among everyone else. Our tool reads the geometry of the face in your photo: proportions, symmetry, and how the features sit relative to each other, then places the result on that same 0–8 ladder.",
       "items": [
         {
           "title": "The number, in half steps",
@@ -56,7 +56,7 @@
     {
       "id": "run-the-test",
       "title": "How to run the test",
-      "body": "The whole run is one photo and one result — no account, no upload, no waiting on a queue.",
+      "body": "The whole run is one photo and one result, no account, no upload, no waiting on a queue.",
       "steps": [
         {
           "title": "Take or pick the photo",
@@ -129,7 +129,7 @@
     {
       "id": "what-moves-a-score",
       "title": "What moves a score, and what does not",
-      "body": "A score moves for two reasons — something about the face, or something about the photograph — and one run cannot tell the two apart on its own. That is why the photo conditions matter more than any single number.",
+      "body": "A score moves for two reasons, something about the face, or something about the photograph, and one run cannot tell the two apart on its own. That is why the photo conditions matter more than any single number.",
       "items": [
         {
           "title": "Symmetry and proportion",
@@ -148,13 +148,13 @@
     {
       "id": "limits-of-the-test",
       "title": "What a PSL scale test cannot tell you",
-      "body": "The scale is a community standard with no research behind it, and the community itself labels it pseudoscience. A score is an estimate for interest — never a medical, psychological or cosmetic assessment, and never a judgment of a person's worth. Treat a result as a way to compare photos of the same face over time, and read our [history of the PSL scale](/history-of-psl/) page if you want to know where the ladder came from before you trust a number on it."
+      "body": "The scale is a community standard with no research behind it, and the community itself labels it pseudoscience. A score is an estimate for interest, never a medical, psychological or cosmetic assessment, and never a judgment of a person's worth. Treat a result as a way to compare photos of the same face over time, and read our [history of the PSL scale](/history-of-psl/) page if you want to know where the ladder came from before you trust a number on it."
     }
   ],
   "faq": [
     {
       "question": "Is a PSL scale test free?",
-      "answer": "Yes. The test on this site runs in your browser, needs no account and costs nothing. Nothing about the test is paid, metered or held behind a sign-up, and your picture stays on the machine you opened it on. There is no trial that runs out, no export fee, no paid tier and no watermark on the score. Every part of the rating — the measurement, the band, the percentile and the feature breakdown — is available to every visitor who opens the page."
+      "answer": "Yes. The test on this site runs in your browser, needs no account and costs nothing. Nothing about the test is paid, metered or held behind a sign-up, and your picture stays on the machine you opened it on. There is no trial that runs out, no export fee, no paid tier and no watermark on the score. Every part of the rating, the measurement, the band, the percentile and the feature breakdown, is available to every visitor who opens the page."
     },
     {
       "question": "How accurate is a PSL scale test?",

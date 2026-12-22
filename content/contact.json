@@ -1,6 +1,6 @@
 {
-  "title": "Contact Psl Scale — Send a Question or Correction",
-  "description": "Write to the owner of Psl Scale. Questions about a psl rating, a wrong-looking score, a bug or a feature idea — say what you got and what you expected.",
+  "title": "Contact Psl Scale: Send a Question or Correction",
+  "description": "Write to the owner of Psl Scale. Questions about a psl rating, a wrong-looking score, a bug or a feature idea: say what you got and what you expected.",
   "h1": "Contact Psl Scale",
   "heroText": "Psl Scale is an independent site run by its owner. Every message is read by a person, not a queue. Use the form on this page to report a problem, question or idea.",
   "ctas": [
@@ -14,7 +14,7 @@
     {
       "id": "what-to-write",
       "title": "What to include",
-      "body": "The form is the only way to reach this site — there is no email address or phone line. Write in English if you can; short and specific gets a faster answer.",
+      "body": "The form is the only way to reach this site, there is no email address or phone line. Write in English if you can; short and specific gets a faster answer.",
       "image": {
         "src": "/images/writing-message.jpg",
         "alt": "Hands typing a message on a laptop keyboard",
@@ -23,7 +23,7 @@
       "items": [
         {
           "title": "A score that looks wrong",
-          "body": "Say the features the score hinged on — jawline, canthal tilt, the tier or percentile you got — and the result you expected. A screenshot of the result helps."
+          "body": "Say the features the score hinged on, jawline, canthal tilt, the tier or percentile you got, and the result you expected. A screenshot of the result helps."
         },
         {
           "title": "A bug or a page problem",
@@ -38,7 +38,7 @@
     {
       "id": "what-to-expect",
       "title": "What to expect",
-      "body": "Messages are read in the order they arrive, usually within a few days. Not every message gets an individual reply — a fix or a change on the site is the usual response to a good report."
+      "body": "Messages are read in the order they arrive, usually within a few days. Not every message gets an individual reply, a fix or a change on the site is the usual response to a good report."
     },
     {
       "id": "what-not",
@@ -47,7 +47,7 @@
       "items": [
         {
           "title": "Medical or cosmetic advice",
-          "body": "Psl Scale is an entertainment tool. A psl rating is not a diagnosis, and the owner cannot advise on surgery, treatment or any health question — ask a qualified professional."
+          "body": "Psl Scale is an entertainment tool. A psl rating is not a diagnosis, and the owner cannot advise on surgery, treatment or any health question, ask a qualified professional."
         },
         {
           "title": "Second opinions on your photo",

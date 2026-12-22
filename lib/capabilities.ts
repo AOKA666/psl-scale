@@ -6,7 +6,7 @@ export const capabilityContracts: CapabilityContract[] = [
   {
     "id": "contact-message",
     "title": "Send a message to the owner",
-    "summary": "整理访客键入的消息（去首尾空白、合并多余空格）并交给站点自己的联系表单提交与状态行",
+    "summary": "Trims the message the visitor types (strips leading and trailing whitespace, collapses repeated spaces) and hands it to the site's own contact form submission and status line.",
     "operation": "text-transform",
     "params": {
       "pipeline": [
@@ -47,7 +47,7 @@ export const capabilityContracts: CapabilityContract[] = [
       "working": "Sending…",
       "success": "Message sent. It is read by a person, usually within a few days.",
       "error": "That message did not go through. Try again, or shorten it.",
-      "empty": "The message field is empty — a sentence is enough."
+      "empty": "The message field is empty: a sentence is enough."
     },
     "validation": [
       {
