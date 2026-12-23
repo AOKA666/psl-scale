@@ -299,7 +299,7 @@ input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9F
 /* A set with an odd count leaves its last item alone in one cell of the two
    columns below a full row; that item spans the row instead. Exactly-three
    sets are excluded above: they carry the kit's own trio layout. */
-.ss-set .ss-points[data-columns="3"]:not([data-trio]) > li:last-child:nth-child(odd){grid-column:1/-1}
+.ss-set .ss-points[data-columns="3"]:not([data-trio]) > li:last-child:nth-child(odd){grid-column:1/-1;max-inline-size:100%}
 /* A prose list whose items are sentences reads as separate points only when
    each item has room of its own; keep a gap between the items. */
 .ss-flow > ul:not(.ss-points) > li + li,
