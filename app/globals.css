@@ -304,6 +304,14 @@ input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9F
    each item has room of its own; keep a gap between the items. */
 .ss-flow > ul:not(.ss-points) > li + li,
 .ss-flow > ol:not(.ss-points) > li + li{margin-block-start:var(--space-2xs,0.4em)}
+/* The contact page's point sets also sit in their own copy column, outside
+   the engine's section lines, so the kit's trio layout does not reach them
+   and their exactly-three sets fall back to the plain three-column grid,
+   which runs their bodies at about 33 characters a line at 1440px (A7),
+   under the 45 a reader can follow: these sets read in two. Their odd last
+   item then lands alone in the first cell of the second row, still inside
+   the measure, so it needs no full-row span. */
+.contact-copy-col .ss-set .ss-points[data-columns="3"]{grid-template-columns:repeat(2,minmax(0,1fr))}
 /* The contact page's sections sit in their own copy column, not in the
    engine's section lines, so they take the site's section rhythm here: the
    same room above each section's content as the engine's sections have. */
