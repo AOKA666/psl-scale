@@ -25,22 +25,22 @@
     {
       "id": "what-a-real-measurement-looks-like",
       "title": "What a real measurement looks like",
-      "body": "Below is the real output the tool returned after one visitor uploaded a front-facing photo: the per-feature scores and how the total is calculated. The example keeps its raw numbers, unedited, so it can be checked and cited."
+      "body": "One real run, raw numbers kept unedited so the arithmetic can be checked."
     },
     {
       "id": "a-4-5-face-feature-by-feature",
       "title": "A 4.5 face, feature by feature",
-      "body": "Take a photo scoring 4.5 overall: lower third 4.0, midface 4.5, eye area 5.0, nose 4.0, jaw 4.5, skin and hair 5.0. Each per-feature score is converted against the tier table and averaged, giving 4.5, the \"high-tier\" band, around the 65–70 percentile. Each feature's deductions are listed one by one on the result page, so you can check them against your own photo."
+      "body": "One photo, 4.5 overall: lower third 4.0, midface 4.5, eye area 5.0, nose 4.0, jaw 4.5, skin and hair 5.0. Each is read against the tier table and averaged, giving 4.5, the Median band at around the 68th percentile. The result page lists every deduction one by one, so you can check them against your own photo."
     },
     {
       "id": "one-line-answer",
       "title": "One-line answer: what this table is and how this page measures",
-      "body": "A psl scale online search is usually after exactly this: the community's face-rating table plus a way to read a photo against it, and this page is both. The chart in the next section is that table, and the scorer at the top of this page reads a photo onto it."
+      "body": "The chart below is the community's face-rating table; the scorer at the top of this page reads one photo onto it."
     },
     {
       "id": "the-0-8-chart",
       "title": "The 0–8 chart: score bands, tier names, percentiles",
-      "body": "The PSL scale tiers run from 0 to 8 in half-point steps, so the chart has seventeen bands. 4 is the median, an ordinary face, and each half step away from it moves the band one rung along the curve. The percentile column is read on the same curve the tool uses, where 4 sits at the 50th and one PSL point is about 1.1 standard deviations; community tables often quote whole-step figures (5 around the 70th, 6 around the 85th), while this chart reads each half step so the number in your result is the number on the chart. The forum era that produced these bands is told in the [history of the psl scale](/history-of-psl/).",
+      "body": "The tiers run from 0 to 8 in half-point steps, so the chart has seventeen bands. 4 is the median, an ordinary face, and each half step away from it moves one rung along the curve. Percentiles are read on the same curve the tool uses, where 4 sits at the 50th and one PSL point is about 1.1 standard deviations, so the number in your result is the number on the chart. Where these bands came from is told in the [history of the psl scale](/history-of-psl/).",
       "table": {
         "caption": "The 0–8 PSL chart: every half-step band with its tier name and percentile",
         "columns": [
@@ -198,7 +198,7 @@
     {
       "id": "read-your-own-score",
       "title": "Read your own score with this chart",
-      "body": "The chart only becomes personal once a photo sits on it. [Rate your face now](/#tool): the browser scorer at the top of this page reads one front-facing photo and places it on the ladder above, at the same half-step grain the table shows."
+      "body": "Drop one front-facing photo into the scorer at the top of this page and read it on the same half-step ladder: [Rate your face now](/#tool)."
     },
     {
       "id": "what-this-chart-does-not-tell-you",
@@ -243,7 +243,7 @@
     {
       "id": "how-it-works",
       "title": "How the PSL score works",
-      "body": "The PSL scale is a community rating system that scores facial attractiveness from 0 to 8, where 4 is the population median and 8 is practical perfection. [Incel Wiki's PSL rating reference](https://incels.wiki/w/PSL_rating) defines the full ladder. This tool measures the features that feed it, here is what a score means.",
+      "body": "The PSL scale is a community rating system that scores facial attractiveness from 0 to 8, where 4 is the population median and 8 is practical perfection. This tool measures the features that feed it; the band-by-band table is the chart above.",
       "image": {
         "src": "/images/browser-device.jpg",
         "alt": "An open laptop on a wooden desk beside a notebook, phone and headphones",

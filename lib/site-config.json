@@ -42,7 +42,7 @@
       "copyContractRef": "copy:e9484be1d3b7781d095c711aa579647899b6ee84126e3526ef2d63791ea1c564",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-13"
+      "lastModified": "2026-12-26"
     },
     {
       "path": "/contact/",
@@ -154,11 +154,11 @@
       "path": "/psl-scale-explained/",
       "contentKey": "psl-scale-explained",
       "role": "guide",
-      "title": "PSL Rating Scale Explained: 0–8 in Looksmaxxing",
-      "description": "What the PSL rating scale means, how the 0–8 tiers read, and which facial proportions the score reflects: then score one photo in your browser, no upload.",
+      "title": "PSL Scale Explained: 0–8 Chart, Tiers and What Your Score Means",
+      "description": "What the PSL scale is: a 0–8 face rating in half-point steps where 4 is the median. See each band's tier name and percentile, then score one photo in your browser.",
       "index": true,
       "navLabel": "PSL scale explained",
-      "lastModified": "2026-12-15",
+      "lastModified": "2026-12-27",
       "canonical": "/psl-scale-explained/"
     }
   ],
