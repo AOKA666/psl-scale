@@ -189,8 +189,16 @@ export async function handleContact(request, env) {
     return Response.json({ ok: false, error: "That message is too long. Shorten it and send again." }, { status: 400 });
   }
   try {
+    // A database that predates the shipsite_contact_messages name gets the
+    // table here, so a message is stored on the first send after the rename.
+    await env.DB.prepare(
+      "CREATE TABLE IF NOT EXISTS shipsite_contact_messages (id INTEGER PRIMARY KEY AUTOINCREMENT, email TEXT NOT NULL, message TEXT NOT NULL, ip_hash TEXT NOT NULL, created_at INTEGER NOT NULL)"
+    ).run();
+    await env.DB.prepare(
+      "CREATE INDEX IF NOT EXISTS idx_shipsite_contact_messages_recent ON shipsite_contact_messages (ip_hash, created_at)"
+    ).run();
     const recent = await env.DB.prepare(
-      "SELECT COUNT(*) AS n FROM contact_messages WHERE ip_hash = ? AND created_at > ?"
+      "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE ip_hash = ? AND created_at > ?"
     )
       .bind(ip, Date.now() - 10 * 60 * 1000)
       .first();
@@ -198,7 +206,7 @@ export async function handleContact(request, env) {
       return Response.json({ ok: false, error: "too_many" }, { status: 429 });
     }
     await env.DB.prepare(
-      "INSERT INTO contact_messages (email, message, ip_hash, created_at) VALUES (?, ?, ?, ?)"
+      "INSERT INTO shipsite_contact_messages (email, message, ip_hash, created_at) VALUES (?, ?, ?, ?)"
     )
       .bind(email.slice(0, 320), message.slice(0, 10000), ip, Date.now())
       .run();
