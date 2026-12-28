@@ -154,11 +154,11 @@
       "path": "/psl-scale-explained/",
       "contentKey": "psl-scale-explained",
       "role": "guide",
-      "title": "PSL Scale Explained: 0–8 Chart, Tiers and What Your Score Means",
-      "description": "What the PSL scale is: a 0–8 face rating in half-point steps where 4 is the median. See each band's tier name and percentile, then score one photo in your browser.",
+      "title": "What Is the PSL Scale? 0–8 Chart, Tiers and Score Meaning",
+      "description": "The PSL scale rates a face 0–8 in half steps, 4 as the median. See every band's tier name and percentile, a worked 4.5 example, then score your own photo.",
       "index": true,
       "navLabel": "PSL scale explained",
-      "lastModified": "2026-12-27",
+      "lastModified": "2026-12-28",
       "canonical": "/psl-scale-explained/"
     }
   ],
