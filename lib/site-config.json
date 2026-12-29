@@ -9,8 +9,8 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Psl Scale: Rate Your Face 0–8 in Your Browser",
-      "description": "Free PSL scale test: one front-facing photo, measured in your browser. Get a 0–8 score, tier name, percentile and a per-feature breakdown. The photo is decoded and measured in the visitor's browser with the MediaPipe face landmarker task the page loads; the image is never uploaded, nothing is stored, and closing the tab erases it.",
+      "title": "PSL Scale: 0–8 Rating Scale Chart and Free Face Test",
+      "description": "The PSL scale runs 0–8 in half steps, 4 as the median. See every band's tier and percentile, then score your own photo in the browser.",
       "index": true,
       "canonical": "/",
       "navLabel": "PSL Scale",
