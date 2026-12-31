@@ -254,10 +254,19 @@ input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9F
 /* Column heads stay on one line: at phone width a wrapped head ("PSL score"
    on two lines in a 72px column) reads as a broken column. */
 .copy-table th{background:var(--surface-alt);font-weight:600;white-space:nowrap}
-@media (max-width:420px){
-  /* At phone width a nowrap head takes a fixed slice of a 4-column table and
-     squeezes the data cells to one word a line; the head itself wraps instead. */
-  .copy-table th{white-space:normal}
+@media (max-width:480px){
+  /* On a phone a four- or six-column table cannot give every column a
+     readable width, and a wrapped head ("PSL rating" on four lines in a 54px
+     column) reads as a broken column. Each row becomes a block with its column
+     head set above its value, so every term has the row's full width. */
+  .copy-table table,.copy-table tbody,.copy-table tr,.copy-table td{display:block;width:auto}
+  .copy-table thead{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .copy-table tr{border:1px solid var(--line)}
+  .copy-table tr + tr{margin-top:var(--s-2)}
+  .copy-table td{border:0;padding:6px 14px}
+  .copy-table td + td{border-top:1px solid var(--line)}
+  .copy-table td::before{content:attr(data-label);display:block;font-weight:600}
+  .copy-table td:empty{display:none}
 }
 .copy-table-note{margin-top:var(--s-1);font-size:var(--step--1);color:var(--text-muted)}
 .copy-table-note a{color:inherit}
@@ -337,3 +346,72 @@ input,textarea{width:100%;min-height:44px;padding:10px 14px;border:2px solid #9F
   color: var(--muted);
   text-wrap: pretty;
 }
+
+/* ---- Guide figures (components/site/PslFigures.tsx) ----
+   Figures drawn in code that sit in a Section's aside. They use the page's own
+   tokens so they read as part of the guide; .bar is the tool's own bar rule. */
+.pf-fig{margin:0;display:grid;gap:var(--s-2);padding:var(--s-3);background:var(--surface-alt);border:1px solid var(--line);border-radius:var(--radius-card)}
+.pf-fig figcaption{margin:0;font-size:var(--step--1);font-weight:600;color:var(--text);max-width:none}
+.pf-fig :is(dl,ul,ol,p){margin:0;padding:0}
+.pf-out{font-size:var(--step--1);color:var(--text-muted);max-width:none}
+
+.pf-nums{display:grid}
+.pf-nums>div{display:grid;grid-template-columns:minmax(4.5rem,auto) 1fr;gap:var(--s-2);align-items:baseline;padding-block:var(--s-1);border-top:1px solid var(--line)}
+.pf-nums>div:first-child{border-top:none}
+.pf-nums dt{font-family:var(--font-display);font-size:var(--step-2);line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.pf-nums dd{margin:0;font-size:var(--step--1);color:var(--text-muted);max-width:none}
+
+.pf-ladder{list-style:none;display:grid}
+.pf-ladder li{position:relative;display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;gap:var(--s-2);align-items:baseline;padding:6px 0 6px 20px}
+.pf-ladder li::before{content:"";position:absolute;left:3px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--accent)}
+.pf-ladder li:not(:last-child)::after{content:"";position:absolute;left:6.5px;top:calc(50% + 5px);bottom:-5px;width:1px;background:var(--secondary)}
+.pf-ladder-half{position:absolute;left:2px;top:100%;width:10px;height:1px;margin-top:-1px;background:var(--secondary)}
+.pf-ladder-score{font-family:var(--font-display);font-size:var(--step-0);font-variant-numeric:tabular-nums}
+.pf-ladder-name{font-size:var(--step--1);font-weight:600}
+.pf-ladder-pct{font-size:var(--step--1);color:var(--text-muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.pf-map{width:100%;border-collapse:collapse;font-size:var(--step--1)}
+.pf-map :is(th,td){padding:6px 0;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.pf-map tr:first-child :is(th,td){border-top:none}
+.pf-map thead th{font-weight:600;color:var(--text-muted)}
+.pf-map tbody th{font-weight:500}
+.pf-map td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pf-map--text td:last-child{text-align:left;white-space:normal}
+
+.pf-result{display:grid;gap:2px}
+.pf-result-num{font-family:var(--font-display);font-size:var(--step-3);line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.pf-result-note{font-size:var(--step--1);color:var(--text-muted);max-width:none}
+.pf-bars{list-style:none;display:grid}
+.pf-bars li{display:grid;grid-template-columns:minmax(0,1fr) 5rem 2.5rem;gap:var(--s-2);align-items:center;padding-block:5px;font-size:var(--step--1)}
+.pf-bar-val{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+
+.pf-letters{list-style:none;display:grid;gap:var(--s-1)}
+.pf-letters li{display:grid;grid-template-columns:2.25rem minmax(0,1fr);gap:var(--s-2);align-items:center}
+.pf-letters b{font-family:var(--font-display);font-weight:400;font-size:var(--step-2);line-height:1;color:var(--accent);text-align:center}
+.pf-letters span{font-size:var(--step--1)}
+
+.pf-curve{width:100%;height:auto;display:block}
+.pf-curve-axis{stroke:var(--secondary);stroke-width:1}
+.pf-curve-line{fill:none;stroke:var(--accent);stroke-width:2}
+.pf-curve-area{fill:var(--accent);opacity:.12}
+.pf-curve-mark{stroke:var(--secondary);stroke-width:1}
+.pf-curve-mark.is-example{stroke:var(--accent);stroke-width:2}
+.pf-curve text{fill:var(--text-muted);font-family:var(--font-body);font-size:10px}
+.pf-curve .pf-curve-score{fill:var(--text);font-weight:600}
+
+.pf-boundary{display:grid;gap:var(--s-1);padding:var(--s-2);border:1px dashed var(--secondary);border-radius:var(--radius-control)}
+.pf-boundary-title{font-size:var(--step--1);font-weight:600;max-width:none}
+.pf-flow{list-style:none;display:grid;gap:4px;counter-reset:pf-flow}
+.pf-flow li{counter-increment:pf-flow;display:grid;grid-template-columns:1.25rem minmax(0,1fr);gap:var(--s-1);align-items:baseline;font-size:var(--step--1)}
+.pf-flow li::before{content:counter(pf-flow);font-variant-numeric:tabular-nums;font-weight:600;color:var(--accent)}
+
+.pf-face{width:100%;height:auto;display:block}
+.pf-face-line{fill:none;stroke:var(--secondary);stroke-width:1.25}
+.pf-face-dash{fill:none;stroke:var(--secondary);stroke-width:1;stroke-dasharray:3 3}
+.pf-face-key{fill:none;stroke:var(--accent);stroke-width:2.5}
+.pf-face-tilt{fill:none;stroke:var(--accent);stroke-width:1.5}
+.pf-face-on{fill:var(--accent);opacity:.24}
+.pf-face-off{fill:none}
+.pf-face text{fill:var(--text-muted);font-family:var(--font-body);font-size:9px}
+.pf-shift{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-3)}
+.pf-shift-title{font-size:var(--step--1);font-weight:600;max-width:none}

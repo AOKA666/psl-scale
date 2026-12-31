@@ -28,8 +28,9 @@ function Table({ table }: { table: NonNullable<PageSection["table"]> }) {
           <tbody>
             {table.rows.map((row, i) => (
               <tr key={i}>
+                {/* The column head travels with its cell, so a phone can set the term above its value. */}
                 {row.cells.map((cell, j) => (
-                  <td key={j}>{renderCopy(cell)}</td>
+                  <td key={j} data-label={table.columns[j]}>{renderCopy(cell)}</td>
                 ))}
               </tr>
             ))}
@@ -92,11 +93,11 @@ export function SectionBody({ section }: { section: PageSection }) {
 }
 
 /** Every section of a page, in its stored order, inside the page container. */
-export function PageSections({ sections }: { sections: PageContent["sections"] }) {
+export function PageSections({ sections, asides }: { sections: PageContent["sections"]; asides?: Record<string, React.ReactNode> }) {
   return (
     <>
       {sections.map((section) => (
-        <Section key={section.id} id={section.id} title={section.title} lead={undefined}>
+        <Section key={section.id} id={section.id} title={section.title} lead={undefined} aside={asides?.[section.id]}>
           <SectionBody section={section} />
         </Section>
       ))}
@@ -151,10 +152,10 @@ export function PageBody({
 }
 
 /** The page's question-and-answer block, when the copy carries one. */
-export function PageFaq({ faq, id = "faq", title = "Questions people ask" }: { faq: PageContent["faq"]; id?: string; title?: string }) {
+export function PageFaq({ faq, id = "faq", title = "Questions people ask", aside }: { faq: PageContent["faq"]; id?: string; title?: string; aside?: React.ReactNode }) {
   if (!faq?.length) return null;
   return (
-    <Section id={id} title={title}>
+    <Section id={id} title={title} aside={aside}>
       <div className="ss-flow">
         <dl className="faq-list">
           {faq.map((entry, i) => (
