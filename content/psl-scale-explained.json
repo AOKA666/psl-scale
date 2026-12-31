@@ -1,6 +1,6 @@
 {
-  "title": "What Is the PSL Scale? 0–8 Chart, Tiers and Score Meaning",
-  "description": "The PSL scale rates a face 0–8 in half steps, 4 as the median. See every band's tier name and percentile, a worked 4.5 example, then score your own photo.",
+  "title": "PSL Rating: The 0–8 Chart, Tiers and Score Meaning",
+  "description": "A PSL rating scores a face 0–8 in half steps, 4 as the median. See the nine tier names with their percentiles, a worked 4.5 example, then score your own photo.",
   "h1": "The PSL Rating Scale Explained: How to Read 0–8",
   "heroText": "One front-facing photo in, one place on the community's table out: this page works one photo's score item by item so every number in it is checkable by hand, names the five facial proportions the score is built from, and shows how to run your own photo through the browser scorer without it leaving your device. It is a subculture shorthand, not a scientific measurement.",
   "ctas": [
@@ -29,6 +29,94 @@
           "body": "Run one on your own photo with the [psl scale test](/psl-scale-test/)."
         }
       ]
+    },
+    {
+      "id": "psl-rating-tiers",
+      "title": "PSL rating tiers: what each number from 0 to 8 means",
+      "body": "A PSL rating is one number, and each whole point on the 0–8 scale carries a tier name, a place on the curve and a shorthand the community uses for it. The nine whole-point tiers are below; the half steps between them are listed on [the home page's full 0–8 chart](/#the-0-8-chart).",
+      "table": {
+        "caption": "The nine whole-point PSL rating tiers, with tier name, percentile and community shorthand",
+        "columns": [
+          "PSL rating",
+          "Tier",
+          "Around percentile",
+          "How the community reads it"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "0",
+              "Bottom of scale",
+              "below the 1st",
+              "The floor of the table; the scorer's blend stops at 1, so no photo is read here."
+            ]
+          },
+          {
+            "cells": [
+              "1",
+              "Very low",
+              "around the 1st",
+              "The lowest band a photo can be read into."
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "Low",
+              "around the 3rd",
+              "“Low-tier” in thread slang."
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "Below median",
+              "around the 18th",
+              "The top of the “low-tier” range, still under the midpoint."
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "Median",
+              "50th",
+              "An ordinary face, “normie” in thread slang."
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "Above median",
+              "around the 82nd",
+              "The start of the “high-tier” range."
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "High",
+              "around the 97th",
+              "“High-tier”; the half step above it, 6.5, is where “chadlite” starts."
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "Elite",
+              "around the 99.7th",
+              "The “chad” range; the blend stops at 7.5, the highest score a photo can reach."
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "Perfect",
+              "99.9th or higher",
+              "The ceiling band of the table; no photo reaches it."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "worked-example-4-5",
@@ -388,7 +476,7 @@
         },
         {
           "title": "One place to read a rating against",
-          "body": "Reading a PSL scale rating is finding a photo's band on that one table; this page keeps only the worked example's own band read above."
+          "body": "Reading a PSL scale rating is finding a photo's band on that one table; this page keeps the whole-point tier summary near the top and the worked example's own band read above, and sends the half steps to the home page's chart."
         }
       ]
     },
