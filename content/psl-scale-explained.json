@@ -31,6 +31,84 @@
       ]
     },
     {
+      "id": "psl-scale-units-and-hand-example",
+      "title": "PSL scale in plain numbers: the units, and one face scored by hand",
+      "body": "There is no official PSL formula and no governing body: the scale is a forum convention, so two sites can give the same face different numbers. A PSL rating is a number from 0 to 8 in half-point steps, with 4 as the midpoint; it is community shorthand, not a scientific measurement.\n\nHere is this site's own arithmetic on one straight-on photo, written out so it can be checked by hand. Each of the five facial proportions is measured in its own unit and read on a curve that is highest at the proportion the community calls ideal; the five curve values are multiplied by fixed weights and added. The contributions add to 5.00, which snaps to **5.0, tier 'Above median', around the 82nd percentile**, the row of the 0–8 chart on this page where the “high-tier” range starts. Another site, with different curves or weights, would put the same face somewhere else.\n\nTo run the same five measurements on your own face, drop one front-facing photo into [the scorer on this page](#rate) or open [the PSL scale test](/psl-scale-test/) and compare its readings with the table.",
+      "table": {
+        "caption": "One face scored by hand: five facial proportions in their units, their curve values, weights and contributions, adding to 5.00",
+        "columns": [
+          "Facial proportion",
+          "Measurement on this face",
+          "Curve",
+          "Curve value",
+          "Weight",
+          "Weight × curve value"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Symmetry",
+              "Mean mirrored-landmark drift: 5.0% of face width off the midline",
+              "7.6 − 90 × 0.05",
+              "3.10",
+              "0.26",
+              "0.81"
+            ]
+          },
+          {
+            "cells": [
+              "Facial thirds",
+              "Mean vertical thirds deviation: 10% of face height off equal thirds",
+              "7.6 − 18 × 0.10",
+              "5.80",
+              "0.24",
+              "1.39"
+            ]
+          },
+          {
+            "cells": [
+              "Jaw",
+              "Bigonial width: 62% of bizygomatic (cheekbone) width, ideal 75%",
+              "7.6 − 22 × 0.13",
+              "4.74",
+              "0.20",
+              "0.95"
+            ]
+          },
+          {
+            "cells": [
+              "Canthal tilt",
+              "Outer eye corner above the inner corner: +4°",
+              "6.6 + 0.35 × (4 − 5)",
+              "6.25",
+              "0.16",
+              "1.00"
+            ]
+          },
+          {
+            "cells": [
+              "Eye spacing",
+              "Interocular distance: 41% of face width, ideal 46%",
+              "7.2 − 22 × 0.05",
+              "6.10",
+              "0.14",
+              "0.85"
+            ]
+          },
+          {
+            "cells": [
+              "Total",
+              "",
+              "",
+              "",
+              "1.00",
+              "5.00"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "psl-rating-tiers",
       "title": "PSL rating tiers: what each number from 0 to 8 means",
       "body": "A PSL rating is one number, and each whole point on the 0–8 scale carries a tier name, a place on the curve and a shorthand the community uses for it. The nine whole-point tiers are below; the half steps between them are listed on [the home page's full 0–8 chart](/#the-0-8-chart).",
