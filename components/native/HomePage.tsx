@@ -27,6 +27,13 @@ export default function HomePage({ content, config }: NativeRouteProps) {
             <RatingTool t={t} />
           </Container>
         </div>
+        {/* One plain reading link to the explainer, sitting after the tool and
+            ahead of the sections, styled like the prose links in the body. */}
+        <Container>
+          <p className="ss-flow">
+            <a href="/psl-scale-explained/">psl rating scale explained</a>
+          </p>
+        </Container>
         {/* The questions stay late: the reading sections run in the copy's
             order, the related-links line follows them, and the FAQ — the
             section the copy reserves for the questions — closes the body so
